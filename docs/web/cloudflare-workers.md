@@ -37,11 +37,31 @@ The Node version comes from `web/.node-version` (24, the same as Web CI). Respon
 
 ## Install on iPhone
 
-1. Send the `workers.dev` URL to the iPhone (AirDrop, Messages) and open it in **Safari**. Chrome on iOS 16.4+ can also add to the Home Screen, but Safari is what iOS PWAs are built around.
-2. Share > **Add to Home Screen**.
-3. Open it once from the Home Screen while online. After that it starts offline too.
+Send the `workers.dev` URL to the iPhone (AirDrop, Messages), then add it from Safari or Chrome.
 
-A new deploy shows the "新しいバージョンがあります" banner on the next launch (see [pwa.md](pwa.md)).
+### Safari
+
+1. Open the URL in Safari.
+2. Open the share sheet: on iOS 26, the **…** button beside the address bar > 共有 (Share); on earlier iOS, the share button (a square with an arrow) at the bottom.
+3. Scroll down and tap **ホーム画面に追加 (Add to Home Screen)**.
+4. Check that **Webアプリとして開く (Open as Web App)** is on, then tap **追加 (Add)**.
+
+### Chrome (iOS 16.4 or later)
+
+1. Open the URL in Chrome.
+2. Tap the **share icon** (a square with an arrow) in the address bar.
+3. Tap **ホーム画面に追加 (Add to Home Screen)**, then **追加 (Add)**.
+
+### After adding
+
+1. Open the app **from the Home Screen** once while online. That visit stores the files it needs offline.
+2. Turn on Airplane Mode and open it again to check that it starts offline.
+
+The Home Screen icon comes from `web/public/apple-touch-icon.png`, linked in `web/index.html`: iOS ignores the manifest icons for it (always in Chrome). iOS keeps the icon it saw when the app was added, so an app added before the icon existed shows a letter ("E") instead. Remove it from the Home Screen and add it again.
+
+The Home Screen app keeps its own storage, separate from the browser tab it was added from. Import your words inside the Home Screen app, not in the tab.
+
+A new deploy shows the "新しいバージョンがあります" banner on the next launch (see [pwa.md](pwa.md)). If an old version stays without the banner, close the app and open it again.
 
 ## What works there and what does not
 
