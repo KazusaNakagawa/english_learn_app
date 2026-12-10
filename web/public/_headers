@@ -1,5 +1,6 @@
-# Cloudflare Pages response headers (#322). Ignored by the launcher and by
-# `vite preview`, which serve the same dist/ without reading this file.
+# Cloudflare response headers (#322), read by Workers static assets.
+# Ignored by the launcher and by `vite preview`, which serve the same dist/
+# without reading this file.
 
 # The service worker and manifest decide which version the installed app runs:
 # always revalidate them so a new deploy is noticed on the next launch.

@@ -1,6 +1,6 @@
 # Installing the web app (PWA)
 
-The web app is an installable PWA (#290). It is served from `localhost` by the launcher (`npx english-learn-app`), which browsers treat as a secure context, so installing works without HTTPS. To install it on an iPhone, serve it over HTTPS from Cloudflare Pages: see [cloudflare-pages.md](cloudflare-pages.md).
+The web app is an installable PWA (#290). It is served from `localhost` by the launcher (`npx english-learn-app`), which browsers treat as a secure context, so installing works without HTTPS. To install it on an iPhone, serve it over HTTPS from Cloudflare Workers: see [cloudflare-workers.md](cloudflare-workers.md).
 
 ## Install
 
