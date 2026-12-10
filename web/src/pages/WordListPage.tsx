@@ -8,7 +8,7 @@ import { Archive, Volume2, Loader2, Play, Square } from 'lucide-react'
 import { playTTS, stopTTS, type VoiceType } from '@/services/AudioService'
 import { resolveVoicevox } from '@/lib/voicevox'
 import { loadSettings } from '@/services/SettingsService'
-import { playSentence, sentencesInListOrder } from '@/services/sentencePlayback'
+import { pauseBetweenSentences, playSentence, sentencesInListOrder } from '@/services/sentencePlayback'
 import { useWords } from '@/hooks/useWords'
 import { SwipeToDelete } from '@/components/SwipeToDelete'
 import { UNDO_TOAST_MS } from '@/lib/ui'
@@ -65,6 +65,11 @@ export default function WordListPage() {
       activeLetter === 'ALL' || w.word.toUpperCase().startsWith(activeLetter)
     return matchesSearch && matchesLetter
   })
+  // What a play-all run checks before each sentence, so it follows the list as it is now.
+  const listedIdsRef = useRef<ReadonlySet<string>>(new Set())
+  listedIdsRef.current = new Set(filtered.map((w) => w.id))
+  // Words removed during the current run, known before the list re-renders without them.
+  const skippedIdsRef = useRef<Set<string>>(new Set())
 
   // Stop audio on unmount, and end a play-all run so it starts no next clip.
   useEffect(() => {
@@ -91,20 +96,34 @@ export default function WordListPage() {
     if (playingId) return
     const runId = ++playAllRunRef.current
     const isCancelled = () => playAllRunRef.current !== runId
+    skippedIdsRef.current = new Set()
     const settings = loadSettings()
+    let first = true
     for (const word of filtered) {
+      // A word that has left the list since the run began (removed, or hidden by
+      // the search or letter filter) is skipped, mid-sentence if it is being read.
+      const wordGone = () => skippedIdsRef.current.has(word.id) || !listedIdsRef.current.has(word.id)
+      const stopWord = () => isCancelled() || wordGone()
       for (const sentence of sentencesInListOrder(word.sentences)) {
         if (isCancelled()) return
+        if (wordGone()) break
+        if (!first) {
+          await pauseBetweenSentences(settings)
+          if (isCancelled()) return
+          if (wordGone()) break
+        }
+        first = false
         setPlayingAllWordId(word.id)
         try {
-          await playSentence(sentence, settings, isCancelled)
+          await playSentence(sentence, settings, stopWord)
         } catch (err) {
-          if (!isCancelled()) {
-            console.error('[WordListPage] play-all failed:', err)
-            setPlayingAllWordId(null)
-          }
+          if (isCancelled()) return
+          if (wordGone()) break
+          console.error('[WordListPage] play-all failed:', err)
+          setPlayingAllWordId(null)
           return
         }
+        if (wordGone()) break
       }
     }
     if (!isCancelled()) setPlayingAllWordId(null)
@@ -142,7 +161,10 @@ export default function WordListPage() {
       stopTTS()
       setPlayingId(null)
     }
-    if (playingAllWordId === word.id) stopPlayAll()
+    // Play-all moves on to the next listed word. Marked before the list re-renders,
+    // so the stopped clip settling cannot start this word's next sentence.
+    skippedIdsRef.current.add(word.id)
+    if (playingAllWordId === word.id) stopTTS()
     const { act, done, failed } = REMOVALS[removal]
     try {
       await act(word.id)
@@ -304,8 +326,9 @@ export default function WordListPage() {
                 }
               }}
               className={cn(
-                'bg-white px-4 py-3 flex items-center gap-3 cursor-pointer active:opacity-70 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ios-blue)]',
-                playingAllWordId === word.id && 'bg-[var(--ios-blue)]/8',
+                'px-4 py-3 flex items-center gap-3 cursor-pointer active:opacity-70 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ios-blue)]',
+                // An opaque tint: a translucent one would show the gray page through the card.
+                playingAllWordId === word.id ? 'bg-[color-mix(in_srgb,var(--ios-blue)_8%,white)]' : 'bg-white',
               )}
             >
               {/* Left: text info */}

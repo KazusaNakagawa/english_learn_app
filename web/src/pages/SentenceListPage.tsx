@@ -8,7 +8,7 @@ import { playTTS, stopTTS, type VoiceType } from '@/services/AudioService'
 import { resolveVoicevox } from '@/lib/voicevox'
 import { loadSettings } from '@/services/SettingsService'
 import { useWord } from '@/hooks/useWords'
-import { groupByCategory, playSentence } from '@/services/sentencePlayback'
+import { groupByCategory, pauseBetweenSentences, playSentence } from '@/services/sentencePlayback'
 
 // ---- Page ----
 
@@ -91,6 +91,7 @@ export default function SentenceListPage() {
     if (playingId) { doStop(); return }
     const isCancelled = beginRun()
     for (let i = startIndex; i < flatSentences.length; i++) {
+      if (i > startIndex) await pauseBetweenSentences(s)
       if (isCancelled()) break
       const sentence = flatSentences[i]
       setPlayingId(sentence.id)

@@ -29,6 +29,14 @@ function sleep(sec: number) {
 }
 
 /**
+ * The interval continuous playback leaves between two sentences, the same as
+ * between the clips of one: playSentence ends on its last clip with no pause.
+ */
+export function pauseBetweenSentences(settings: AppSettings): Promise<void> {
+  return sleep(settings.intervalSec)
+}
+
+/**
  * Reads one sentence with the 連続再生設定 pattern: English, then Japanese and
  * English again (bilingual) or English again, with the interval between clips.
  * Returns early once isCancelled() is true; a playback error rejects.
