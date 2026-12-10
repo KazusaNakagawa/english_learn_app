@@ -1,0 +1,18 @@
+// Cloudflare Workers deploy settings for the web app (#324).
+// `npx wrangler deploy` in web/ reads this file, both in Workers Builds and on
+// a developer's machine. Dashboard setup: docs/web/cloudflare-workers.md.
+{
+  // Must match the project name in the Cloudflare dashboard; it is also the
+  // first label of the workers.dev URL.
+  "name": "english-learn-app",
+  // Pins the Workers runtime's behaviour to this date's. This Worker only
+  // serves files, so the date changes nothing today; revisit it if a Worker
+  // script is ever added. A date in the future is rejected.
+  "compatibility_date": "2026-12-01",
+  // The output of `npm run build`. No Worker script: every request is served
+  // from these files, and anything else (including /api/*) is a 404.
+  // Response headers come from public/_headers.
+  "assets": {
+    "directory": "./dist"
+  }
+}
