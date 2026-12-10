@@ -23,15 +23,9 @@ Nothing here is done on the iPhone.
 
    Save.
 
-5. Switch to **プレビューのベース (Preview base)** in the same switch. Other branches, pull requests included, build with these settings, which do not inherit the production ones: left at root directory `/`, every pull request gets a failing "Workers Builds" check (`ENOENT ... /opt/buildhome/repo/package.json`). With **プレビューブランチのビルド (Preview branch builds)** on, set:
+5. Switch to **プレビューのベース (Preview base)** in the same switch and turn **プレビューブランチのビルド (Preview branch builds)** off. Save.
 
-   | Field | Value |
-   | --- | --- |
-   | Build command | `npm run build` |
-   | Preview command | `npx wrangler versions upload --assets=./dist --name english-learn-app --compatibility-date=2026-12-01` |
-   | Root directory | `web` |
-
-   Save. `versions upload` uploads a version without deploying it to production. To skip pull request builds instead, turn Preview branch builds off.
+   Other branches, pull requests included, are not built with the production settings. With preview builds on, this pull request's "Workers Builds" check failed at the build step with `ENOENT ... /opt/buildhome/repo/package.json`, so it ran from the repository root, and it kept failing after the preview base was set to root directory `web` with `npx wrangler versions upload --assets=./dist ...` (#322). Why the preview base was not applied is not known; preview URLs are not needed to use the app, so they are off.
 
    Do not put `versions upload` in the production deploy command: `develop` would then upload without ever going live.
 
