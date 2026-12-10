@@ -6,6 +6,8 @@ dist
 playwright-report
 test-results
 .vite
+# Wrangler's local state (temporary bundles, login cache) from `npx wrangler deploy`.
+.wrangler
 
 # Zundamon art for the avatar: obtained by each user under the character's
 # guidelines, never redistributed from this public repository.

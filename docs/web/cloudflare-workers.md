@@ -4,6 +4,8 @@ To use the web app on an iPhone without the iOS app, serve `web/` as static asse
 
 The app is a static build (`web/dist`), so the Worker has no code: it serves the files and answers 404 for anything else, including `/api/*`.
 
+The deploy settings live in `web/wrangler.jsonc` (#324): the Worker name, the assets directory and the compatibility date. Change them there, in a pull request, not in the dashboard.
+
 ## One-time setup (Cloudflare dashboard, on a computer)
 
 Nothing here is done on the iPhone.
@@ -17,7 +19,7 @@ Nothing here is done on the iPhone.
    | --- | --- |
    | Production branch | `develop` |
    | Build command | `npm run build` |
-   | Deploy command | `npx wrangler deploy --assets=./dist --name english-learn-app --compatibility-date=2026-12-01` |
+   | Deploy command | `npx wrangler deploy` |
    | Root directory | `web` |
    | Build variables | none |
 
@@ -25,7 +27,7 @@ Nothing here is done on the iPhone.
 
 5. Switch to **プレビューのベース (Preview base)** in the same switch and turn **プレビューブランチのビルド (Preview branch builds)** off. Save.
 
-   Other branches, pull requests included, are not built with the production settings. With preview builds on, this pull request's "Workers Builds" check failed at the build step with `ENOENT ... /opt/buildhome/repo/package.json`, so it ran from the repository root, and it kept failing after the preview base was set to root directory `web` with `npx wrangler versions upload --assets=./dist ...` (#322). Why the preview base was not applied is not known; preview URLs are not needed to use the app, so they are off.
+   Other branches, pull requests included, are not built with the production settings. With preview builds on, the "Workers Builds" check of PR #323 failed at the build step with `ENOENT ... /opt/buildhome/repo/package.json`, so it ran from the repository root, and it kept failing after the preview base was set to root directory `web` with `npx wrangler versions upload`. Why the preview base was not applied is not known; preview URLs are not needed to use the app, so they are off.
 
    Do not put `versions upload` in the production deploy command: `develop` would then upload without ever going live.
 
@@ -36,10 +38,35 @@ After that, every push to `develop` deploys.
 ### Why these values
 
 - **Root directory `web`**: the repository root has no `package.json`, so with `/` the build fails at once.
-- **Deploy command flags**: a bare `npx wrangler deploy` needs a `wrangler.jsonc`, which the repository does not have. `--assets=./dist` uploads the build as static assets with no Worker script; `--name` must match the project name in the dashboard.
+- **Deploy command `npx wrangler deploy`**: run in `web/` (the root directory above), it reads `web/wrangler.jsonc`:
+
+  | Setting | Meaning |
+  | --- | --- |
+  | `name` | The Worker to deploy to. Must match the project name in the dashboard; it is also the first label of the `workers.dev` URL. |
+  | `assets.directory` | `./dist`, the output of `npm run build`, uploaded as static assets with no Worker script. |
+  | `compatibility_date` | Pins the Workers runtime's behaviour to that date's, so later runtime changes do not alter this Worker. It serves files only, so the date changes nothing today; revisit it if a Worker script is ever added. A future date is rejected. |
+
+  `deploy` makes the upload live at once; `versions upload` only uploads.
 - **No build variables**: do not add `VITE_VOICEVOX_API_KEY_POC`. Every `VITE_*` value is compiled into the public JS, so anyone with the URL could read the key. Enter a VOICEVOX endpoint and key in the app's Settings on each device instead.
 
 The Node version comes from `web/.node-version` (24, the same as Web CI). Response headers come from `web/public/_headers`, which Workers static assets read: `sw.js`, the manifest and `index.html` are always revalidated so a deploy is noticed, and the hashed files in `assets/` are cached for a year.
+
+### Deploying from a Mac
+
+The same file serves a deploy by hand, without the dashboard:
+
+```bash
+cd web
+npm run build
+npx wrangler deploy --dry-run   # check: lists the files it would upload
+npx wrangler deploy             # needs `npx wrangler login` once
+```
+
+A push to `develop` deploys anyway; this is for checking the settings or deploying while Workers Builds is down.
+
+### Moving an existing project to wrangler.jsonc
+
+Projects set up before #324 have the long command `npx wrangler deploy --assets=./dist --name english-learn-app --compatibility-date=2026-12-01` in the dashboard. It keeps working after `wrangler.jsonc` reaches `develop`, since command-line flags override the file. Shorten the dashboard's deploy command to `npx wrangler deploy` **after** the merge, not before: before it, `develop` has no file and the bare command fails.
 
 ## Install on iPhone
 
