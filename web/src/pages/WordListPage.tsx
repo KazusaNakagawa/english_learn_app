@@ -107,8 +107,10 @@ export default function WordListPage() {
       for (const sentence of sentencesInListOrder(word.sentences)) {
         if (isCancelled()) return
         if (wordGone()) break
+        // Every sentence after the first waits the interval. A pause cut short by a
+        // removal ends at once, so the next word still waits one interval, not two.
         if (!first) {
-          await pauseBetweenSentences(settings)
+          await pauseBetweenSentences(settings, stopWord)
           if (isCancelled()) return
           if (wordGone()) break
         }

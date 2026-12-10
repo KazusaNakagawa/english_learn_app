@@ -24,16 +24,28 @@ export function sentencesInListOrder(sentences: Sentence[]): Sentence[] {
   return groupByCategory(sentences).flatMap(([, sents]) => sents)
 }
 
-function sleep(sec: number) {
-  return new Promise<void>((resolve) => setTimeout(resolve, sec * 1000))
+/** How often a pause checks whether it should end early. */
+const CANCEL_POLL_MS = 50
+
+/** Waits sec seconds, or less once isCancelled() turns true, so a stop or skip is not held up by a pause. */
+function sleep(sec: number, isCancelled: () => boolean) {
+  return new Promise<void>((resolve) => {
+    const end = Date.now() + sec * 1000
+    const tick = () => {
+      const left = end - Date.now()
+      if (left <= 0 || isCancelled()) { resolve(); return }
+      setTimeout(tick, Math.min(left, CANCEL_POLL_MS))
+    }
+    tick()
+  })
 }
 
 /**
  * The interval continuous playback leaves between two sentences, the same as
  * between the clips of one: playSentence ends on its last clip with no pause.
  */
-export function pauseBetweenSentences(settings: AppSettings): Promise<void> {
-  return sleep(settings.intervalSec)
+export function pauseBetweenSentences(settings: AppSettings, isCancelled: () => boolean): Promise<void> {
+  return sleep(settings.intervalSec, isCancelled)
 }
 
 /**
@@ -53,13 +65,13 @@ export async function playSentence(sentence: Sentence, settings: AppSettings, is
 
   await speak('en')
   if (isCancelled()) return
-  await sleep(settings.intervalSec)
+  await sleep(settings.intervalSec, isCancelled)
   if (isCancelled()) return
 
   if (settings.playPattern === 'bilingual') {
     await speak('ja')
     if (isCancelled()) return
-    await sleep(settings.intervalSec)
+    await sleep(settings.intervalSec, isCancelled)
     if (isCancelled()) return
   }
   await speak('en')

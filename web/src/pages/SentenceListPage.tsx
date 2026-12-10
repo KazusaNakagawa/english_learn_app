@@ -91,7 +91,7 @@ export default function SentenceListPage() {
     if (playingId) { doStop(); return }
     const isCancelled = beginRun()
     for (let i = startIndex; i < flatSentences.length; i++) {
-      if (i > startIndex) await pauseBetweenSentences(s)
+      if (i > startIndex) await pauseBetweenSentences(s, isCancelled)
       if (isCancelled()) break
       const sentence = flatSentences[i]
       setPlayingId(sentence.id)
