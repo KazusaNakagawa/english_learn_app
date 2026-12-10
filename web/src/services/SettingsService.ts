@@ -32,8 +32,11 @@ export interface AppSettings {
 }
 
 const DEFAULTS: AppSettings = {
-  enVoice: 'male',
-  jaVoice: 'female',
+  // The browser's own voice: it needs nothing installed. The local voice
+  // (English male, Japanese female) is opt-in, since its first start builds
+  // Python packages and downloads about 1.5 GB.
+  enVoice: 'default',
+  jaVoice: 'default',
   voicevoxStyle: '22',
   voicevoxEndpoint: '',
   voicevoxApiKey: '',
@@ -54,10 +57,10 @@ type StoredVoices = { enVoice?: AppSettings['enVoice'] | 'kokoro'; jaVoice?: App
 /**
  * Settings saved before the local voice existed carry the defaults of the time
  * (English female, Japanese zundamon, the latter falling back to the system
- * voice since the VOICEVOX Lambda was removed). Those move to the local voice
- * (English male, Japanese female) once; any other choice was the user's and
- * stays. Saving records version 2, so a later pick of English female or
- * zundamon sticks.
+ * voice since the VOICEVOX Lambda was removed). Those move to today's default,
+ * the browser voice, once; any other choice was the user's and stays. Saving
+ * records version 2, so a later pick of English female or zundamon sticks.
+ * Settings already at version 2 keep their voices, the local voice included.
  */
 function migrateVoiceDefaults(stored: Omit<Partial<AppSettings>, 'enVoice' | 'jaVoice'> & StoredVoices): Partial<AppSettings> {
   const enVoice = stored.enVoice === 'kokoro' ? 'male' : stored.enVoice
@@ -65,8 +68,8 @@ function migrateVoiceDefaults(stored: Omit<Partial<AppSettings>, 'enVoice' | 'ja
   if (stored.voiceDefaultsVersion === 2) return { ...stored, enVoice, jaVoice }
   return {
     ...stored,
-    enVoice: enVoice === undefined || enVoice === 'female' ? 'male' : enVoice,
-    jaVoice: jaVoice === undefined || jaVoice === 'zundamon' ? 'female' : jaVoice,
+    enVoice: enVoice === undefined || enVoice === 'female' ? DEFAULTS.enVoice : enVoice,
+    jaVoice: jaVoice === undefined || jaVoice === 'zundamon' ? DEFAULTS.jaVoice : jaVoice,
     voiceDefaultsVersion: 2,
   }
 }

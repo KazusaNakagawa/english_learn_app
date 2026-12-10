@@ -8,7 +8,14 @@ const stored = () => JSON.parse(localStorage.getItem(KEY) ?? '{}')
 beforeEach(() => localStorage.clear())
 
 describe('voice defaults', () => {
-  it('uses the local voices (English male, Japanese female) on a first visit', () => {
+  it('uses the browser voice in both languages on a first visit', () => {
+    const s = loadSettings()
+    expect(s.enVoice).toBe('default')
+    expect(s.jaVoice).toBe('default')
+  })
+
+  it('keeps the local voices when they were saved', () => {
+    store({ enVoice: 'male', jaVoice: 'female', voiceDefaultsVersion: 2 })
     const s = loadSettings()
     expect(s.enVoice).toBe('male')
     expect(s.jaVoice).toBe('female')
@@ -21,11 +28,11 @@ describe('voice defaults', () => {
     expect(s.jaVoice).toBe('female')
   })
 
-  it('moves settings saved with the old defaults (English female, Japanese zundamon) to the local voices', () => {
+  it('moves settings saved with the old defaults (English female, Japanese zundamon) to the browser voice', () => {
     store({ enVoice: 'female', jaVoice: 'zundamon', intervalSec: 2 })
     const s = loadSettings()
-    expect(s.enVoice).toBe('male')
-    expect(s.jaVoice).toBe('female')
+    expect(s.enVoice).toBe('default')
+    expect(s.jaVoice).toBe('default')
     expect(s.intervalSec).toBe(2)
   })
 
