@@ -1,13 +1,14 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { cn } from '@/lib/utils'
-import { Archive, Volume2, Loader2 } from 'lucide-react'
+import { Archive, Volume2, Loader2, Play, Square } from 'lucide-react'
 import { playTTS, stopTTS, type VoiceType } from '@/services/AudioService'
 import { resolveVoicevox } from '@/lib/voicevox'
 import { loadSettings } from '@/services/SettingsService'
+import { playSentence, sentencesInListOrder } from '@/services/sentencePlayback'
 import { useWords } from '@/hooks/useWords'
 import { SwipeToDelete } from '@/components/SwipeToDelete'
 import { UNDO_TOAST_MS } from '@/lib/ui'
@@ -40,6 +41,11 @@ export default function WordListPage() {
   const [search, setSearch] = useState('')
   const [activeLetter, setActiveLetter] = useState('ALL')
   const [playingId, setPlayingId] = useState<string | null>(null) // `${id}-en` | `${id}-ja`
+  // Play-all (#326): the word whose sentences are being read, or null. Each run
+  // checks its own id, since a stopped playTTS can settle after the next run starts.
+  const [playingAllWordId, setPlayingAllWordId] = useState<string | null>(null)
+  const playAllRunRef = useRef(0)
+  const cardRefs = useRef<Record<string, HTMLDivElement | null>>({})
 
   const wordsState = useWords()
   // Trashing or archiving hides the word here instead of reloading, so the list does not flash.
@@ -60,15 +66,54 @@ export default function WordListPage() {
     return matchesSearch && matchesLetter
   })
 
-  // Stop audio on unmount
+  // Stop audio on unmount, and end a play-all run so it starts no next clip.
   useEffect(() => {
-    return () => { stopTTS() }
+    return () => {
+      playAllRunRef.current += 1
+      stopTTS()
+    }
   }, [])
+
+  // Keep the word being read in view.
+  useEffect(() => {
+    if (playingAllWordId) cardRefs.current[playingAllWordId]?.scrollIntoView?.({ behavior: 'smooth', block: 'center' })
+  }, [playingAllWordId])
+
+  function stopPlayAll() {
+    playAllRunRef.current += 1
+    stopTTS()
+    setPlayingAllWordId(null)
+  }
+
+  /** Reads every sentence of the listed words, in list order. The list is taken as it is now. */
+  async function playAll() {
+    if (playingAllWordId) { stopPlayAll(); return }
+    if (playingId) return
+    const runId = ++playAllRunRef.current
+    const isCancelled = () => playAllRunRef.current !== runId
+    const settings = loadSettings()
+    for (const word of filtered) {
+      for (const sentence of sentencesInListOrder(word.sentences)) {
+        if (isCancelled()) return
+        setPlayingAllWordId(word.id)
+        try {
+          await playSentence(sentence, settings, isCancelled)
+        } catch (err) {
+          if (!isCancelled()) {
+            console.error('[WordListPage] play-all failed:', err)
+            setPlayingAllWordId(null)
+          }
+          return
+        }
+      }
+    }
+    if (!isCancelled()) setPlayingAllWordId(null)
+  }
 
   async function play(id: string, text: string, lang: 'en' | 'ja', e: React.MouseEvent) {
     e.stopPropagation()
     const key = `${id}-${lang}`
-    if (playingId) return
+    if (playingId || playingAllWordId) return
     setPlayingId(key)
     const s = loadSettings()
     try {
@@ -97,6 +142,7 @@ export default function WordListPage() {
       stopTTS()
       setPlayingId(null)
     }
+    if (playingAllWordId === word.id) stopPlayAll()
     const { act, done, failed } = REMOVALS[removal]
     try {
       await act(word.id)
@@ -167,10 +213,27 @@ export default function WordListPage() {
           </div>
         </div>
 
-        {/* Stats row */}
-        <p className="text-xs text-muted-foreground mt-2">
-          {filtered.length} 単語 · {filtered.reduce((s, w) => s + w.sentences.length, 0)} 例文
-        </p>
+        {/* Stats row, with play-all for the listed words */}
+        <div className="flex items-center justify-between mt-2">
+          <p className="text-xs text-muted-foreground">
+            {filtered.length} 単語 · {filtered.reduce((s, w) => s + w.sentences.length, 0)} 例文
+          </p>
+          <Button
+            size="sm"
+            variant="ghost"
+            disabled={!playingAllWordId && (!!playingId || !filtered.some((w) => w.sentences.length > 0))}
+            onClick={() => void playAll()}
+            aria-label={playingAllWordId ? '再生を停止' : '全例文を再生'}
+            className={cn(
+              'h-7 px-2 rounded-lg text-xs',
+              playingAllWordId ? 'text-[var(--ios-red)] hover:bg-[var(--ios-red)]/10' : 'text-[var(--ios-blue)] hover:bg-[var(--ios-blue)]/10',
+            )}
+          >
+            {playingAllWordId
+              ? <><Square size={12} className="mr-1" fill="currentColor" />停止</>
+              : <><Play size={12} className="mr-1" fill="currentColor" />全て再生</>}
+          </Button>
+        </div>
       </header>
 
       {/* Fixed above the tab bar, so undo stays visible after trashing a word far down the list */}
@@ -221,9 +284,11 @@ export default function WordListPage() {
               }}
             >
             <div
+              ref={(el) => { cardRefs.current[word.id] = el }}
               role="button"
               tabIndex={0}
               aria-label={`${word.word} — 例文一覧へ`}
+              aria-current={playingAllWordId === word.id ? 'true' : undefined}
               onClick={() => navigate(`/words/${word.id}/sentences`)}
               onKeyDown={(e) => {
                 // Keys pressed on the buttons inside the card belong to those buttons.
@@ -238,7 +303,10 @@ export default function WordListPage() {
                   navigate(`/words/${word.id}/sentences`)
                 }
               }}
-              className="bg-white px-4 py-3 flex items-center gap-3 cursor-pointer active:opacity-70 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ios-blue)]"
+              className={cn(
+                'bg-white px-4 py-3 flex items-center gap-3 cursor-pointer active:opacity-70 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ios-blue)]',
+                playingAllWordId === word.id && 'bg-[var(--ios-blue)]/8',
+              )}
             >
               {/* Left: text info */}
               <div className="flex-1 min-w-0">
@@ -265,7 +333,7 @@ export default function WordListPage() {
                       key={lang}
                       size="sm"
                       variant="ghost"
-                      disabled={!!playingId}
+                      disabled={!!playingId || !!playingAllWordId}
                       onClick={(e) => play(word.id, lang === 'en' ? word.word : word.meaning, lang, e)}
                       className={cn(
                         'h-8 px-2 rounded-lg',

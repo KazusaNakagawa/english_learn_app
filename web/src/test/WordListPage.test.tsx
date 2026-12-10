@@ -7,11 +7,19 @@ import WordListPage from '@/pages/WordListPage'
 import { SAMPLE_WORDS } from '@/data/sampleWords'
 import * as AudioService from '@/services/AudioService'
 import { getArchivedWords, getWords } from '@/services/WordRepository'
+import { sentencesInListOrder } from '@/services/sentencePlayback'
 
 vi.mock('@/services/AudioService', () => ({
   playTTS: vi.fn().mockResolvedValue('webspeech'),
   stopTTS: vi.fn(),
 }))
+
+// No pause between clips (loadSettings clamps the stored interval), and each
+// sentence read as English twice, so play-all runs through quickly.
+vi.mock('@/services/SettingsService', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('@/services/SettingsService')>()
+  return { ...actual, loadSettings: () => ({ ...actual.loadSettings(), intervalSec: 0, playPattern: 'en-only' as const }) }
+})
 
 // Short enough for waitFor, long enough to act on the notice before it goes.
 vi.mock('@/lib/ui', () => ({ UNDO_TOAST_MS: 300 }))
@@ -88,6 +96,53 @@ describe('WordListPage', () => {
     expect(await screen.findByText('単語データを読み込めませんでした')).toBeInTheDocument()
     vi.unstubAllGlobals()
     vi.restoreAllMocks()
+  })
+
+  describe('playing every listed word (#326)', () => {
+    const byWord = (a: { word: string }, b: { word: string }) => a.word.localeCompare(b.word)
+
+    beforeEach(() => {
+      vi.mocked(AudioService.stopTTS).mockClear()
+      vi.mocked(AudioService.playTTS).mockReset().mockResolvedValue('webspeech')
+    })
+
+    it('plays the sentences of the filtered words only, in list order', async () => {
+      await renderPage()
+      const letter = SAMPLE_WORDS[0].word[0].toUpperCase()
+      await userEvent.click(screen.getByRole('button', { name: letter }))
+      const listed = SAMPLE_WORDS.filter((w) => w.word.toUpperCase().startsWith(letter)).sort(byWord)
+      const expected = listed.flatMap((w) => sentencesInListOrder(w.sentences)).flatMap((s) => [s.english, s.english])
+      expect(listed.length).toBeLessThan(SAMPLE_WORDS.length) // the filter really narrows the list
+      expect(expected.length).toBeGreaterThan(0)
+
+      await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+
+      await vi.waitFor(() => expect(screen.getByRole('button', { name: '全例文を再生' })).toBeInTheDocument())
+      expect(vi.mocked(AudioService.playTTS).mock.calls.map(([text]) => text)).toEqual(expected)
+    })
+
+    it('stops at once and plays nothing more', async () => {
+      vi.mocked(AudioService.playTTS).mockImplementation(() => new Promise(() => {}))
+      await renderPage()
+      await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+      expect(AudioService.playTTS).toHaveBeenCalledOnce()
+
+      await userEvent.click(screen.getByRole('button', { name: '再生を停止' }))
+
+      expect(AudioService.stopTTS).toHaveBeenCalled()
+      expect(screen.getByRole('button', { name: '全例文を再生' })).toBeInTheDocument()
+      expect(AudioService.playTTS).toHaveBeenCalledOnce()
+    })
+
+    it('disables the per-word buttons and marks the word being played', async () => {
+      vi.mocked(AudioService.playTTS).mockImplementation(() => new Promise(() => {}))
+      await renderPage()
+      await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+
+      for (const button of screen.getAllByTitle('英語を再生')) expect(button).toBeDisabled()
+      const first = [...SAMPLE_WORDS].filter((w) => w.sentences.length > 0).sort(byWord)[0]
+      expect(screen.getByRole('button', { name: `${first.word} — 例文一覧へ` })).toHaveAttribute('aria-current', 'true')
+    })
   })
 
   describe('stopping audio when leaving the page', () => {
