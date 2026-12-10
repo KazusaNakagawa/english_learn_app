@@ -11,7 +11,7 @@ Nothing here is done on the iPhone.
 1. Sign in at <https://dash.cloudflare.com> (a free account is enough).
 2. Workers & Pages > Create > import a repository from GitHub, and pick this repository. Authorizing GitHub is done by the account owner.
 3. Open the new project, then the **設定 (Settings)** tab. In a narrow window the tab is hidden behind the `>` at the right end of the tab bar.
-4. Under **ビルド (Build)** > **ビルド構成 (Build configuration)**, set:
+4. Under **ビルド (Build)**, with **プロダクション (Production)** selected in the switch beside the heading, set **ビルド構成 (Build configuration)**:
 
    | Field | Value |
    | --- | --- |
@@ -23,7 +23,19 @@ Nothing here is done on the iPhone.
 
    Save.
 
-5. Back on the **デプロイ (Deployments)** tab, deploy `develop`. "ビルドを再試行" on an old build may reuse the old settings; start a new deployment if it does. When every stage (initialize, clone, install, build, deploy) is green, the log ends with the URL `https://english-learn-app.<account>.workers.dev`.
+5. Switch to **プレビューのベース (Preview base)** in the same switch. Other branches, pull requests included, build with these settings, which do not inherit the production ones: left at root directory `/`, every pull request gets a failing "Workers Builds" check (`ENOENT ... /opt/buildhome/repo/package.json`). With **プレビューブランチのビルド (Preview branch builds)** on, set:
+
+   | Field | Value |
+   | --- | --- |
+   | Build command | `npm run build` |
+   | Preview command | `npx wrangler versions upload --assets=./dist --name english-learn-app --compatibility-date=2026-12-01` |
+   | Root directory | `web` |
+
+   Save. `versions upload` uploads a version without deploying it to production. To skip pull request builds instead, turn Preview branch builds off.
+
+   Do not put `versions upload` in the production deploy command: `develop` would then upload without ever going live.
+
+6. Back on the **デプロイ (Deployments)** tab, deploy `develop`. "ビルドを再試行" on an old build may reuse the old settings; start a new deployment if it does. When every stage (initialize, clone, install, build, deploy) is green, the log ends with the URL `https://english-learn-app.<account>.workers.dev`.
 
 After that, every push to `develop` deploys.
 
