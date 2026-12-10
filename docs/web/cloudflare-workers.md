@@ -23,6 +23,13 @@ Nothing here is done on the iPhone.
    | Root directory | `web` |
    | Build variables | none |
 
+   In **監視パスを構築する (Build watch paths)** below it, set:
+
+   | Field | Value |
+   | --- | --- |
+   | パスを含む (Include paths) | `web/*` (replace the default `*`) |
+   | パスを除外する (Exclude paths) | `node_modules/**, .git/` (the default) |
+
    Save.
 
 5. Switch to **プレビューのベース (Preview base)** in the same switch and turn **プレビューブランチのビルド (Preview branch builds)** off. Save.
@@ -47,6 +54,7 @@ After that, every push to `develop` deploys.
   | `compatibility_date` | Pins the Workers runtime's behaviour to that date's, so later runtime changes do not alter this Worker. It serves files only, so the date changes nothing today; revisit it if a Worker script is ever added. A future date is rejected. |
 
   `deploy` makes the upload live at once; `versions upload` only uploads.
+- **Watch paths `web/*`**: with the default `*`, every push to `develop` builds and deploys, including changes to `docs/`, `aws/` and the iOS app that cannot change the web app. Only changes under `web/` (which holds `wrangler.jsonc`, `.node-version` and `public/_headers` too) start a build. This is not about cost: static assets are served free and without a request limit, and a build takes about a minute against the Free plan's 3,000 build minutes a month ([Workers Builds limits](https://developers.cloudflare.com/workers/ci-cd/builds/limits-and-pricing/), [static assets billing](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)). To deploy anyway after a change outside `web/`, use 新しいデプロイ (New deployment) on the Deployments tab.
 - **No build variables**: do not add `VITE_VOICEVOX_API_KEY_POC`. Every `VITE_*` value is compiled into the public JS, so anyone with the URL could read the key. Enter a VOICEVOX endpoint and key in the app's Settings on each device instead.
 
 The Node version comes from `web/.node-version` (24, the same as Web CI). Response headers come from `web/public/_headers`, which Workers static assets read: `sw.js`, the manifest and `index.html` are always revalidated so a deploy is noticed, and the hashed files in `assets/` are cached for a year.
