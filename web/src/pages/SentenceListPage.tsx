@@ -8,20 +8,7 @@ import { playTTS, stopTTS, type VoiceType } from '@/services/AudioService'
 import { resolveVoicevox } from '@/lib/voicevox'
 import { loadSettings } from '@/services/SettingsService'
 import { useWord } from '@/hooks/useWords'
-import type { Sentence } from '@/types/word'
-
-// ---- Helpers ----
-
-function groupByCategory(sentences: Sentence[]): [string, Sentence[]][] {
-  const map = new Map<string, Sentence[]>()
-  for (const s of sentences) {
-    const key = s.category || 'その他'
-    const arr = map.get(key) ?? []
-    arr.push(s)
-    map.set(key, arr)
-  }
-  return [...map.entries()].sort(([a], [b]) => a.localeCompare(b))
-}
+import { groupByCategory, pauseBetweenSentences, playSentence } from '@/services/sentencePlayback'
 
 // ---- Page ----
 
@@ -100,55 +87,16 @@ export default function SentenceListPage() {
     }
   }
 
-  function sleep(sec: number) {
-    return new Promise<void>((resolve) => setTimeout(resolve, sec * 1000))
-  }
-
   async function startPlaybackFrom(startIndex: number) {
     if (playingId) { doStop(); return }
     const isCancelled = beginRun()
     for (let i = startIndex; i < flatSentences.length; i++) {
+      if (i > startIndex) await pauseBetweenSentences(s, isCancelled)
       if (isCancelled()) break
       const sentence = flatSentences[i]
       setPlayingId(sentence.id)
       try {
-        // 1st EN
-        await playTTS(sentence.english, {
-          voice: s.enVoice as VoiceType,
-          speakerId: s.voicevoxStyle,
-          ...voicevox,
-          lang: 'en',
-        })
-        if (isCancelled()) break
-        await sleep(s.intervalSec)
-        if (isCancelled()) break
-
-        if (s.playPattern === 'bilingual') {
-          // EN → JA → EN
-          await playTTS(sentence.japanese, {
-            voice: s.jaVoice as VoiceType,
-            speakerId: s.voicevoxStyle,
-            ...voicevox,
-            lang: 'ja',
-          })
-          if (isCancelled()) break
-          await sleep(s.intervalSec)
-          if (isCancelled()) break
-          await playTTS(sentence.english, {
-            voice: s.enVoice as VoiceType,
-            speakerId: s.voicevoxStyle,
-            ...voicevox,
-            lang: 'en',
-          })
-        } else {
-          // EN → EN
-          await playTTS(sentence.english, {
-            voice: s.enVoice as VoiceType,
-            speakerId: s.voicevoxStyle,
-            ...voicevox,
-            lang: 'en',
-          })
-        }
+        await playSentence(sentence, s, isCancelled)
       } catch (err) {
         if (!isCancelled()) console.error('[SentenceListPage] sentence playback failed:', err)
         break

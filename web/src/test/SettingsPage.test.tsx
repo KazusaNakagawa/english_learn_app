@@ -376,12 +376,14 @@ describe('SettingsPage', () => {
     const ttsHealth = (status: string) => ({ ok: true, status: 200, json: async () => ({ app: 'english-learn-app', tts: { status }, claude: { installed: true, loggedIn: true } }) })
 
     it('shows the local voice status while English male or Japanese female is selected', async () => {
+      saveSettings({ enVoice: 'male' })
       vi.stubGlobal('fetch', vi.fn(async () => ttsHealth('ready')))
       await renderPage()
       expect(await screen.findByText('英語の男性・日本語の女性をローカル音声で読み上げます')).toBeInTheDocument()
     })
 
     it('shows the uv steps when uv is missing', async () => {
+      saveSettings({ jaVoice: 'female' })
       vi.stubGlobal('fetch', vi.fn(async () => ttsHealth('uv-missing')))
       await renderPage()
       expect(await screen.findByText(/uv が必要です/)).toBeInTheDocument()
