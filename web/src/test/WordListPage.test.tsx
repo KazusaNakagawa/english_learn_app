@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react'
+import { fireEvent, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router'
 import { IDBFactory } from 'fake-indexeddb'
@@ -142,6 +142,67 @@ describe('WordListPage', () => {
       for (const button of screen.getAllByTitle('英語を再生')) expect(button).toBeDisabled()
       const first = [...SAMPLE_WORDS].filter((w) => w.sentences.length > 0).sort(byWord)[0]
       expect(screen.getByRole('button', { name: `${first.word} — 例文一覧へ` })).toHaveAttribute('aria-current', 'true')
+    })
+
+    describe('the now-playing bar (#333)', () => {
+      let pending: (() => void)[] = []
+      const bar = () => screen.queryByRole('region', { name: '再生中' })
+
+      beforeEach(() => {
+        pending = []
+        vi.mocked(AudioService.playTTS).mockImplementation(() => new Promise((r) => { pending.push(() => r('webspeech')) }))
+      })
+
+      it('is not shown until play-all starts', async () => {
+        await renderPage()
+        expect(bar()).toBeNull()
+      })
+
+      it('shows the sentence being read, and switches as the next one starts', async () => {
+        const word = [...SAMPLE_WORDS].filter((w) => w.sentences.length > 1).sort(byWord)[0]
+        const [first, second] = sentencesInListOrder(word.sentences)
+        await renderPage()
+        await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+
+        const region = bar()!
+        expect(region).toHaveTextContent(word.word)
+        expect(region).toHaveTextContent(first.english)
+        expect(region).toHaveTextContent(first.japanese)
+        expect(region).toHaveTextContent(`1 / ${word.sentences.length}`)
+
+        // The en-only pattern reads each sentence twice.
+        pending.shift()!()
+        await vi.waitFor(() => expect(pending).toHaveLength(1))
+        pending.shift()!()
+
+        await vi.waitFor(() => expect(bar()).toHaveTextContent(second.english))
+        expect(bar()).toHaveTextContent(second.japanese)
+        expect(bar()).toHaveTextContent(`2 / ${word.sentences.length}`)
+      })
+
+      it('stops play-all from its own button and goes away', async () => {
+        await renderPage()
+        await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+
+        await userEvent.click(within(bar()!).getByRole('button', { name: '停止' }))
+
+        expect(AudioService.stopTTS).toHaveBeenCalled()
+        expect(bar()).toBeNull()
+        expect(screen.getByRole('button', { name: '全例文を再生' })).toBeInTheDocument()
+      })
+
+      it('scrolls back to the word being read when tapped', async () => {
+        const word = [...SAMPLE_WORDS].filter((w) => w.sentences.length > 0).sort(byWord)[0]
+        await renderPage()
+        await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+        const card = screen.getByRole('button', { name: `${word.word} — 例文一覧へ` })
+        const scroll = vi.spyOn(card, 'scrollIntoView')
+
+        await userEvent.click(within(bar()!).getByRole('button', { name: `再生中の「${word.word}」へ移動` }))
+
+        expect(scroll).toHaveBeenCalled()
+        expect(mockNavigate).not.toHaveBeenCalled()
+      })
     })
 
     describe('following the list as it changes', () => {
