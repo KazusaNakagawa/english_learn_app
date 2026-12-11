@@ -135,7 +135,7 @@ export default function SentenceListPage() {
           <p className="text-3xl font-bold tracking-tight">{word.word}</p>
           <p className="text-sm text-muted-foreground font-mono">{word.phonetic}</p>
           <p className="text-base text-[var(--ios-blue)]">{word.meaning}</p>
-          <div className="flex justify-center gap-3 pt-2">
+          <div className="flex flex-wrap justify-center gap-2 pt-2">
             {(['en', 'ja'] as const).map((lang) => {
               const key = `word-${lang}`
               const isPlaying = playingId === key
