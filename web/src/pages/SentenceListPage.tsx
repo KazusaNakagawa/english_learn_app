@@ -177,7 +177,7 @@ export default function SentenceListPage() {
             >
               {isAnyPlaying
                 ? <><Square size={14} className="mr-1" fill="currentColor" />停止</>
-                : <><Play size={14} className="mr-1" fill="currentColor" />全て</>}
+                : <><Play size={14} className="mr-1" fill="currentColor" />全例文</>}
             </Button>
           </div>
         </div>

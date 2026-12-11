@@ -255,7 +255,7 @@ export default function WordListPage() {
           >
             {playingAllWordId
               ? <><Square size={12} className="mr-1" fill="currentColor" />停止</>
-              : <><Play size={12} className="mr-1" fill="currentColor" />全て再生</>}
+              : <><Play size={12} className="mr-1" fill="currentColor" />全例文</>}
           </Button>
         </div>
       </header>
