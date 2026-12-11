@@ -1,0 +1,599 @@
+@ search
+I searched everywhere for my glasses. | 眼鏡をあちこち探し回った。 | 日常会話
+Search the internet for cheap flights. | 安い航空券をネットで検索してみて。 | 旅行
+The police searched the house. | 警察はその家を捜索した。 | 法律
+She is searching for a new job. | 彼女は新しい仕事を探している。 | キャリア
+Type a word into the search box. | 検索ボックスに単語を入力してください。 | テクノロジー
+Rescue teams searched for survivors. | 救助隊は生存者を捜索した。 | 安全
+We searched the shop for the right gift. | 店中を見て回ってぴったりの贈り物を探した。 | 買い物
+Scientists are searching for life on other planets. | 科学者たちはほかの惑星で生命を探している。 | 科学
+He searched his memory for her name. | 彼は彼女の名前を思い出そうとした。 | 一般的な使い方
+Many people search for meaning in their work. | 多くの人が仕事に意味を求めている。 | 人生の教訓
+
+@ select
+Select a size from the menu. | メニューからサイズを選んでください。 | 買い物
+She was selected for the national team. | 彼女は代表チームに選ばれた。 | スポーツ
+Select the text you want to copy. | コピーしたいテキストを選択してください。 | テクノロジー
+The museum shows a select group of paintings. | その美術館は選りすぐりの絵画を展示している。 | 芸術
+Only a few students are selected each year. | 毎年選ばれる生徒はわずかだ。 | 教育
+We selected a hotel close to the beach. | 浜辺に近いホテルを選んだ。 | 旅行
+Select your language to continue. | 続けるには言語を選択してください。 | テクノロジー
+The committee selected three finalists. | 委員会は三人の最終候補者を選んだ。 | イベント
+Select fresh vegetables for the salad. | サラダには新鮮な野菜を選ぼう。 | 料理
+Candidates are selected based on experience. | 候補者は経験をもとに選ばれる。 | キャリア
+
+@ send
+I'll send you the file by email. | ファイルはメールで送ります。 | ビジネス
+Please send my regards to your family. | ご家族によろしくお伝えください。 | 日常会話
+My parents sent me a package. | 両親が荷物を送ってくれた。 | 家族
+The teacher sent him to the principal's office. | 先生は彼を校長室に行かせた。 | 教育
+We'll send someone to fix it tomorrow. | 明日、修理の者を伺わせます。 | ビジネス
+Don't forget to send a thank-you card. | お礼状を送るのを忘れないで。 | 一般的な使い方
+The message was sent at midnight. | そのメッセージは真夜中に送信された。 | テクノロジー
+They sent aid to the earthquake victims. | 彼らは地震の被災者に支援物資を送った。 | 社会
+Can you send me the address? | 住所を送ってもらえる？ | 日常会話
+The doctor sent me for an X-ray. | 医師にレントゲンを撮るように言われた。 | 医療
+
+@ share
+Can we share a table? | 相席してもいいですか？ | レストラン
+Thanks for sharing your story. | お話を聞かせてくれてありがとう。 | 日常会話
+I share an apartment with two friends. | 友人二人とアパートをシェアしている。 | 不動産
+Let's share the cost of the taxi. | タクシー代を割り勘にしよう。 | 旅行
+She shared the photos on social media. | 彼女はSNSでその写真を共有した。 | テクノロジー
+We share the same interests. | 私たちは同じ趣味を持っている。 | 一般的な使い方
+Please share your ideas with the team. | チームにアイデアを共有してください。 | ビジネス
+Children should learn to share their toys. | 子どもはおもちゃを貸し合うことを学ぶべきだ。 | 家族
+He bought shares in a tech company. | 彼はIT企業の株を買った。 | 金融
+A joy shared is a joy doubled. | 分かち合った喜びは二倍になる。 | 人生の教訓
+
+@ show
+Can you show me how to use this? | これの使い方を教えてもらえますか？ | 日常会話
+Please show your passport at the counter. | カウンターでパスポートを提示してください。 | 旅行
+The data shows a clear trend. | データははっきりした傾向を示している。 | ビジネス
+We watched a TV show about animals. | 動物のテレビ番組を見た。 | 文化
+She showed great courage. | 彼女は大きな勇気を見せた。 | 励まし
+Let me show you around the office. | オフィスを案内しますね。 | ビジネス
+The study shows that exercise improves sleep. | その研究は運動で睡眠が改善することを示している。 | 健康
+The map shows the way to the museum. | 地図に美術館への道が載っている。 | 旅行
+He showed up late for the meeting. | 彼は会議に遅れて現れた。 | ビジネス
+Actions show more than words. | 行動は言葉以上に多くを語る。 | 人生の教訓
+
+@ simplify
+We need to simplify the process. | 手続きを簡単にする必要がある。 | ビジネス
+Can you simplify your explanation? | もっとわかりやすく説明してもらえますか？ | 教育
+Simplify the fraction. | その分数を約分しなさい。 | 教育
+The new app simplifies online shopping. | 新しいアプリでネットショッピングが簡単になる。 | テクノロジー
+She simplified her life by owning less. | 彼女は持ち物を減らして暮らしをシンプルにした。 | 人生の教訓
+The form has been simplified. | 用紙はわかりやすくなった。 | 一般的な使い方
+They simplified the rules for children. | 子ども向けにルールを簡単にした。 | スポーツ
+This tool simplifies tax calculations. | このツールを使えば税金の計算が楽になる。 | 金融
+The recipe was simplified for beginners. | そのレシピは初心者向けに簡単にされた。 | 料理
+Don't simplify the problem too much. | 問題を単純化しすぎないように。 | ビジネス
+
+@ speak
+Do you speak English? | 英語を話せますか？ | 旅行
+Could you speak more slowly, please? | もう少しゆっくり話していただけますか？ | 日常会話
+May I speak to the manager? | 責任者の方とお話しできますか？ | 買い物
+She spoke at the conference yesterday. | 彼女は昨日の会議で講演した。 | ビジネス
+I need to speak with you in private. | 二人だけで話したいことがある。 | ビジネス
+Speak up if you have an idea. | アイデアがあれば遠慮なく言ってね。 | 励まし
+Actions speak louder than words. | 行動は言葉よりも雄弁だ。 | 人生の教訓
+Generally speaking, the weather here is mild. | 一般的に言って、ここの気候は穏やかだ。 | 天気
+He speaks three languages. | 彼は三か国語を話す。 | 教育
+We're not speaking to each other right now. | 私たちは今、口をきいていない。 | 家族
+
+@ start
+What time does the movie start? | 映画は何時に始まりますか？ | 文化
+I started learning Japanese last year. | 去年、日本語の勉強を始めた。 | 教育
+She started her own business. | 彼女は自分で事業を始めた。 | ビジネス
+The car won't start. | 車のエンジンがかからない。 | 日常会話
+Let's start with a quick introduction. | まずは簡単な自己紹介から始めましょう。 | ビジネス
+It started raining in the afternoon. | 午後に雨が降り始めた。 | 天気
+It's never too late to start again. | やり直すのに遅すぎることはない。 | 励まし
+The race starts at nine. | レースは九時にスタートする。 | スポーツ
+Start your day with a healthy breakfast. | 健康的な朝食で一日を始めよう。 | 健康
+Who started the fight? | けんかを始めたのは誰？ | 家族
+
+@ stop
+Please stop talking. | 話すのをやめてください。 | 教育
+The bus stops in front of the school. | バスは学校の前に止まる。 | 旅行
+It finally stopped raining. | やっと雨がやんだ。 | 天気
+He stopped smoking ten years ago. | 彼は十年前にたばこをやめた。 | 健康
+Stop! There's a car coming. | 止まって！車が来るよ。 | 安全
+Let's stop for a coffee. | ちょっとコーヒーでも飲んでいこう。 | 日常会話
+I couldn't stop laughing. | 笑いが止まらなかった。 | 日常会話
+The next stop is Shinjuku. | 次の停車駅は新宿です。 | 旅行
+Nothing can stop us now. | もう誰にも私たちは止められない。 | 励まし
+The app stopped working after the update. | アップデートの後、アプリが動かなくなった。 | テクノロジー
+
+@ strengthen
+Exercise strengthens your muscles. | 運動は筋肉を強くする。 | 健康
+The trip strengthened our friendship. | その旅で私たちの友情は深まった。 | 旅行
+We need to strengthen our security. | セキュリティを強化する必要がある。 | テクノロジー
+The two countries strengthened their ties. | 両国は関係を強化した。 | 政治
+Reading strengthens your understanding of grammar. | 読書をすると文法の理解が深まる。 | 教育
+The bridge was strengthened after the earthquake. | 地震の後、その橋は補強された。 | 安全
+Hard times can strengthen a family. | つらい時期が家族の絆を強めることもある。 | 家族
+The new evidence strengthened her case. | 新しい証拠で彼女の主張が有利になった。 | 法律
+The company strengthened its position in the market. | その会社は市場での地位を固めた。 | ビジネス
+Facing your fears strengthens you. | 恐れに向き合うと強くなれる。 | 人生の教訓
+
+@ study
+I study English every morning. | 毎朝英語を勉強している。 | 教育
+She studies medicine at university. | 彼女は大学で医学を学んでいる。 | 教育
+A new study shows that coffee may be good for you. | 新しい研究によると、コーヒーは体に良いかもしれない。 | 健康
+He studied the map carefully. | 彼は地図をじっくり見た。 | 旅行
+Scientists are studying the effects of climate change. | 科学者たちは気候変動の影響を研究している。 | 環境
+Let's study for the test together. | 一緒にテスト勉強をしよう。 | 教育
+The study was published in a medical journal. | その研究は医学誌に掲載された。 | 医療
+He's in the study reading a book. | 彼は書斎で本を読んでいる。 | 家族
+We studied the market before launching the product. | 製品を出す前に市場を調査した。 | ビジネス
+I'm studying to become a nurse. | 看護師になるために勉強している。 | キャリア
+
+@ submit
+Please submit your report by Friday. | 金曜日までに報告書を提出してください。 | ビジネス
+I submitted my application online. | ネットで申し込みを済ませた。 | キャリア
+Click "Submit" to send the form. | フォームを送信するには「送信」をクリックしてください。 | テクノロジー
+Students must submit their homework on time. | 生徒は期限どおりに宿題を提出しなければならない。 | 教育
+She submitted a story to the magazine. | 彼女はその雑誌に小説を投稿した。 | 文化
+The plan was submitted to the city council. | その計画は市議会に提出された。 | 政治
+He refused to submit to the pressure. | 彼は圧力に屈しなかった。 | 人生の教訓
+Have you submitted your expenses yet? | 経費精算はもう出した？ | ビジネス
+The research paper was submitted last week. | その論文は先週投稿された。 | 科学
+Please submit any questions in advance. | ご質問は事前にお寄せください。 | イベント
+
+@ succeed
+If you work hard, you will succeed. | 努力すれば成功するよ。 | 励まし
+She succeeded in passing the exam. | 彼女は試験に合格した。 | 教育
+The plan succeeded beyond our hopes. | 計画は期待以上にうまくいった。 | ビジネス
+He succeeded his father as president. | 彼は父の後を継いで社長になった。 | ビジネス
+Few new restaurants succeed. | 成功する新しいレストランは少ない。 | レストラン
+To succeed, you need patience. | 成功するには忍耐が必要だ。 | 人生の教訓
+The team succeeded in winning the title. | チームは優勝を果たした。 | スポーツ
+The surgery succeeded. | 手術は成功した。 | 医療
+I hope you succeed in your new job. | 新しい仕事でうまくいくといいね。 | キャリア
+The attack failed but the second attempt succeeded. | その攻撃は失敗したが、二度目の挑戦は成功した。 | 一般的な使い方
+
+@ teach
+She teaches math at a high school. | 彼女は高校で数学を教えている。 | 教育
+Can you teach me how to cook this? | これの作り方を教えてくれる？ | 料理
+My father taught me to ride a bike. | 父が自転車の乗り方を教えてくれた。 | 家族
+Experience is the best teacher. | 経験こそ最良の教師だ。 | 人生の教訓
+He teaches yoga on weekends. | 彼は週末にヨガを教えている。 | 健康
+The story teaches us to be kind. | その物語は親切であることの大切さを教えてくれる。 | 文化
+Mistakes teach us a lot. | 失敗から学ぶことは多い。 | 人生の教訓
+She taught herself to play the piano. | 彼女は独学でピアノを弾けるようになった。 | 芸術
+The course teaches basic coding skills. | その講座ではプログラミングの基礎を教える。 | テクノロジー
+That'll teach him to be late! | これで彼も遅刻はこりごりだろう！ | 日常会話
+
+@ think
+I think it's going to rain. | 雨が降りそうだと思う。 | 天気
+What do you think of my idea? | 私のアイデアをどう思う？ | ビジネス
+Let me think about it. | ちょっと考えさせて。 | 日常会話
+I'm thinking of moving to Kyoto. | 京都に引っ越そうかと考えている。 | 不動産
+Think before you speak. | 話す前に考えなさい。 | 人生の教訓
+She thinks very highly of her teacher. | 彼女は先生をとても尊敬している。 | 教育
+I can't think of his name. | 彼の名前が思い出せない。 | 日常会話
+Thinking positively helps reduce stress. | 前向きに考えるとストレスが減る。 | 健康
+We need to think outside the box. | 型にとらわれずに考える必要がある。 | ビジネス
+I didn't think you would come. | あなたが来るとは思わなかった。 | 日常会話
+
+@ train
+He trains at the gym three times a week. | 彼は週三回ジムで鍛えている。 | スポーツ
+New staff are trained for two weeks. | 新しいスタッフは二週間研修を受ける。 | キャリア
+We trained our dog to sit. | 犬に「おすわり」をしつけた。 | 家族
+She is training to be a pilot. | 彼女はパイロットになる訓練を受けている。 | キャリア
+The model was trained on millions of images. | そのモデルは何百万枚もの画像で学習された。 | テクノロジー
+We took the train to Osaka. | 大阪まで電車で行った。 | 旅行
+Doctors train for many years. | 医師は何年も研修を積む。 | 医療
+Train your mind to stay calm. | 落ち着いていられるよう心を鍛えよう。 | 人生の教訓
+The team trained hard for the final. | チームは決勝に向けて厳しい練習をした。 | スポーツ
+All employees are trained in first aid. | 社員は全員、応急手当の訓練を受けている。 | 安全
+
+@ try
+Can I try this on? | これを試着してもいいですか？ | 買い物
+Try to get some sleep. | 少し眠るようにしてみて。 | 健康
+I tried calling you, but you didn't answer. | 電話してみたけど、出なかったね。 | 日常会話
+You should try the local food. | 地元の料理を食べてみるといいよ。 | 旅行
+Just try your best. | とにかくベストを尽くして。 | 励まし
+Have you tried restarting the computer? | パソコンを再起動してみましたか？ | テクノロジー
+Let's try a different approach. | 別のやり方を試してみよう。 | ビジネス
+I'd like to try surfing someday. | いつかサーフィンをやってみたい。 | スポーツ
+She tried hard not to cry. | 彼女は泣かないように必死にこらえた。 | 一般的な使い方
+If at first you don't succeed, try again. | 最初はうまくいかなくても、もう一度やってみよう。 | 人生の教訓
+
+@ turn | 回す、曲がる、〜になる
+Turn left at the next corner. | 次の角を左に曲がってください。 | 旅行
+Please turn off your phone. | 携帯電話の電源をお切りください。 | テクノロジー
+It's your turn. | あなたの番だよ。 | 日常会話
+The leaves turn red in autumn. | 秋には葉が赤くなる。 | 環境
+She turned thirty last week. | 彼女は先週三十歳になった。 | 家族
+Turn the key to the right. | 鍵を右に回してください。 | 日常会話
+He turned down the job offer. | 彼はその仕事の申し出を断った。 | キャリア
+Things turned out well in the end. | 最後には物事はうまくいった。 | 人生の教訓
+Turn the page and read the next part. | ページをめくって次の部分を読んでください。 | 教育
+The weather turned cold suddenly. | 天気が急に寒くなった。 | 天気
+
+@ walk
+I walk to work every day. | 毎日歩いて会社に行く。 | 健康
+Let's take a walk in the park. | 公園を散歩しよう。 | 日常会話
+The station is a ten-minute walk from here. | 駅はここから歩いて十分だ。 | 旅行
+My baby started walking last month. | 赤ちゃんは先月歩き始めた。 | 家族
+I walk the dog every morning. | 毎朝犬の散歩をしている。 | 日常会話
+He walked me home after the party. | パーティーの後、彼が家まで送ってくれた。 | 日常会話
+Walking is good for your heart. | 歩くことは心臓に良い。 | 健康
+People from all walks of life came to the event. | さまざまな立場の人々がそのイベントに来た。 | 社会
+Can you walk me through the process? | 手順を一つずつ説明してもらえますか？ | ビジネス
+We walked along the beach at sunset. | 夕暮れに浜辺を歩いた。 | 旅行
+
+@ want | 欲しい、望む
+I want a cup of coffee. | コーヒーが一杯飲みたい。 | 日常会話
+What do you want to do this weekend? | 今週末は何をしたい？ | 日常会話
+She wants to be a doctor. | 彼女は医者になりたいと思っている。 | キャリア
+Do you want me to help you? | 手伝おうか？ | 日常会話
+My parents want me to come home for New Year. | 両親は私にお正月に帰ってきてほしいと思っている。 | 家族
+I don't want to be late. | 遅れたくない。 | 日常会話
+The company wants to expand overseas. | その会社は海外展開を望んでいる。 | ビジネス
+Everyone wants to be happy. | 誰もが幸せになりたいと思っている。 | 人生の教訓
+I want to learn more about Japanese history. | 日本の歴史についてもっと知りたい。 | 教育
+Do you want anything from the store? | お店で何か買ってきてほしいものある？ | 買い物
+
+@ watch | （じっと）見る、見守る
+We watched a movie last night. | 昨夜、映画を見た。 | 文化
+Watch your step. | 足元に気をつけて。 | 安全
+Can you watch my bag for a minute? | ちょっとかばんを見ていてもらえる？ | 日常会話
+I watch the news every morning. | 毎朝ニュースを見ている。 | 社会
+She bought a new watch. | 彼女は新しい腕時計を買った。 | 買い物
+Watch out! There's a car coming. | 危ない！車が来るよ。 | 安全
+I'm watching my weight. | 体重に気をつけている。 | 健康
+We watched the sun go down. | 夕日が沈むのを眺めた。 | 旅行
+Could you watch the kids tonight? | 今夜、子どもたちを見ていてもらえる？ | 家族
+Let's watch the game together. | 一緒に試合を見よう。 | スポーツ
+
+@ win
+Our team won the game. | 私たちのチームは試合に勝った。 | スポーツ
+She won first prize in the contest. | 彼女はコンテストで一等賞を取った。 | イベント
+He won the election by a small margin. | 彼は僅差で選挙に勝った。 | 政治
+You can't win them all. | いつも勝てるわけではない。 | 人生の教訓
+I won a free trip to Hawaii. | ハワイ旅行が当たった。 | 旅行
+The company won a big contract. | その会社は大きな契約を勝ち取った。 | ビジネス
+The film won three awards. | その映画は三つの賞を受賞した。 | 芸術
+It's not about winning; it's about trying. | 勝つことより挑戦することが大切だ。 | 励まし
+She won the hearts of the audience. | 彼女は観客の心をつかんだ。 | 芸術
+We need to win back our customers' trust. | 顧客の信頼を取り戻す必要がある。 | ビジネス
+
+@ write
+Please write your name here. | ここにお名前を書いてください。 | 一般的な使い方
+She writes for a travel magazine. | 彼女は旅行雑誌に記事を書いている。 | 旅行
+I'll write you an email tonight. | 今夜メールを書くね。 | 日常会話
+He wrote a book about his life. | 彼は自分の人生について本を書いた。 | 文化
+Write down the key points. | 要点を書き留めてください。 | 教育
+She wrote the song when she was sixteen. | 彼女は十六歳のときにその曲を書いた。 | 芸術
+The doctor wrote me a prescription. | 医師は処方箋を書いてくれた。 | 医療
+Writing every day improves your skills. | 毎日書くと文章力が上がる。 | 教育
+He writes code for a game company. | 彼はゲーム会社でプログラムを書いている。 | テクノロジー
+Writing down your worries can help you feel calmer. | 悩みを書き出すと気持ちが落ち着くことがある。 | 健康
+
+@ negotiate
+We negotiated a better price. | 交渉して値段を下げてもらった。 | 買い物
+The two countries are negotiating a trade deal. | 両国は貿易協定の交渉をしている。 | 政治
+She negotiated a higher salary. | 彼女は交渉して給料を上げてもらった。 | キャリア
+Don't be afraid to negotiate. | 交渉することを恐れないで。 | ビジネス
+The union negotiated with the company for weeks. | 組合は何週間も会社と交渉した。 | ビジネス
+We negotiated the terms of the contract. | 契約の条件を交渉した。 | 法律
+The driver negotiated the narrow road carefully. | 運転手は狭い道を慎重に通り抜けた。 | 旅行
+Parents often negotiate bedtimes with their kids. | 親は寝る時間について子どもと話し合うことが多い。 | 家族
+Can the rent be negotiated? | 家賃は交渉できますか？ | 不動産
+Good listening helps you negotiate. | よく聞くことが交渉の助けになる。 | 人生の教訓
+
+@ allocate
+We allocated more money to education. | 教育により多くの予算を割り当てた。 | 政治
+Each team was allocated a meeting room. | 各チームに会議室が一つずつ割り当てられた。 | ビジネス
+Allocate time for rest in your schedule. | スケジュールに休む時間を確保しよう。 | 健康
+Seats are allocated on a first-come basis. | 座席は先着順に割り当てられる。 | イベント
+The government allocated funds for the new hospital. | 政府は新病院のための資金を割り当てた。 | 医療
+How should we allocate our budget? | 予算をどう配分すべきだろう？ | ビジネス
+The computer allocates memory to each program. | コンピューターは各プログラムにメモリを割り当てる。 | テクノロジー
+Rooms are allocated when you check in. | 部屋はチェックイン時に割り当てられる。 | 旅行
+She allocates part of her salary to savings. | 彼女は給料の一部を貯金に回している。 | 金融
+Teachers allocate tasks to each group. | 先生は各グループに課題を割り振る。 | 教育
+
+@ facilitate
+The new road will facilitate trade. | 新しい道路で交易がしやすくなる。 | 経済
+She facilitated the workshop. | 彼女がそのワークショップの進行役を務めた。 | ビジネス
+Technology facilitates communication. | テクノロジーはコミュニケーションを円滑にする。 | テクノロジー
+Good lighting facilitates reading. | 良い照明があると読書がしやすい。 | 一般的な使い方
+The agency facilitates adoption. | その機関は養子縁組を支援している。 | 家族
+Visa rules were changed to facilitate tourism. | 観光を促進するためにビザの規則が変わった。 | 旅行
+The teacher facilitated the discussion. | 先生は話し合いの進行を助けた。 | 教育
+This medicine facilitates healing. | この薬は治りを早める。 | 医療
+Clear rules facilitate cooperation. | 明確なルールは協力を促す。 | 社会
+The new software facilitates online payments. | 新しいソフトでオンライン決済がしやすくなる。 | 金融
+
+@ integrate
+The app integrates with your calendar. | そのアプリはカレンダーと連携できる。 | テクノロジー
+We need to integrate the two systems. | 二つのシステムを統合する必要がある。 | テクノロジー
+Immigrants often find it hard to integrate. | 移民は社会になじむのに苦労することが多い。 | 社会
+The school integrates art into every subject. | その学校はどの教科にも芸術を取り入れている。 | 教育
+Try to integrate exercise into your daily routine. | 運動を毎日の習慣に取り入れてみよう。 | 健康
+The two companies were integrated last year. | その二社は昨年統合された。 | ビジネス
+The design integrates old and new styles. | そのデザインは古い様式と新しい様式を融合させている。 | 芸術
+He quickly integrated into the team. | 彼はすぐにチームに溶け込んだ。 | キャリア
+The city is working to integrate public transport. | 市は公共交通機関の一体化に取り組んでいる。 | 旅行
+Integrate new words into your conversations. | 新しい単語を会話に取り入れよう。 | 教育
+
+@ optimize
+We optimized the website for mobile phones. | ウェブサイトをスマートフォン向けに最適化した。 | テクノロジー
+How can we optimize our schedule? | どうすれば予定を最適化できるだろう？ | ビジネス
+The app optimizes your battery use. | そのアプリは電池の使い方を最適化する。 | テクノロジー
+Athletes optimize their diet for performance. | アスリートは成績を上げるために食事を最適化する。 | スポーツ
+The company optimized its delivery routes. | その会社は配送ルートを効率化した。 | ビジネス
+Optimize your study time with short breaks. | こまめに休憩を入れて勉強時間を有効に使おう。 | 教育
+We need to optimize the code to run faster. | もっと速く動くようにコードを最適化する必要がある。 | テクノロジー
+Farmers optimize water use with sensors. | 農家はセンサーを使って水の使い方を最適化している。 | 環境
+She optimized her budget to save more. | 彼女はもっと貯金できるよう家計を見直した。 | 金融
+The hospital optimized its waiting times. | その病院は待ち時間を短くした。 | 医療
+
+@ innovate
+Companies must innovate to survive. | 企業は生き残るために革新し続けなければならない。 | ビジネス
+The startup innovated in online education. | そのスタートアップはオンライン教育に新風を吹き込んだ。 | 教育
+We need to innovate, not copy. | まねをするのではなく、新しいものを生み出す必要がある。 | ビジネス
+Japan has innovated in robot technology. | 日本はロボット技術で革新を起こしてきた。 | テクノロジー
+The chef loves to innovate with local food. | そのシェフは地元の食材で新しい料理を生み出すのが好きだ。 | 料理
+Small teams can innovate quickly. | 小さなチームは素早く革新を起こせる。 | ビジネス
+Artists innovate by breaking the rules. | 芸術家はルールを破ることで新しいものを生む。 | 芸術
+The car industry is innovating with electric engines. | 自動車業界は電気モーターで革新を進めている。 | 環境
+Schools should encourage students to innovate. | 学校は生徒が新しい発想をするよう促すべきだ。 | 教育
+To innovate, you need to accept failure. | 革新するには失敗を受け入れる必要がある。 | 人生の教訓
+
+@ collaborate
+We collaborated with a local artist. | 地元の芸術家と協力した。 | 芸術
+The two schools collaborate on research. | 二つの学校は研究で協力している。 | 教育
+Scientists from ten countries collaborated on the project. | 十か国の科学者がそのプロジェクトで協力した。 | 科学
+Online tools make it easy to collaborate. | オンラインツールを使えば共同作業が簡単になる。 | テクノロジー
+She collaborated with a famous singer on the album. | 彼女はそのアルバムで有名な歌手と共演した。 | 芸術
+Departments must collaborate to solve this problem. | この問題を解決するには部署同士が協力しなければならない。 | ビジネス
+Doctors and nurses collaborate to care for patients. | 医師と看護師は協力して患者の世話をする。 | 医療
+The brands collaborated on a new shoe. | その二つのブランドが共同で新しい靴を作った。 | 買い物
+Kids learn to collaborate through group games. | 子どもはグループ遊びを通して協力することを学ぶ。 | 家族
+We collaborate closely with our suppliers. | 当社は取引先と緊密に連携している。 | ビジネス
+
+@ delegate
+A good manager knows how to delegate. | 良い管理職は仕事の任せ方を知っている。 | ビジネス
+She delegated the task to her assistant. | 彼女はその作業をアシスタントに任せた。 | ビジネス
+Learn to delegate so you don't burn out. | 燃え尽きないように人に任せることを覚えよう。 | 健康
+He was chosen as a delegate to the conference. | 彼は会議の代表に選ばれた。 | 政治
+I delegated the cooking to my husband tonight. | 今夜の料理は夫に任せた。 | 家族
+Parents can delegate small chores to children. | 親は子どもにちょっとした家事を任せることができる。 | 家族
+The power to make decisions was delegated to the team. | 意思決定の権限はチームに委ねられた。 | ビジネス
+Delegates from fifty countries attended. | 五十か国の代表が出席した。 | 政治
+Don't delegate work you don't understand. | 自分が理解していない仕事を人に任せないように。 | キャリア
+She finds it hard to delegate. | 彼女は人に仕事を任せるのが苦手だ。 | キャリア
+
+@ supervise
+She supervises a team of ten people. | 彼女は十人のチームを監督している。 | ビジネス
+Children must be supervised at the pool. | プールでは子どもから目を離さないでください。 | 安全
+The professor supervised my research. | 教授が私の研究を指導した。 | 教育
+Who will supervise the project? | 誰がそのプロジェクトを監督するのですか？ | ビジネス
+A teacher supervised the exam. | 先生が試験の監督をした。 | 教育
+He supervises the night shift. | 彼は夜勤の責任者だ。 | キャリア
+Workers are supervised closely on the site. | 現場では作業員がしっかり監督されている。 | 安全
+Young doctors are supervised by senior staff. | 若い医師は先輩の指導を受ける。 | 医療
+She supervised the building of the new school. | 彼女は新しい校舎の建設を監督した。 | 社会
+Please supervise the kids while I cook. | 料理している間、子どもたちを見ていてね。 | 家族
+
+@ coordinate
+She coordinates events for the company. | 彼女は会社のイベントの取りまとめをしている。 | イベント
+We need to coordinate our schedules. | 予定を調整する必要がある。 | ビジネス
+The police coordinated with the fire department. | 警察は消防と連携した。 | 安全
+Dancers must coordinate their movements. | ダンサーは動きをそろえなければならない。 | 芸術
+He coordinated the rescue effort. | 彼は救助活動の指揮をとった。 | 安全
+Can you coordinate with the other team? | 相手のチームと調整してもらえますか？ | ビジネス
+Her clothes are always well coordinated. | 彼女の服はいつも上手にコーディネートされている。 | 買い物
+The project is coordinated from Tokyo. | プロジェクトは東京から統括されている。 | ビジネス
+Babies slowly learn to coordinate their hands and eyes. | 赤ちゃんは少しずつ手と目の動きを合わせられるようになる。 | 家族
+Countries must coordinate to fight climate change. | 気候変動と戦うには国々が協調しなければならない。 | 環境
+
+@ forecast
+The forecast says it will rain tomorrow. | 予報では明日は雨だ。 | 天気
+Sales are forecast to rise next year. | 来年は売上が伸びると予測されている。 | ビジネス
+Experts forecast slow growth for the economy. | 専門家は経済の成長は鈍いと予測している。 | 経済
+Check the weather forecast before you go hiking. | ハイキングに行く前に天気予報を確認しよう。 | 天気
+The company forecast a profit of ten million yen. | 会社は一千万円の利益を見込んだ。 | 金融
+It's hard to forecast what will happen. | 何が起こるかを予測するのは難しい。 | 一般的な使い方
+The forecast was wrong; it was sunny all day. | 予報は外れて一日中晴れだった。 | 天気
+We forecast demand for each month. | 毎月の需要を予測している。 | ビジネス
+Snow is forecast for the weekend. | 週末は雪の予報だ。 | 天気
+Scientists forecast a rise in sea levels. | 科学者たちは海面の上昇を予測している。 | 環境
+
+@ mitigate
+We took steps to mitigate the risk. | リスクを軽減するための対策をとった。 | ビジネス
+Trees help mitigate the effects of heat. | 木々は暑さの影響を和らげる。 | 環境
+The medicine mitigates the pain. | その薬は痛みを和らげる。 | 医療
+Insurance can mitigate financial losses. | 保険は金銭的な損失を軽減できる。 | 金融
+The new walls will mitigate flood damage. | 新しい堤防で洪水被害が軽減される。 | 安全
+An apology may mitigate their anger. | 謝れば彼らの怒りも和らぐかもしれない。 | 日常会話
+The judge considered mitigating circumstances. | 裁判官は情状酌量の余地を考慮した。 | 法律
+We need to mitigate the impact on customers. | 顧客への影響を最小限に抑える必要がある。 | ビジネス
+Good planning mitigates stress. | しっかり計画するとストレスが和らぐ。 | 人生の教訓
+Backups mitigate the risk of losing data. | バックアップはデータを失うリスクを減らす。 | テクノロジー
+
+@ streamline
+We streamlined the hiring process. | 採用手続きを効率化した。 | ビジネス
+The new app streamlines online ordering. | 新しいアプリでネット注文がスムーズになる。 | テクノロジー
+The company streamlined its product line. | その会社は製品ラインを整理した。 | ビジネス
+Streamline your morning routine to save time. | 時間を節約するために朝の支度を効率化しよう。 | 日常会話
+The car has a streamlined shape. | その車は流線型をしている。 | 一般的な使い方
+The government plans to streamline the tax system. | 政府は税制を簡素化する計画だ。 | 政治
+We need to streamline communication between teams. | チーム間の連絡を円滑にする必要がある。 | ビジネス
+The hospital streamlined patient check-in. | その病院は患者の受付を効率化した。 | 医療
+Streamlining the menu made the kitchen faster. | メニューを絞ったことで厨房の作業が速くなった。 | レストラン
+Automation helped streamline the factory. | 自動化によって工場の作業が効率化された。 | テクノロジー
+
+@ transform
+The internet transformed the way we live. | インターネットは私たちの暮らし方を一変させた。 | テクノロジー
+They transformed the old factory into a museum. | 彼らは古い工場を美術館に生まれ変わらせた。 | 芸術
+A caterpillar transforms into a butterfly. | 青虫は蝶に変身する。 | 科学
+Exercise transformed his health. | 運動で彼の健康は大きく変わった。 | 健康
+The new manager transformed the team. | 新しいマネージャーはチームを一変させた。 | ビジネス
+Travel can transform the way you see the world. | 旅は世界の見方を大きく変えることがある。 | 旅行
+The city has been transformed in ten years. | その街は十年で様変わりした。 | 社会
+Good teachers can transform students' lives. | 良い教師は生徒の人生を変えることができる。 | 教育
+We transformed the spare room into an office. | 空き部屋を仕事部屋に変えた。 | 不動産
+Small habits can transform your life. | 小さな習慣が人生を変えることがある。 | 人生の教訓
+
+@ validate
+Please validate your ticket before boarding. | 乗車前に切符を刻印してください。 | 旅行
+The data was validated by experts. | そのデータは専門家によって検証された。 | 科学
+The form validates your email address. | そのフォームはメールアドレスが正しいか確認する。 | テクノロジー
+The study validated our results. | その研究は私たちの結果を裏付けた。 | 科学
+Sometimes people just want their feelings validated. | 人はただ気持ちを受け止めてほしいだけのこともある。 | 人生の教訓
+We need to validate the idea with real customers. | 実際の顧客でそのアイデアを検証する必要がある。 | ビジネス
+The parking ticket must be validated at the desk. | 駐車券は受付で認証を受けてください。 | 買い物
+The test validates the new design. | その試験で新しい設計の有効性が確かめられる。 | テクノロジー
+Her success validated her decision to change careers. | 成功したことで、転職の決断が正しかったと証明された。 | キャリア
+Parents should validate their children's emotions. | 親は子どもの感情を受け止めるべきだ。 | 家族
+
+@ visualize
+Try to visualize your goal. | 目標を思い描いてみよう。 | 人生の教訓
+The chart helps us visualize the data. | そのグラフでデータが視覚的にわかる。 | ビジネス
+Athletes visualize the race before it starts. | 選手はレース前に展開を頭の中で思い描く。 | スポーツ
+I can't visualize how the room will look. | 部屋がどんなふうになるのか想像できない。 | 不動産
+The app visualizes your spending. | そのアプリは支出を見える化してくれる。 | 金融
+Scientists visualized the virus with a microscope. | 科学者たちは顕微鏡でそのウイルスを可視化した。 | 科学
+Visualizing a calm place can help you relax. | 穏やかな場所を思い浮かべるとリラックスできる。 | 健康
+The architect visualized the building in 3D. | 建築家は建物を3Dで視覚化した。 | 芸術
+Drawing pictures helps students visualize ideas. | 絵を描くと生徒は考えをイメージしやすくなる。 | 教育
+Can you visualize the map in your head? | 頭の中で地図を思い描ける？ | 旅行
+
+@ automate
+We automated the billing process. | 請求処理を自動化した。 | ビジネス
+Many factory jobs have been automated. | 多くの工場の仕事が自動化された。 | 経済
+You can automate your monthly savings. | 毎月の貯金を自動にできる。 | 金融
+The system automates daily backups. | そのシステムは毎日のバックアップを自動で行う。 | テクノロジー
+Let's automate the boring tasks. | 退屈な作業は自動化しよう。 | ビジネス
+Smart homes automate the lights and heating. | スマートホームは照明と暖房を自動で制御する。 | テクノロジー
+Some worry that AI will automate their jobs. | AIに仕事を奪われるのではと心配する人もいる。 | キャリア
+The farm automated its watering system. | その農場は散水システムを自動化した。 | 環境
+Automating tests saves developers time. | テストを自動化すると開発者の時間が節約できる。 | テクノロジー
+The library automated book returns. | 図書館は本の返却を自動化した。 | 教育
+
+@ simulate
+The software simulates real driving conditions. | そのソフトは実際の運転状況を再現する。 | テクノロジー
+Pilots train in machines that simulate flight. | パイロットは飛行を模擬する装置で訓練する。 | 旅行
+We simulated an earthquake during the drill. | 訓練で地震を想定した。 | 安全
+Scientists simulated the climate of the future. | 科学者たちは未来の気候をシミュレーションした。 | 科学
+The game simulates running a city. | そのゲームでは街の運営を疑似体験できる。 | 文化
+Doctors practice on dolls that simulate patients. | 医師は患者を模した人形で練習する。 | 医療
+The model simulates how the market might react. | そのモデルは市場の反応を予測的に再現する。 | 経済
+The test simulates heavy traffic on the website. | その試験はウェブサイトへの大量アクセスを想定したものだ。 | テクノロジー
+Students simulated a court trial in class. | 生徒たちは授業で模擬裁判を行った。 | 教育
+The room was designed to simulate outer space. | その部屋は宇宙空間を再現するように作られた。 | 科学
+
+@ assess
+The doctor assessed the injury. | 医師はけがの状態を診た。 | 医療
+We need to assess the risks first. | まずリスクを評価する必要がある。 | ビジネス
+Students are assessed on their projects. | 生徒は課題の出来で評価される。 | 教育
+Experts assessed the damage after the storm. | 嵐の後、専門家が被害を査定した。 | 天気
+It's hard to assess his true ability. | 彼の本当の実力を見極めるのは難しい。 | キャリア
+The house was assessed at 30 million yen. | その家は三千万円と査定された。 | 不動産
+We assessed several options before choosing. | 選ぶ前にいくつかの選択肢を検討した。 | ビジネス
+The coach assessed each player's fitness. | コーチは各選手の体力を見極めた。 | スポーツ
+Take time to assess the situation calmly. | 落ち着いて状況を見極める時間をとろう。 | 人生の教訓
+The bank assesses your income before lending. | 銀行はお金を貸す前に収入を審査する。 | 金融
+
+@ benchmark | 基準と比較する、基準
+We benchmarked our prices against competitors. | 当社の価格を競合他社と比較した。 | ビジネス
+The new phone sets a benchmark for quality. | 新しい電話は品質の基準となるものだ。 | テクノロジー
+The test is used as a benchmark for English ability. | その試験は英語力の指標として使われている。 | 教育
+We benchmark performance every quarter. | 毎四半期、業績を基準と照らし合わせている。 | ビジネス
+The study became a benchmark for later research. | その研究は後の研究の基準となった。 | 科学
+Developers benchmarked the app's speed. | 開発者はアプリの速度を測定した。 | テクノロジー
+The company is a benchmark for good service. | その会社は良いサービスの手本だ。 | ビジネス
+Set a benchmark so you can measure progress. | 進歩を測れるよう基準を決めておこう。 | 人生の教訓
+Her time became the benchmark for other runners. | 彼女のタイムはほかの選手の目安になった。 | スポーツ
+Interest rates are set against a benchmark. | 金利は基準金利をもとに決められる。 | 金融
+
+@ clarify
+Could you clarify what you mean? | どういう意味か説明していただけますか？ | ビジネス
+Let me clarify the rules. | ルールをはっきりさせておこう。 | 一般的な使い方
+The teacher clarified the homework. | 先生は宿題の内容を詳しく説明した。 | 教育
+The company clarified its position on the issue. | 会社はその問題に対する立場を明確にした。 | ビジネス
+Writing helps clarify your thoughts. | 書くと考えが整理される。 | 人生の教訓
+I called to clarify the hotel's check-in time. | ホテルのチェックイン時間を確認するために電話した。 | 旅行
+The doctor clarified how to take the medicine. | 医師は薬の飲み方をわかりやすく説明した。 | 医療
+The new law clarifies who is responsible. | 新しい法律は誰が責任を負うかを明確にしている。 | 法律
+Just to clarify, are you coming tomorrow? | 確認だけど、明日は来るの？ | 日常会話
+Melt and clarify the butter. | バターを溶かして澄ましバターにする。 | 料理
+
+@ compile
+She compiled a list of good restaurants. | 彼女は良いレストランの一覧をまとめた。 | レストラン
+The data was compiled from many sources. | データは多くの情報源から集められた。 | 科学
+We compiled a report on customer feedback. | 顧客の意見をまとめた報告書を作った。 | ビジネス
+The program takes a few minutes to compile. | そのプログラムはコンパイルに数分かかる。 | テクノロジー
+He compiled his best photos into a book. | 彼は傑作写真を一冊の本にまとめた。 | 芸術
+The teacher compiled a list of useful phrases. | 先生は役に立つ表現の一覧を作った。 | 教育
+The album compiles her greatest hits. | そのアルバムには彼女のヒット曲が収録されている。 | 芸術
+Police compiled evidence against the suspect. | 警察は容疑者に不利な証拠を集めた。 | 法律
+We compiled a guide for new employees. | 新入社員向けの手引きを作成した。 | キャリア
+The government compiles statistics every year. | 政府は毎年統計をまとめている。 | 政治
+
+@ deploy | 配置する、展開する
+The new version will be deployed tonight. | 新しいバージョンは今夜公開される。 | テクノロジー
+Soldiers were deployed to the area. | 兵士がその地域に配備された。 | 政治
+The airbag deployed in the crash. | 衝突でエアバッグが作動した。 | 安全
+We deployed extra staff for the holiday rush. | 連休の混雑に備えてスタッフを増員した。 | ビジネス
+Rescue teams were deployed after the flood. | 洪水の後、救助隊が派遣された。 | 安全
+The company deployed the system in all its stores. | その会社は全店舗にそのシステムを導入した。 | ビジネス
+Deploying on Friday afternoon is risky. | 金曜の午後にリリースするのは危険だ。 | テクノロジー
+She deployed her best arguments in the debate. | 彼女は討論で最も強い論拠を持ち出した。 | 教育
+Firefighters deployed hoses around the building. | 消防士たちは建物の周りにホースを展開した。 | 安全
+The parachute failed to deploy. | パラシュートが開かなかった。 | 安全
+
+@ derive
+Many English words are derived from Latin. | 多くの英単語はラテン語に由来する。 | 教育
+She derives great pleasure from gardening. | 彼女は庭いじりから大きな喜びを得ている。 | 日常会話
+The drug is derived from a plant. | その薬は植物から作られる。 | 医療
+We derived the formula from the data. | データからその公式を導き出した。 | 科学
+Most of our income is derived from tourism. | 収入の大半は観光によるものだ。 | 経済
+The name is derived from an old legend. | その名前は古い伝説に由来する。 | 文化
+He derived his confidence from experience. | 彼は経験から自信を得た。 | 人生の教訓
+These insights are derived from customer surveys. | これらの知見は顧客調査から得られたものだ。 | マーケティング
+The town's name derives from a river. | その町の名前は川に由来する。 | 旅行
+Value is derived from how people use a product. | 価値は人々が製品をどう使うかから生まれる。 | ビジネス
+
+@ enforce
+The police enforce the law. | 警察は法を執行する。 | 法律
+The school strictly enforces its dress code. | その学校は服装規定を厳しく守らせている。 | 教育
+New speed limits will be enforced from April. | 新しい速度制限は四月から実施される。 | 安全
+It's hard to enforce rules nobody understands. | 誰も理解していない規則を守らせるのは難しい。 | 社会
+The referee enforced the rules fairly. | 審判は公平にルールを適用した。 | スポーツ
+The app enforces strong passwords. | そのアプリは強力なパスワードの設定を必須にしている。 | テクノロジー
+Parents should enforce bedtime consistently. | 親は寝る時間を一貫して守らせるべきだ。 | 家族
+The contract can be enforced in court. | その契約は裁判で強制力を持つ。 | 法律
+The city enforces a ban on smoking in parks. | 市は公園での喫煙禁止を徹底している。 | 健康
+Managers must enforce safety rules on site. | 管理者は現場で安全規則を徹底させなければならない。 | 安全
+
+@ engage | 関与する、引きつける
+The teacher engaged the students with games. | 先生はゲームで生徒の関心を引きつけた。 | 教育
+We want to engage more young voters. | もっと多くの若い有権者に参加してもらいたい。 | 政治
+She is engaged to a doctor. | 彼女は医師と婚約している。 | 家族
+The company engages with customers on social media. | その会社はSNSで顧客と交流している。 | マーケティング
+He engaged in volunteer work for years. | 彼は何年もボランティア活動に携わった。 | 社会
+The line is engaged; please try again later. | 話し中です。後でおかけ直しください。 | ビジネス
+The speaker engaged the audience from the start. | 講演者は最初から聴衆を引き込んだ。 | イベント
+Engage the brake before you get out of the car. | 車を降りる前にブレーキをかけてください。 | 安全
+Employees are more productive when they feel engaged. | 社員は仕事に打ち込めていると生産性が上がる。 | ビジネス
+Stay engaged with your hobbies as you age. | 年を重ねても趣味を続けよう。 | 人生の教訓
+
+@ evolve
+Languages evolve over time. | 言語は時代とともに変化する。 | 教育
+Humans evolved over millions of years. | 人類は何百万年もかけて進化した。 | 科学
+The company evolved from a small shop. | その会社は小さな店から発展した。 | ビジネス
+Our plans evolved as we learned more. | 知るにつれて計画も変わっていった。 | ビジネス
+Technology is evolving faster than ever. | テクノロジーはかつてない速さで進化している。 | テクノロジー
+Their friendship evolved into love. | 二人の友情は恋に変わった。 | 人生の教訓
+Fashion evolves every season. | ファッションは季節ごとに移り変わる。 | 買い物
+The band's sound evolved over the years. | そのバンドの音楽性は年月とともに変化した。 | 芸術
+Animals evolve to survive in their environment. | 動物は環境で生き残るために進化する。 | 環境
+The city's food culture has evolved a lot. | その街の食文化は大きく変わった。 | 文化

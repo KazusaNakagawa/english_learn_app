@@ -4,7 +4,7 @@ import { MemoryRouter, Route, Routes } from 'react-router'
 import { IDBFactory } from 'fake-indexeddb'
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import EditPage from '@/pages/EditPage'
-import { SAMPLE_WORDS } from '@/data/sampleWords'
+import { SAMPLE_WORDS } from '@/test/fixtures/sampleWords'
 import { addWord, getWord, getWords } from '@/services/WordRepository'
 
 const mockNavigate = vi.fn()

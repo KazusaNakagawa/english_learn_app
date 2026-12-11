@@ -1,6 +1,12 @@
 /// <reference types="vite/client" />
 /// <reference types="vite-plugin-pwa/client" />
 
+// Typed by hand: inferring a type from 1.7 MB of JSON would slow every type check.
+declare module '*/sampleWords.json' {
+  const words: import('@/types/word').Word[]
+  export default words
+}
+
 // Web Speech API type declarations (not yet in lib.dom.d.ts for all environments)
 interface SpeechRecognitionEvent extends Event {
   readonly resultIndex: number

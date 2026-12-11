@@ -1,0 +1,599 @@
+@ express
+It's hard to express my feelings in English. | 英語で気持ちを表現するのは難しい。 | 教育
+She expressed her thanks to everyone. | 彼女は皆に感謝の気持ちを伝えた。 | ビジネス
+He expressed concern about the cost. | 彼は費用について懸念を示した。 | ビジネス
+Art is a way to express yourself. | 芸術は自分を表現する手段だ。 | 芸術
+We took the express train to Osaka. | 大阪まで急行に乗った。 | 旅行
+Children express their feelings through play. | 子どもは遊びを通して気持ちを表す。 | 家族
+I'd like to send this by express mail. | これを速達で送りたいのですが。 | 買い物
+Many people expressed support for the plan. | 多くの人がその計画への支持を表明した。 | 政治
+Don't be afraid to express your opinion. | 意見を言うことを恐れないで。 | 励まし
+Her face expressed pure joy. | 彼女の顔は喜びにあふれていた。 | 一般的な使い方
+
+@ focus
+I can't focus when it's noisy. | うるさいと集中できない。 | 日常会話
+Let's focus on the main problem. | 主な問題に焦点を当てよう。 | ビジネス
+The camera can't focus in low light. | 暗い場所ではカメラのピントが合わない。 | テクノロジー
+Our focus this year is on customer service. | 今年の重点は顧客サービスだ。 | ビジネス
+Focus on what you can control. | 自分がコントロールできることに集中しよう。 | 人生の教訓
+The study focused on young adults. | その研究は若い成人を対象とした。 | 科学
+She was the focus of attention at the party. | パーティーで彼女は注目の的だった。 | イベント
+Turn off your phone to focus on studying. | 勉強に集中するために携帯の電源を切ろう。 | 教育
+The athlete stayed focused until the end. | その選手は最後まで集中を切らさなかった。 | スポーツ
+The book focuses on life after the war. | その本は戦後の暮らしに焦点を当てている。 | 文化
+
+@ inspire | 刺激を与える、やる気にさせる
+Her story inspired me to try again. | 彼女の話に励まされて、もう一度挑戦する気になった。 | 励まし
+The teacher inspired her students to love science. | その先生は生徒たちに科学の面白さを伝えた。 | 教育
+The design was inspired by nature. | そのデザインは自然から着想を得た。 | 芸術
+Travel inspires me to write. | 旅をすると文章を書きたくなる。 | 旅行
+A good leader inspires trust. | 良いリーダーは信頼を集める。 | ビジネス
+The movie is inspired by a true story. | その映画は実話に基づいている。 | 文化
+His courage inspired the whole team. | 彼の勇気はチーム全体を奮い立たせた。 | スポーツ
+What inspired you to become a chef? | シェフになろうと思ったきっかけは何ですか？ | 料理
+Music inspires people of all ages. | 音楽はあらゆる世代の人を元気づける。 | 芸術
+Inspire others by your example. | 自らの行動で人を感化しよう。 | 人生の教訓
+
+@ lead
+She leads a team of twenty engineers. | 彼女は二十人のエンジニアのチームを率いている。 | ビジネス
+This road leads to the beach. | この道は浜辺に通じている。 | 旅行
+Our team is in the lead. | 私たちのチームがリードしている。 | スポーツ
+Poor diet can lead to health problems. | 偏った食事は健康上の問題につながることがある。 | 健康
+He led the country for ten years. | 彼は十年間国を導いた。 | 政治
+Parents should lead by example. | 親は手本を示すべきだ。 | 家族
+She leads a busy life. | 彼女は忙しい生活を送っている。 | 日常会話
+The police have a new lead in the case. | 警察はその事件で新たな手がかりをつかんだ。 | 法律
+One thing led to another. | いろいろなことが重なってそうなった。 | 日常会話
+Who will lead the meeting today? | 今日の会議の進行役は誰ですか？ | ビジネス
+
+@ manage
+She manages a small hotel. | 彼女は小さなホテルを経営している。 | 旅行
+I managed to finish the report on time. | なんとか期限内に報告書を仕上げた。 | ビジネス
+How do you manage stress? | ストレスはどう管理していますか？ | 健康
+He manages the company's money. | 彼は会社の資金を管理している。 | 金融
+Can you manage on your own? | 一人で大丈夫？ | 日常会話
+It's hard to manage work and family. | 仕事と家庭を両立するのは大変だ。 | 家族
+The team is managed by a former player. | そのチームは元選手が監督を務めている。 | スポーツ
+We managed to catch the last train. | なんとか終電に間に合った。 | 旅行
+Learn to manage your time well. | 時間をうまく管理できるようになろう。 | 人生の教訓
+Doctors help patients manage chronic pain. | 医師は患者が慢性的な痛みと付き合えるよう手助けする。 | 医療
+
+@ measure
+Measure the room before buying furniture. | 家具を買う前に部屋の寸法を測ろう。 | 不動産
+The nurse measured my height and weight. | 看護師が私の身長と体重を測った。 | 医療
+How do you measure success? | 成功をどうやって測りますか？ | 人生の教訓
+Measure two cups of flour. | 小麦粉をカップ二杯分量ってください。 | 料理
+The government took measures to protect the economy. | 政府は経済を守るための対策をとった。 | 政治
+We measure customer satisfaction every month. | 毎月、顧客満足度を測定している。 | ビジネス
+Scientists measured the temperature of the sea. | 科学者たちは海水温を測定した。 | 科学
+The app measures how far you walk. | そのアプリは歩いた距離を計測する。 | 健康
+Safety measures were added after the accident. | 事故の後、安全対策が追加された。 | 安全
+Test scores don't measure everything. | テストの点数ですべてが測れるわけではない。 | 教育
+
+@ navigate | （道・状況を）進む、切り抜ける
+She navigated the narrow streets easily. | 彼女は狭い路地をすいすいと進んだ。 | 旅行
+The app helps you navigate the city. | そのアプリを使えば街を迷わず歩ける。 | テクノロジー
+It's hard to navigate this website. | このウェブサイトは操作がわかりにくい。 | テクノロジー
+He helped me navigate the tax system. | 彼は私が税制を理解できるよう手助けしてくれた。 | 金融
+Sailors used the stars to navigate. | 船乗りは星を頼りに航海した。 | 科学
+Teenagers must navigate many changes. | 十代の若者は多くの変化を乗り越えなければならない。 | 家族
+The company navigated a difficult year. | その会社は厳しい一年を乗り切った。 | ビジネス
+Use the arrows to navigate between pages. | 矢印を使ってページを移動してください。 | テクノロジー
+New students need help navigating campus. | 新入生はキャンパスの中を案内してもらう必要がある。 | 教育
+She navigated the conversation with care. | 彼女は慎重に会話を進めた。 | 人生の教訓
+
+@ reduce
+We need to reduce costs. | コストを削減する必要がある。 | ビジネス
+Exercise reduces stress. | 運動はストレスを減らす。 | 健康
+Reduce the heat and cook for ten minutes. | 火を弱めて十分間煮てください。 | 料理
+Prices are reduced by thirty percent. | 価格は三割引きだ。 | 買い物
+We should reduce plastic waste. | プラスチックごみを減らすべきだ。 | 環境
+The new road reduced travel time. | 新しい道路で移動時間が短くなった。 | 旅行
+The medicine reduced the swelling. | その薬で腫れが引いた。 | 医療
+The company reduced its staff by ten percent. | 会社は社員を一割減らした。 | 経済
+Wearing a helmet reduces the risk of injury. | ヘルメットをかぶるとけがのリスクが下がる。 | 安全
+Reduce, reuse, and recycle. | 減らす、再利用する、リサイクルする。 | 環境
+
+@ set
+I set my alarm for six. | 目覚ましを六時にセットした。 | 日常会話
+Please set the table for dinner. | 夕食の食卓の用意をしてね。 | 家族
+The sun sets around seven in summer. | 夏は七時ごろに日が沈む。 | 天気
+We set a goal of saving one million yen. | 百万円貯めるという目標を立てた。 | 金融
+The story is set in Kyoto. | その物語は京都が舞台だ。 | 文化
+She set a new world record. | 彼女は世界新記録を樹立した。 | スポーツ
+Set the oven to 180 degrees. | オーブンを百八十度に設定してください。 | 料理
+I bought a new set of pens. | 新しいペンのセットを買った。 | 買い物
+Let's set a date for the meeting. | 会議の日取りを決めよう。 | ビジネス
+Parents should set clear rules. | 親ははっきりしたルールを決めるべきだ。 | 家族
+
+@ solve
+Can you solve this puzzle? | このパズルが解ける？ | 日常会話
+We solved the problem together. | 私たちは力を合わせて問題を解決した。 | ビジネス
+The police solved the case. | 警察はその事件を解決した。 | 法律
+Solve the equation for x. | xについてその方程式を解きなさい。 | 教育
+Money won't solve all your problems. | お金ですべての問題が解決するわけではない。 | 人生の教訓
+The update solved the battery problem. | アップデートで電池の不具合が解消した。 | テクノロジー
+Scientists are trying to solve the mystery. | 科学者たちはその謎を解こうとしている。 | 科学
+Talk to each other to solve disagreements. | 意見の食い違いは話し合って解決しよう。 | 家族
+The new bridge solved the traffic problem. | 新しい橋で渋滞問題が解決した。 | 社会
+Break a big problem into small parts to solve it. | 大きな問題は小さく分けて解こう。 | 人生の教訓
+
+@ understand
+I don't understand this question. | この問題がわからない。 | 教育
+Do you understand what I mean? | 私の言いたいことがわかりますか？ | 日常会話
+She understands three languages. | 彼女は三か国語がわかる。 | 教育
+I completely understand how you feel. | あなたの気持ちはよくわかる。 | 日常会話
+We need to understand our customers better. | 顧客をもっとよく理解する必要がある。 | ビジネス
+Scientists still don't understand how it works. | 科学者たちはその仕組みをまだ解明していない。 | 科学
+It's important to understand the contract. | 契約の内容を理解しておくことが大切だ。 | 法律
+As I understand it, the meeting is canceled. | 私の理解では、会議は中止だ。 | ビジネス
+Traveling helps you understand other cultures. | 旅をすると他の文化を理解できる。 | 旅行
+Try to understand before you judge. | 判断する前に理解しようと努めよう。 | 人生の教訓
+
+@ update
+Please update the app to the latest version. | アプリを最新バージョンに更新してください。 | テクノロジー
+I'll update you after the meeting. | 会議の後で最新情報をお伝えします。 | ビジネス
+The website is updated every day. | そのウェブサイトは毎日更新されている。 | テクノロジー
+Can you give me an update on the project? | プロジェクトの進み具合を教えてもらえますか？ | ビジネス
+We updated our kitchen last year. | 昨年、台所を新しくした。 | 不動産
+Keep your contact details updated. | 連絡先は常に最新にしておいてください。 | 一般的な使い方
+The news updates every hour. | ニュースは一時間ごとに更新される。 | 社会
+She updated her résumé before applying. | 彼女は応募する前に履歴書を書き直した。 | キャリア
+The doctor updated my records. | 医師が私の記録を更新した。 | 医療
+The school updated its rules on phones. | 学校は携帯電話に関する規則を見直した。 | 教育
+
+@ active
+My grandmother is still very active. | 祖母は今もとても元気だ。 | 家族
+Stay active to keep your body healthy. | 体の健康を保つために活動的でいよう。 | 健康
+The volcano is still active. | その火山は今も活動中だ。 | 科学
+She is active in local politics. | 彼女は地元の政治で積極的に活動している。 | 政治
+Your account is active. | あなたのアカウントは有効です。 | テクノロジー
+Children are naturally active. | 子どもはもともと活発なものだ。 | 家族
+Take an active role in your own learning. | 自分の学びに主体的に取り組もう。 | 教育
+The club has fifty active members. | そのクラブには活動中の会員が五十人いる。 | 社会
+He leads an active lifestyle. | 彼は活動的な生活を送っている。 | 健康
+The market was very active this morning. | 今朝の市場は取引が活発だった。 | 経済
+
+@ actual
+What was the actual cost of the trip? | その旅行に実際いくらかかった？ | 旅行
+The actual size is smaller than in the photo. | 実物は写真より小さい。 | 買い物
+Let's look at the actual data. | 実際のデータを見てみよう。 | ビジネス
+The actual reason he left is still unknown. | 彼が去った本当の理由はまだわからない。 | 一般的な使い方
+In actual fact, I've never been there. | 実のところ、そこには行ったことがない。 | 日常会話
+The movie is based on actual events. | その映画は実際の出来事に基づいている。 | 文化
+The actual work starts next week. | 実際の作業は来週から始まる。 | ビジネス
+Actual results may vary. | 実際の結果には個人差があります。 | 健康
+The actual test was easier than the practice one. | 本番の試験は練習問題より簡単だった。 | 教育
+Your actual income is lower after tax. | 税金を引くと手取りはもっと少ない。 | 金融
+
+@ additional
+There is an additional charge for breakfast. | 朝食は別料金です。 | 旅行
+Do you need any additional information? | 何か追加の情報が必要ですか？ | ビジネス
+We hired two additional staff. | スタッフを二人増員した。 | ビジネス
+Additional seats will be added for the concert. | コンサートのために座席が追加される。 | イベント
+The doctor ordered additional tests. | 医師は追加の検査を指示した。 | 医療
+This costs an additional five dollars. | これは追加で五ドルかかる。 | 買い物
+Additional homework is given to those who need it. | 必要な生徒には追加の宿題が出される。 | 教育
+The update adds additional security features. | そのアップデートでセキュリティ機能が追加される。 | テクノロジー
+We need additional time to finish. | 終えるにはもう少し時間が必要だ。 | ビジネス
+Additional rain is expected tonight. | 今夜はさらに雨が降る見込みだ。 | 天気
+
+@ adequate | 十分な、適切な
+Make sure you get adequate sleep. | 十分な睡眠をとるようにしてください。 | 健康
+The hotel room was adequate but not special. | ホテルの部屋は不足はないが特別でもなかった。 | 旅行
+Is the budget adequate for the project? | 予算はそのプロジェクトに足りていますか？ | ビジネス
+The school lacks adequate funding. | その学校は十分な資金が不足している。 | 教育
+Workers need adequate training. | 作業員には適切な研修が必要だ。 | 安全
+Many people don't have adequate health care. | 十分な医療を受けられない人は多い。 | 医療
+His English is adequate for daily life. | 彼の英語は日常生活には十分だ。 | 教育
+Drink an adequate amount of water. | 適量の水を飲みましょう。 | 健康
+The parking space is adequate for two cars. | 駐車スペースは車二台分ある。 | 不動産
+We need adequate time to prepare. | 準備に十分な時間が必要だ。 | ビジネス
+
+@ advanced
+She is taking an advanced English class. | 彼女は上級の英語クラスを受講している。 | 教育
+The hospital uses advanced technology. | その病院は高度な技術を使っている。 | 医療
+Japan is an advanced country in robotics. | 日本はロボット工学の先進国だ。 | テクノロジー
+He lived to an advanced age. | 彼は高齢まで長生きした。 | 家族
+The course is too advanced for beginners. | その講座は初心者には難しすぎる。 | 教育
+Click "Advanced settings" for more options. | その他の項目は「詳細設定」をクリックしてください。 | テクノロジー
+The disease was at an advanced stage. | その病気は進行した段階にあった。 | 医療
+Advanced planning makes the trip easier. | 前もって計画しておくと旅が楽になる。 | 旅行
+The team uses advanced training methods. | そのチームは先進的な練習方法を取り入れている。 | スポーツ
+She has an advanced degree in physics. | 彼女は物理学の上級学位を持っている。 | キャリア
+
+@ ambitious
+She is very ambitious about her career. | 彼女はキャリアに対してとても意欲的だ。 | キャリア
+The plan is ambitious but possible. | その計画は野心的だが実現可能だ。 | ビジネス
+He set an ambitious goal for the year. | 彼はその年の高い目標を掲げた。 | 人生の教訓
+The city has ambitious plans for the station area. | 市は駅周辺について大がかりな計画を持っている。 | 社会
+Young people should be ambitious. | 若者は大志を抱くべきだ。 | 励まし
+The government announced ambitious climate targets. | 政府は意欲的な気候目標を発表した。 | 環境
+It was an ambitious project for a small team. | 小さなチームにとっては大がかりなプロジェクトだった。 | ビジネス
+Her ambitious schedule left no time to rest. | 彼女の詰め込んだ予定では休む暇もなかった。 | 健康
+The restaurant has an ambitious menu. | そのレストランは意欲的なメニューをそろえている。 | レストラン
+Don't be too ambitious on your first trip abroad. | 初めての海外旅行では欲張りすぎないように。 | 旅行
+
+@ annual
+The annual meeting is held in June. | 年次総会は六月に開かれる。 | ビジネス
+My annual salary went up this year. | 今年は年収が上がった。 | キャリア
+The festival is an annual event. | その祭りは毎年恒例の行事だ。 | イベント
+Get an annual health checkup. | 年に一度は健康診断を受けよう。 | 健康
+The annual fee for the card is free. | そのカードの年会費は無料だ。 | 金融
+The company publishes an annual report. | 会社は年次報告書を発行している。 | ビジネス
+The annual rainfall here is low. | ここの年間降水量は少ない。 | 天気
+We take an annual family trip to the beach. | 毎年家族で海へ旅行する。 | 家族
+The school has an annual sports day. | その学校では毎年運動会がある。 | 教育
+Annual growth was about two percent. | 年間の成長率は約二パーセントだった。 | 経済
+
+@ beautiful
+What a beautiful view! | なんて美しい景色だろう！ | 旅行
+She has a beautiful voice. | 彼女はきれいな声をしている。 | 芸術
+It's a beautiful day today. | 今日はすばらしい天気だ。 | 天気
+The garden looks beautiful in spring. | 春の庭はとてもきれいだ。 | 環境
+Thank you for the beautiful flowers. | きれいなお花をありがとう。 | 日常会話
+The bride looked beautiful. | 花嫁はとても美しかった。 | 家族
+The city is beautiful at night. | その街は夜がきれいだ。 | 旅行
+It was a beautiful goal. | 見事なゴールだった。 | スポーツ
+The dish was as beautiful as it was tasty. | その料理は味だけでなく見た目も美しかった。 | 料理
+Small acts of kindness are beautiful. | 小さな親切はすばらしいものだ。 | 人生の教訓
+
+@ bright
+The room is bright and sunny. | その部屋は明るく日当たりが良い。 | 不動産
+She's a bright student. | 彼女は頭のいい生徒だ。 | 教育
+The future looks bright. | 未来は明るい。 | 励まし
+The light is too bright. | 明かりがまぶしすぎる。 | 日常会話
+He painted the door bright red. | 彼はドアを鮮やかな赤に塗った。 | 芸術
+Look on the bright side. | 物事の明るい面を見よう。 | 人生の教訓
+The stars are bright tonight. | 今夜は星が明るく輝いている。 | 天気
+Turn down the screen brightness at night. | 夜は画面の明るさを下げよう。 | テクノロジー
+She had a bright idea. | 彼女はいい考えを思いついた。 | ビジネス
+He gave me a bright smile. | 彼は私に明るい笑顔を向けた。 | 一般的な使い方
+
+@ broad
+He has broad shoulders. | 彼は肩幅が広い。 | 一般的な使い方
+The book covers a broad range of topics. | その本は幅広い話題を扱っている。 | 教育
+We have broad support for the plan. | その計画は幅広い支持を得ている。 | 政治
+In broad terms, the project was a success. | 大まかに言えば、プロジェクトは成功だった。 | ビジネス
+The river is broad at this point. | この地点では川幅が広い。 | 旅行
+She has a broad knowledge of history. | 彼女は歴史について幅広い知識を持っている。 | 教育
+The shop sells a broad selection of wines. | その店は幅広い品ぞろえのワインを売っている。 | 買い物
+Travel gives you a broader view of the world. | 旅をすると世界を見る目が広がる。 | 旅行
+The new law has broad effects. | 新しい法律は広範な影響を及ぼす。 | 法律
+It happened in broad daylight. | それは真っ昼間に起きた。 | 安全
+
+@ busy
+I'm busy this week. | 今週は忙しい。 | 日常会話
+The line is busy. | 話し中だ。 | ビジネス
+The streets are busy on weekends. | 週末は通りがにぎやかだ。 | 旅行
+She keeps herself busy with hobbies. | 彼女は趣味で忙しくしている。 | 日常会話
+This is our busiest time of year. | 今が一年で一番忙しい時期だ。 | ビジネス
+The restaurant is always busy at lunch. | そのレストランは昼時にはいつも混んでいる。 | レストラン
+Being busy is not the same as being productive. | 忙しいことと成果を出すことは同じではない。 | 人生の教訓
+The kids were busy drawing pictures. | 子どもたちは絵を描くのに夢中だった。 | 家族
+The airport is busy during the holidays. | 連休中は空港が混雑する。 | 旅行
+Sorry, I've been busy with work. | ごめん、仕事で忙しかったんだ。 | 日常会話
+
+@ certain
+I'm certain that he will come. | 彼はきっと来ると確信している。 | 日常会話
+Certain foods can cause allergies. | 特定の食べ物はアレルギーを引き起こすことがある。 | 健康
+Are you certain about the date? | 日付は確かですか？ | ビジネス
+One thing is certain: we need more time. | 一つ確かなのは、もっと時間が必要だということだ。 | ビジネス
+The shop is closed on certain days. | その店は決まった日に休業する。 | 買い物
+To a certain extent, I agree. | ある程度は賛成だ。 | 日常会話
+Nothing in life is certain. | 人生に確かなものなど何もない。 | 人生の教訓
+Certain areas are closed to visitors. | 一部の区域は立ち入り禁止だ。 | 旅行
+Make certain that the door is locked. | ドアに鍵がかかっているか必ず確かめて。 | 安全
+She has a certain charm. | 彼女にはある種の魅力がある。 | 一般的な使い方
+
+@ clear
+The instructions are clear. | 説明はわかりやすい。 | 一般的な使い方
+The sky is clear today. | 今日は空が晴れ渡っている。 | 天気
+Let me make this clear. | はっきりさせておきたい。 | ビジネス
+Please clear the table after dinner. | 夕食の後はテーブルを片付けてね。 | 家族
+The water is so clear you can see the fish. | 水がとても澄んでいて魚が見える。 | 旅行
+It's clear that she's upset. | 彼女が動揺しているのは明らかだ。 | 日常会話
+Clear your browser history. | ブラウザの履歴を消去してください。 | テクノロジー
+We need clear goals. | 明確な目標が必要だ。 | ビジネス
+The road was cleared of snow. | 道の雪が取り除かれた。 | 天気
+Take a walk to clear your head. | 頭をすっきりさせるために散歩しよう。 | 健康
+
+@ competitive
+The job market is very competitive. | 就職市場は競争が激しい。 | キャリア
+We offer competitive prices. | 当社はお手頃な価格を提供しています。 | 買い物
+He is very competitive in sports. | 彼はスポーツでとても負けず嫌いだ。 | スポーツ
+The company must stay competitive. | 会社は競争力を保たなければならない。 | ビジネス
+Entry to the university is highly competitive. | その大学に入るのは非常に難しい。 | 教育
+The salary is competitive for the industry. | 給与は業界の中でも見劣りしない水準だ。 | キャリア
+The election was very competitive. | その選挙は大接戦だった。 | 政治
+Japanese cars are competitive worldwide. | 日本車は世界中で競争力がある。 | 経済
+Children don't need to be competitive all the time. | 子どもがいつも競い合う必要はない。 | 家族
+Competitive swimming takes years of training. | 競泳には何年もの練習が必要だ。 | スポーツ
+
+@ complex
+The problem is more complex than it looks. | その問題は見た目より複雑だ。 | ビジネス
+The human brain is very complex. | 人間の脳はとても複雑だ。 | 科学
+She lives in a large apartment complex. | 彼女は大きな集合住宅に住んでいる。 | 不動産
+It's a complex story with many characters. | 登場人物の多い複雑な物語だ。 | 文化
+The rules are too complex for beginners. | ルールは初心者には複雑すぎる。 | スポーツ
+The flavors in this dish are complex. | この料理の味わいは奥深い。 | 料理
+He has a complex about his height. | 彼は身長にコンプレックスがある。 | 一般的な使い方
+Complex software needs careful testing. | 複雑なソフトウェアには入念なテストが必要だ。 | テクノロジー
+Climate change is a complex issue. | 気候変動は複雑な問題だ。 | 環境
+The tax system is complex. | 税制は複雑だ。 | 金融
+
+@ comprehensive
+The report gives a comprehensive overview. | その報告書は包括的な概要を示している。 | ビジネス
+She bought comprehensive car insurance. | 彼女は総合自動車保険に入った。 | 金融
+The guide is comprehensive and easy to read. | そのガイドは網羅的で読みやすい。 | 旅行
+The hospital offers comprehensive care. | その病院は総合的な医療を提供している。 | 医療
+We need a comprehensive plan. | 包括的な計画が必要だ。 | ビジネス
+The test is a comprehensive review of the year. | その試験は一年間の総復習だ。 | 教育
+The book is a comprehensive history of Japan. | その本は日本の通史を網羅している。 | 文化
+The government launched a comprehensive reform. | 政府は抜本的な改革に乗り出した。 | 政治
+The website has a comprehensive list of recipes. | そのウェブサイトにはレシピが豊富にそろっている。 | 料理
+A comprehensive checkup takes half a day. | 総合的な健康診断には半日かかる。 | 健康
+
+@ critical | 重要な、批判的な、危機的な
+This is a critical moment for the company. | 今は会社にとって重大な局面だ。 | ビジネス
+He is in critical condition. | 彼は重体だ。 | 医療
+She was critical of the plan. | 彼女はその計画に批判的だった。 | ビジネス
+Critical thinking is an important skill. | 批判的思考は大切な能力だ。 | 教育
+Water is critical for life. | 水は生命にとって欠かせない。 | 科学
+The movie received critical praise. | その映画は批評家から絶賛された。 | 芸術
+Timing is critical in sports. | スポーツではタイミングが決定的に重要だ。 | スポーツ
+Don't be too critical of yourself. | 自分に厳しすぎないで。 | 人生の教訓
+The bridge is in critical need of repair. | その橋は早急な修理が必要だ。 | 安全
+Fix critical bugs before adding new features. | 新機能を追加する前に重大な不具合を直そう。 | テクノロジー
+
+@ crucial
+Sleep is crucial for good health. | 睡眠は健康に不可欠だ。 | 健康
+This is a crucial decision. | これは極めて重要な決断だ。 | ビジネス
+The next few days are crucial. | これからの数日が正念場だ。 | 医療
+She played a crucial role in the project. | 彼女はそのプロジェクトで重要な役割を果たした。 | ビジネス
+Timing is crucial in comedy. | お笑いではタイミングが肝心だ。 | 文化
+Communication is crucial in a team. | チームではコミュニケーションが欠かせない。 | ビジネス
+It's crucial to back up your data. | データのバックアップは不可欠だ。 | テクノロジー
+He scored a crucial goal in the final minute. | 彼は試合終了間際に決定的なゴールを決めた。 | スポーツ
+Early education is crucial for children. | 幼児教育は子どもにとって非常に重要だ。 | 教育
+Trees are crucial to the health of the planet. | 木々は地球の健全さに欠かせない。 | 環境
+
+@ curious
+Children are naturally curious. | 子どもはもともと好奇心が強い。 | 家族
+I'm curious about how it works. | それがどう動くのか興味がある。 | 科学
+She was curious to know his answer. | 彼女は彼の答えを知りたがった。 | 日常会話
+That's a curious thing to say. | それは妙なことを言うね。 | 日常会話
+Stay curious and keep learning. | 好奇心を持って学び続けよう。 | 人生の教訓
+Curious tourists gathered around the street artist. | 興味をひかれた観光客が大道芸人の周りに集まった。 | 旅行
+I'm curious why you chose this job. | なぜこの仕事を選んだのか気になります。 | キャリア
+The cat is curious about the box. | 猫はその箱が気になっている。 | 日常会話
+Curious students ask good questions. | 好奇心の強い生徒は良い質問をする。 | 教育
+There was a curious smell in the kitchen. | 台所で妙なにおいがした。 | 料理
+
+@ dangerous
+It's dangerous to swim here. | ここで泳ぐのは危険だ。 | 安全
+Texting while driving is dangerous. | 運転中にメッセージを打つのは危険だ。 | 安全
+The road is dangerous in winter. | その道は冬になると危ない。 | 天気
+Some mushrooms are dangerous to eat. | 食べると危険なキノコもある。 | 料理
+The area can be dangerous at night. | その地域は夜は危険なことがある。 | 旅行
+A little knowledge can be dangerous. | 生兵法は大怪我のもと。 | 人生の教訓
+Smoking is dangerous to your health. | 喫煙は健康に有害だ。 | 健康
+The chemicals are dangerous if mixed. | その化学薬品は混ぜると危険だ。 | 科学
+Fake news can be dangerous. | 偽ニュースは危険なこともある。 | 社会
+The climbers faced dangerous weather. | 登山者たちは危険な天候に直面した。 | スポーツ
+
+@ dedicated
+She is a dedicated teacher. | 彼女は熱心な教師だ。 | 教育
+We have a dedicated team of volunteers. | 私たちには献身的なボランティアのチームがいる。 | 社会
+The museum has a room dedicated to local history. | その博物館には郷土史専用の部屋がある。 | 文化
+He is dedicated to his work. | 彼は仕事に打ち込んでいる。 | キャリア
+The app has a dedicated support line. | そのアプリには専用のサポート窓口がある。 | テクノロジー
+Dedicated fans waited all night for tickets. | 熱心なファンがチケットを求めて一晩中並んだ。 | イベント
+She is dedicated to her patients. | 彼女は患者に尽くしている。 | 医療
+There's a dedicated bike lane on this road. | この道には自転車専用レーンがある。 | 安全
+Dedicated practice leads to improvement. | ひたむきな練習が上達につながる。 | スポーツ
+He is a dedicated father. | 彼は子ども思いの父親だ。 | 家族
+
+@ detailed
+Please send me a detailed report. | 詳しい報告書を送ってください。 | ビジネス
+She gave a detailed description of the man. | 彼女はその男の特徴を詳しく説明した。 | 法律
+The map is very detailed. | その地図はとても細かく描かれている。 | 旅行
+We need a detailed plan. | 詳細な計画が必要だ。 | ビジネス
+The painting is incredibly detailed. | その絵は驚くほど細密だ。 | 芸術
+The doctor asked detailed questions about my diet. | 医師は私の食生活について詳しく尋ねた。 | 医療
+The recipe gives detailed instructions. | そのレシピには詳しい手順が書いてある。 | 料理
+A detailed budget helps you save. | 細かな予算を立てると貯金しやすい。 | 金融
+The teacher gave detailed feedback. | 先生は細かいフィードバックをくれた。 | 教育
+The manual is long and detailed. | その説明書は長くて詳しい。 | テクノロジー
+
+@ difficult
+This question is difficult. | この問題は難しい。 | 教育
+It was a difficult decision. | 難しい決断だった。 | 人生の教訓
+He's going through a difficult time. | 彼はつらい時期を過ごしている。 | 一般的な使い方
+It's difficult to find a parking space here. | ここで駐車場所を見つけるのは難しい。 | 日常会話
+She can be difficult to work with. | 彼女は一緒に働きにくいことがある。 | ビジネス
+Learning to drive was difficult for me. | 運転を覚えるのは私には大変だった。 | 日常会話
+The hike was more difficult than expected. | ハイキングは思ったより大変だった。 | 旅行
+Difficult roads often lead to beautiful places. | 険しい道の先には美しい場所があることが多い。 | 励まし
+Kids can be difficult at bedtime. | 子どもは寝る時間になるとぐずることがある。 | 家族
+Making friends in a new city is difficult. | 新しい街で友達を作るのは難しい。 | 社会
+
+@ digital
+We live in a digital age. | 私たちはデジタル時代に生きている。 | テクノロジー
+I bought a digital camera. | デジタルカメラを買った。 | 買い物
+The library has digital copies of old books. | 図書館には古い本の電子版がある。 | 教育
+Digital skills are important for many jobs. | 多くの仕事でデジタルスキルが重要だ。 | キャリア
+The company is going through a digital transformation. | その会社はデジタル変革の最中だ。 | ビジネス
+Take a break from digital devices. | デジタル機器から離れる時間をとろう。 | 健康
+She works in digital marketing. | 彼女はデジタルマーケティングの仕事をしている。 | マーケティング
+Digital payments are common in many countries. | 多くの国でキャッシュレス決済が普及している。 | 金融
+Artists use digital tools to draw. | 芸術家はデジタルツールを使って絵を描く。 | 芸術
+The museum offers a digital tour. | その美術館ではオンラインで見学ができる。 | 文化
+
+@ direct | 直接の、指示する
+Is there a direct flight to London? | ロンドン行きの直行便はありますか？ | 旅行
+She is very direct when she speaks. | 彼女は話し方がとても率直だ。 | 一般的な使い方
+Avoid direct sunlight. | 直射日光を避けてください。 | 健康
+He directed the movie. | 彼がその映画の監督を務めた。 | 芸術
+Can you direct me to the station? | 駅への道を教えていただけますか？ | 旅行
+There's a direct link between diet and health. | 食事と健康には直接のつながりがある。 | 健康
+Please direct your questions to the office. | ご質問は事務所までお寄せください。 | ビジネス
+She reports directly to the president. | 彼女は社長の直属だ。 | キャリア
+Police directed traffic after the accident. | 事故の後、警察が交通整理をした。 | 安全
+Direct payments go into your bank account. | 振込はあなたの銀行口座に直接入金される。 | 金融
+
+@ diverse
+Tokyo is a diverse city. | 東京は多様な街だ。 | 社会
+We have a diverse team from many countries. | 私たちのチームは多くの国出身のメンバーで構成されている。 | ビジネス
+The forest has a diverse range of plants. | その森にはさまざまな植物が生えている。 | 環境
+Students come from diverse backgrounds. | 生徒たちはさまざまな背景を持っている。 | 教育
+The menu offers diverse dishes. | メニューにはいろいろな料理がある。 | レストラン
+Her interests are very diverse. | 彼女の興味はとても幅広い。 | 一般的な使い方
+The festival celebrates diverse cultures. | その祭りは多様な文化を祝うものだ。 | 文化
+A diverse diet is good for your health. | いろいろな物を食べることは健康に良い。 | 健康
+Diverse opinions lead to better decisions. | 多様な意見がより良い判断につながる。 | ビジネス
+The museum has a diverse collection. | その博物館の収蔵品は多岐にわたる。 | 芸術
+
+@ dramatic
+There was a dramatic change in the weather. | 天気が劇的に変わった。 | 天気
+The movie has a dramatic ending. | その映画は劇的な結末を迎える。 | 文化
+Sales rose dramatically last month. | 先月、売上が劇的に伸びた。 | ビジネス
+Don't be so dramatic. | そんなに大げさにしないで。 | 日常会話
+The team made a dramatic comeback. | チームは劇的な逆転を果たした。 | スポーツ
+The cliffs offer a dramatic view of the sea. | その崖からは迫力ある海の景色が見える。 | 旅行
+The new treatment had dramatic results. | 新しい治療法は目覚ましい効果を上げた。 | 医療
+She made a dramatic entrance. | 彼女は人目を引く登場をした。 | イベント
+The city has seen dramatic growth. | その都市は急激な発展を遂げた。 | 社会
+He studied dramatic arts in college. | 彼は大学で演劇を学んだ。 | 芸術
+
+@ dynamic
+She is a dynamic leader. | 彼女は行動力のあるリーダーだ。 | ビジネス
+The market is very dynamic. | 市場の変化は激しい。 | 経済
+The website has dynamic content. | そのウェブサイトには動的なコンテンツがある。 | テクノロジー
+The family dynamic changed after the baby was born. | 赤ちゃんが生まれて家族の関係が変わった。 | 家族
+The city has a dynamic music scene. | その街の音楽シーンは活気がある。 | 芸術
+The team has a good dynamic. | そのチームは雰囲気が良い。 | スポーツ
+Language is dynamic and always changing. | 言語は動的で常に変化している。 | 教育
+Prices on the app are dynamic. | そのアプリの価格は変動制だ。 | 買い物
+We need a more dynamic approach. | もっと積極的なやり方が必要だ。 | ビジネス
+The dancers gave a dynamic performance. | ダンサーたちは躍動感あふれる演技を見せた。 | 芸術
+
+@ easy
+The test was easy. | テストは簡単だった。 | 教育
+It's easy to get there by train. | そこへは電車で簡単に行ける。 | 旅行
+Take it easy. | 気楽にいこう。 | 日常会話
+This recipe is quick and easy. | このレシピは手早く簡単だ。 | 料理
+Nothing worth having comes easy. | 価値あるものは簡単には手に入らない。 | 人生の教訓
+The app is easy to use. | そのアプリは使いやすい。 | テクノロジー
+She's easy to talk to. | 彼女は話しやすい。 | 日常会話
+Go easy on the salt. | 塩は控えめにしてね。 | 料理
+It's not easy being a parent. | 親でいることは簡単ではない。 | 家族
+Easy payments are available. | 分割払いもご利用いただけます。 | 買い物
+
+@ educational
+The museum is fun and educational. | その博物館は楽しくて勉強になる。 | 教育
+We watched an educational program on TV. | テレビで教育番組を見た。 | 文化
+The trip was very educational for the kids. | その旅行は子どもたちにとってとても勉強になった。 | 家族
+Educational toys help children learn. | 知育玩具は子どもの学びを助ける。 | 家族
+She works for an educational charity. | 彼女は教育関係の慈善団体で働いている。 | 社会
+The app offers educational games. | そのアプリには学習ゲームがある。 | テクノロジー
+His educational background is in law. | 彼は法学を学んできた。 | キャリア
+Educational opportunities should be equal for all. | 教育の機会は全員に平等であるべきだ。 | 社会
+The zoo has educational tours. | その動物園には学習ツアーがある。 | 環境
+Failure can be an educational experience. | 失敗は学びの機会になりうる。 | 人生の教訓
+
+@ emotional
+It was an emotional goodbye. | 感動的な別れだった。 | 家族
+She gets emotional when she talks about her father. | 彼女は父親の話をすると感情的になる。 | 家族
+The movie was very emotional. | その映画はとても心を揺さぶるものだった。 | 文化
+He gave an emotional speech at the wedding. | 彼は結婚式で心のこもったスピーチをした。 | イベント
+Emotional health is as important as physical health. | 心の健康は体の健康と同じくらい大切だ。 | 健康
+Don't make emotional decisions about money. | お金のことを感情で決めないように。 | 金融
+Children need emotional support. | 子どもには心の支えが必要だ。 | 家族
+The players were emotional after the final. | 決勝の後、選手たちは感極まっていた。 | スポーツ
+The song has a strong emotional message. | その歌には強く心に訴えるメッセージがある。 | 芸術
+Emotional intelligence helps in the workplace. | 感情を理解し扱う力は職場で役に立つ。 | キャリア
+
+@ equal
+All people are equal. | すべての人は平等だ。 | 社会
+Two plus two equals four. | 二足す二は四。 | 教育
+Men and women should get equal pay. | 男女は同じ賃金を受け取るべきだ。 | キャリア
+Cut the cake into equal pieces. | ケーキを均等に切ってください。 | 料理
+The two teams are equal in strength. | 両チームの力は互角だ。 | スポーツ
+Everyone has an equal chance to win. | 誰にでも平等に勝つチャンスがある。 | イベント
+Every vote has equal value. | どの一票も同じ価値を持つ。 | 政治
+She treats all her students as equals. | 彼女は生徒全員を対等に扱っている。 | 教育
+Equal rights for all citizens are protected by law. | すべての市民の平等な権利は法律で守られている。 | 法律
+Share the work in equal parts. | 仕事を均等に分担しよう。 | 家族
+
+@ excellent
+The food was excellent. | 料理は素晴らしかった。 | レストラン
+She speaks excellent English. | 彼女は英語がとても上手だ。 | 教育
+That's an excellent idea. | それは素晴らしいアイデアだ。 | ビジネス
+The hotel offers excellent service. | そのホテルのサービスは一流だ。 | 旅行
+He is in excellent health. | 彼はとても健康だ。 | 健康
+Excellent work, everyone! | 皆さん、よくやりました！ | 励まし
+The car is in excellent condition. | その車は状態がとても良い。 | 買い物
+She got excellent grades this year. | 彼女は今年とても良い成績を取った。 | 教育
+The weather was excellent for hiking. | ハイキングには絶好の天気だった。 | 天気
+The museum has an excellent collection. | その美術館は素晴らしい収蔵品を持っている。 | 芸術
+
+@ exciting | わくわくする
+The game was very exciting. | その試合はとても盛り上がった。 | スポーツ
+Starting a new job is exciting. | 新しい仕事を始めるのはわくわくする。 | キャリア
+We have some exciting news! | うれしいお知らせがあります！ | 日常会話
+Tokyo is an exciting city. | 東京は刺激的な街だ。 | 旅行
+The movie has an exciting story. | その映画は手に汗握る物語だ。 | 文化
+This is an exciting time for the company. | 今は会社にとって楽しみな時期だ。 | ビジネス
+Science can be very exciting. | 科学はとてもわくわくするものになりうる。 | 科学
+Our first trip abroad was exciting. | 初めての海外旅行はわくわくした。 | 旅行
+The kids find the zoo exciting. | 子どもたちは動物園に大はしゃぎだ。 | 家族
+Learning something new is always exciting. | 新しいことを学ぶのはいつも楽しい。 | 人生の教訓
+
+@ expensive
+This restaurant is too expensive. | このレストランは高すぎる。 | レストラン
+Living in Tokyo is expensive. | 東京で暮らすのはお金がかかる。 | 社会
+That was an expensive mistake. | それは高くついた失敗だった。 | ビジネス
+Taxis are expensive here. | ここではタクシーが高い。 | 旅行
+Health care is expensive in some countries. | 医療費が高い国もある。 | 医療
+She has expensive taste. | 彼女は贅沢好みだ。 | 買い物
+Repairs can be more expensive than a new one. | 修理のほうが新品を買うより高くつくこともある。 | 買い物
+Rent is getting more expensive every year. | 家賃は年々高くなっている。 | 不動産
+Cheap things can turn out expensive. | 安物買いの銭失い。 | 人生の教訓
+It's expensive to fly during the holidays. | 休暇シーズンに飛行機に乗るのは高くつく。 | 旅行
+
+@ experienced
+She is an experienced nurse. | 彼女は経験豊富な看護師だ。 | 医療
+We're looking for an experienced engineer. | 経験のあるエンジニアを探している。 | キャリア
+He is an experienced traveler. | 彼は旅慣れている。 | 旅行
+Experienced drivers know the roads well. | 経験豊富なドライバーは道をよく知っている。 | 安全
+The team has many experienced players. | そのチームには経験豊富な選手が多い。 | スポーツ
+Ask an experienced teacher for advice. | ベテランの先生に助言を求めよう。 | 教育
+She is experienced in marketing. | 彼女はマーケティングの経験が豊富だ。 | マーケティング
+The guide was friendly and experienced. | ガイドは親切で経験豊かだった。 | 旅行
+Experienced investors don't panic. | 経験を積んだ投資家は慌てない。 | 金融
+Experienced parents know kids need routines. | 子育て経験のある親は子どもに決まった日課が必要だと知っている。 | 家族
+
+@ extensive
+The house needs extensive repairs. | その家は大がかりな修繕が必要だ。 | 不動産
+She has extensive experience in sales. | 彼女は営業の経験が豊富だ。 | キャリア
+The storm caused extensive damage. | 嵐は広範囲に被害をもたらした。 | 天気
+The library has an extensive collection. | その図書館は蔵書が豊富だ。 | 教育
+We did extensive research before buying. | 買う前に念入りに調べた。 | 買い物
+The park has extensive gardens. | その公園には広大な庭園がある。 | 旅行
+He traveled extensively in Asia. | 彼はアジア各地を広く旅した。 | 旅行
+The menu offers an extensive choice of wines. | メニューには幅広い種類のワインがある。 | レストラン
+The study involved extensive testing. | その研究では大規模な試験が行われた。 | 科学
+Extensive training is needed for this job. | この仕事には十分な訓練が必要だ。 | キャリア
+
+@ familiar | よく知っている、なじみのある
+Your face looks familiar. | どこかでお会いしたことがあるような気がします。 | 日常会話
+Are you familiar with this area? | この辺りに詳しいですか？ | 旅行
+The song sounds familiar. | その曲は聞き覚えがある。 | 芸術
+I'm not familiar with this software. | このソフトには慣れていない。 | テクノロジー
+It was good to see familiar faces. | 見慣れた顔ぶれに会えてよかった。 | 社会
+She is familiar with the rules. | 彼女はルールをよく知っている。 | スポーツ
+The story will be familiar to many readers. | その話は多くの読者にはおなじみだろう。 | 文化
+Children feel safe in familiar places. | 子どもは慣れた場所では安心する。 | 家族
+Get familiar with the safety rules. | 安全規則をよく覚えておこう。 | 安全
+The taste reminded me of a familiar dish. | その味はなじみのある料理を思い出させた。 | 料理

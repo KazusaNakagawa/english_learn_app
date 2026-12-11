@@ -1,0 +1,599 @@
+@ field
+She is an expert in her field. | 彼女はその分野の専門家だ。 | キャリア
+The cows are in the field. | 牛が畑にいる。 | 環境
+The players ran onto the field. | 選手たちがグラウンドに駆け出した。 | スポーツ
+He works in the field of medicine. | 彼は医療の分野で働いている。 | 医療
+Fill in all the fields on the form. | フォームのすべての欄に記入してください。 | テクノロジー
+Students went on a field trip to the museum. | 生徒たちは博物館へ校外学習に行った。 | 教育
+Scientists did field research in Africa. | 科学者たちはアフリカで現地調査をした。 | 科学
+Rice fields cover the valley. | 谷一面に田んぼが広がっている。 | 旅行
+The company leads the field in robotics. | その会社はロボット分野で先頭に立っている。 | ビジネス
+A level playing field is fair to everyone. | 公平な条件はすべての人にとって公正だ。 | 社会
+
+@ foundation
+Trust is the foundation of a good relationship. | 信頼は良い関係の基盤だ。 | 人生の教訓
+The house has a strong foundation. | その家はしっかりした土台の上に建っている。 | 不動産
+She works for a charity foundation. | 彼女は慈善財団で働いている。 | 社会
+Grammar is the foundation of language. | 文法は言語の土台だ。 | 教育
+The company's foundation was in 1950. | その会社の創立は1950年だ。 | ビジネス
+Apply foundation before other makeup. | ほかの化粧品の前にファンデーションを塗ってください。 | 買い物
+Good sleep is the foundation of health. | 良い睡眠は健康の基礎だ。 | 健康
+The rumor has no foundation. | そのうわさには根拠がない。 | 日常会話
+Early years lay the foundation for learning. | 幼少期が学びの土台を作る。 | 家族
+Science is built on a foundation of evidence. | 科学は証拠の上に成り立っている。 | 科学
+
+@ freedom
+Freedom of speech is important. | 言論の自由は大切だ。 | 政治
+Students enjoy more freedom at university. | 大学生はより自由に過ごせる。 | 教育
+Working from home gives me more freedom. | 在宅勤務で自由が増えた。 | キャリア
+The prisoner finally gained his freedom. | その囚人はついに自由の身になった。 | 法律
+Travel gives me a sense of freedom. | 旅をすると解放感を味わえる。 | 旅行
+Children need some freedom to explore. | 子どもには探求するための自由が必要だ。 | 家族
+Financial freedom takes planning. | 経済的な自由を得るには計画が必要だ。 | 金融
+The artist values creative freedom. | その芸術家は創作の自由を大切にしている。 | 芸術
+Freedom comes with responsibility. | 自由には責任が伴う。 | 人生の教訓
+The law protects religious freedom. | 法律は信教の自由を守っている。 | 法律
+
+@ function
+What is the function of this button? | このボタンの機能は何ですか？ | テクノロジー
+The heart's function is to pump blood. | 心臓の働きは血液を送り出すことだ。 | 医療
+We're attending a function at the hotel tonight. | 今夜はホテルでの催しに出席する。 | イベント
+The machine isn't functioning properly. | その機械はちゃんと動いていない。 | 一般的な使い方
+Sleep helps the brain function well. | 睡眠は脳がうまく働くのを助ける。 | 健康
+This room can function as an office. | この部屋は仕事部屋としても使える。 | 不動産
+The function returns a number. | その関数は数値を返す。 | テクノロジー
+Each department has its own function. | 各部署にはそれぞれの役割がある。 | ビジネス
+The government's main function is to protect citizens. | 政府の主な役割は市民を守ることだ。 | 政治
+Without coffee, I can't function in the morning. | コーヒーがないと朝は頭が働かない。 | 日常会話
+
+@ generation
+My parents' generation worked very hard. | 両親の世代はとても懸命に働いた。 | 家族
+The new generation of phones is faster. | 新世代の電話はより速い。 | テクノロジー
+The tradition is passed from generation to generation. | その伝統は代々受け継がれている。 | 文化
+Young generations care about the environment. | 若い世代は環境を気にかけている。 | 環境
+Three generations live in this house. | この家には三世代が暮らしている。 | 家族
+We must protect the planet for future generations. | 将来の世代のために地球を守らなければならない。 | 環境
+The generation gap causes misunderstandings. | 世代間のずれが誤解を生む。 | 社会
+Power generation from wind is increasing. | 風力発電が増えている。 | 環境
+She is one of the best players of her generation. | 彼女は同世代で最も優れた選手の一人だ。 | スポーツ
+Every generation faces new challenges. | どの世代も新しい課題に直面する。 | 人生の教訓
+
+@ goal
+What is your goal for this year? | 今年の目標は何ですか？ | 人生の教訓
+He scored a goal in the last minute. | 彼は最後の一分にゴールを決めた。 | スポーツ
+Our goal is to double sales. | 私たちの目標は売上を倍にすることだ。 | ビジネス
+Set small goals and reach them one by one. | 小さな目標を立てて一つずつ達成しよう。 | 励まし
+Her goal is to become a doctor. | 彼女の目標は医者になることだ。 | キャリア
+The goal of the course is to improve speaking. | その講座の目的は会話力の向上だ。 | 教育
+We share the same goal. | 私たちは同じ目標を持っている。 | ビジネス
+My goal is to walk 10,000 steps a day. | 一日一万歩歩くのが目標だ。 | 健康
+The goalkeeper stopped the shot. | ゴールキーパーがシュートを止めた。 | スポーツ
+The country set a goal to cut emissions. | その国は排出削減の目標を掲げた。 | 環境
+
+@ growth
+The company has seen rapid growth. | その会社は急成長を遂げた。 | ビジネス
+Children need good food for growth. | 子どもの成長には良い食事が必要だ。 | 家族
+Economic growth slowed this year. | 今年は経済成長が鈍った。 | 経済
+Personal growth comes from challenges. | 人としての成長は挑戦から生まれる。 | 人生の教訓
+The plant shows healthy growth. | その植物は元気に育っている。 | 環境
+Population growth puts pressure on cities. | 人口増加は都市に負担をかける。 | 社会
+There's room for growth in this job. | この仕事には成長の余地がある。 | キャリア
+The doctor found a small growth on his skin. | 医師は彼の皮膚に小さなできものを見つけた。 | 医療
+Have a growth mindset. | 成長できると信じる考え方を持とう。 | 励まし
+Sales growth was strong in Asia. | アジアでの売上の伸びは力強かった。 | ビジネス
+
+@ habit
+It's a good habit to exercise every day. | 毎日運動するのは良い習慣だ。 | 健康
+Smoking is a bad habit. | 喫煙は悪い習慣だ。 | 健康
+I'm in the habit of reading before bed. | 寝る前に読書する習慣がある。 | 日常会話
+Old habits die hard. | 古い習慣はなかなか直らない。 | 人生の教訓
+Children learn habits from their parents. | 子どもは親から習慣を学ぶ。 | 家族
+Make studying a daily habit. | 勉強を毎日の習慣にしよう。 | 教育
+Saving is a good habit to start early. | 貯金は早いうちに身につけたい習慣だ。 | 金融
+She has a habit of being late. | 彼女は遅刻癖がある。 | 日常会話
+Good habits lead to success. | 良い習慣が成功につながる。 | 人生の教訓
+Checking email first thing is a bad work habit. | 朝一番にメールを見るのは良くない仕事の習慣だ。 | キャリア
+
+@ health
+Health is more important than money. | 健康はお金より大切だ。 | 健康
+She is in good health. | 彼女は健康だ。 | 健康
+Smoking is bad for your health. | 喫煙は健康に悪い。 | 健康
+The government spends a lot on health care. | 政府は医療に多くの予算を使っている。 | 医療
+Mental health matters too. | 心の健康も大切だ。 | 健康
+The company's financial health is good. | その会社の財務状況は健全だ。 | 金融
+Health insurance is expensive. | 健康保険は高い。 | 金融
+Eat well for good health. | 健康のためにしっかり食べよう。 | 料理
+Health and safety rules protect workers. | 労働安全衛生の規則は作業員を守る。 | 安全
+To your health! | 健康を祝して乾杯！ | レストラン
+
+@ history
+I love studying history. | 歴史を学ぶのが大好きだ。 | 教育
+Kyoto has a long history. | 京都には長い歴史がある。 | 旅行
+The doctor asked about my medical history. | 医師は私の病歴を尋ねた。 | 医療
+History repeats itself. | 歴史は繰り返す。 | 人生の教訓
+Clear your browser history. | ブラウザの履歴を消去してください。 | テクノロジー
+The museum shows the history of the city. | その博物館は街の歴史を紹介している。 | 文化
+She made history as the first woman to win. | 彼女は初の女性優勝者として歴史に名を残した。 | スポーツ
+Check your order history online. | 注文履歴はオンラインで確認できる。 | 買い物
+Our family history goes back three hundred years. | 我が家の家系は三百年さかのぼる。 | 家族
+That's ancient history now. | それはもう昔の話だ。 | 日常会話
+
+@ idea
+That's a great idea! | それはいい考えだね！ | 日常会話
+I have no idea. | 全然わからない。 | 日常会話
+She came up with a new idea. | 彼女は新しいアイデアを思いついた。 | ビジネス
+The idea of the book is simple. | その本の考え方はシンプルだ。 | 文化
+Do you have any idea how much it costs? | それがいくらするか見当がつきますか？ | 買い物
+It's a good idea to book early. | 早めに予約するのがいい。 | 旅行
+Share your ideas with the team. | チームにアイデアを共有しよう。 | ビジネス
+The idea scares me. | 考えるだけで怖い。 | 一般的な使い方
+Ideas are easy; doing is hard. | 思いつくのは簡単だが、実行するのは難しい。 | 人生の教訓
+Kids have the most creative ideas. | 子どもは一番創造的なアイデアを持っている。 | 家族
+
+@ impact
+The new law had a big impact. | 新しい法律は大きな影響を与えた。 | 法律
+Climate change has an impact on everyone. | 気候変動は誰にでも影響する。 | 環境
+Her speech made a strong impact. | 彼女のスピーチは強い印象を残した。 | ビジネス
+The impact of the crash was huge. | 衝突の衝撃はすさまじかった。 | 安全
+Teachers have a great impact on students. | 教師は生徒に大きな影響を与える。 | 教育
+Stress can impact your sleep. | ストレスは睡眠に影響することがある。 | 健康
+Social media has changed how news has an impact. | SNSはニュースの影響の仕方を変えた。 | テクノロジー
+The festival has a positive impact on the economy. | その祭りは経済に良い影響を与えている。 | 経済
+Small acts can have a big impact. | 小さな行動が大きな影響を持つことがある。 | 人生の教訓
+The storm's impact on farms was serious. | 嵐の農家への影響は深刻だった。 | 天気
+
+@ initiative | 主体性、新たな取り組み
+She took the initiative and fixed the problem. | 彼女は自分から動いて問題を解決した。 | キャリア
+The city started a new recycling initiative. | 市は新しいリサイクルの取り組みを始めた。 | 環境
+Show some initiative. | もう少し自分から動いてみて。 | ビジネス
+The government launched a health initiative. | 政府は健康増進策を打ち出した。 | 健康
+He did it on his own initiative. | 彼は自らの判断でそれをした。 | 一般的な使い方
+The team took the initiative early in the game. | チームは試合序盤に主導権を握った。 | スポーツ
+The school's reading initiative is a success. | その学校の読書推進の取り組みは成功している。 | 教育
+Companies support green initiatives. | 企業は環境保護の取り組みを支援している。 | ビジネス
+Peace initiatives began last year. | 和平の取り組みは昨年始まった。 | 政治
+Taking initiative is a valuable skill. | 主体的に動くことは貴重な能力だ。 | 人生の教訓
+
+@ innovation
+Innovation drives growth. | 革新が成長を推し進める。 | ビジネス
+The smartphone was a great innovation. | スマートフォンは偉大な発明だった。 | テクノロジー
+The company is known for innovation. | その会社は革新的なことで知られている。 | ビジネス
+Innovation in medicine saves lives. | 医療の革新は命を救う。 | 医療
+The government supports innovation. | 政府はイノベーションを支援している。 | 政治
+Innovation requires taking risks. | 革新にはリスクを取ることが必要だ。 | 人生の教訓
+Schools should encourage innovation. | 学校は新しい発想を奨励すべきだ。 | 教育
+The chef is famous for culinary innovation. | そのシェフは料理の革新で有名だ。 | 料理
+Green innovation helps the planet. | 環境技術の革新は地球を助ける。 | 環境
+Small teams often lead innovation. | 小さなチームが革新を先導することが多い。 | ビジネス
+
+@ input
+Thank you for your input. | ご意見ありがとうございます。 | ビジネス
+We need input from everyone. | 全員の意見が必要だ。 | ビジネス
+The system accepts voice input. | そのシステムは音声入力に対応している。 | テクノロジー
+Please check your input. | 入力内容を確認してください。 | テクノロジー
+Customer input helped shape the product. | 顧客の声が製品作りに役立った。 | マーケティング
+Students had input into the new rules. | 生徒たちは新しい校則づくりに意見を出した。 | 教育
+Input the data into the spreadsheet. | データを表計算ソフトに入力してください。 | ビジネス
+Language learning needs lots of input. | 言語学習には大量のインプットが必要だ。 | 教育
+Parents' input is welcome. | 保護者のご意見をお待ちしています。 | 家族
+The input of energy keeps the machine running. | エネルギーを投入することで機械が動き続ける。 | 科学
+
+@ issue
+This is a serious issue. | これは深刻な問題だ。 | 社会
+Let's discuss this issue at the meeting. | この問題は会議で話し合おう。 | ビジネス
+I have an issue with my account. | アカウントに問題がある。 | テクノロジー
+The government issued a warning. | 政府は警告を出した。 | 政治
+Did you read the latest issue of the magazine? | その雑誌の最新号は読んだ？ | 文化
+Climate change is a global issue. | 気候変動は世界的な問題だ。 | 環境
+The bank issued me a new card. | 銀行が新しいカードを発行してくれた。 | 金融
+What's the issue? | どうしたの？ | 日常会話
+She has health issues. | 彼女は健康上の問題を抱えている。 | 健康
+Your passport was issued in 2020. | あなたのパスポートは2020年に発行された。 | 旅行
+
+@ knowledge
+Knowledge is power. | 知識は力なり。 | 人生の教訓
+She has a deep knowledge of history. | 彼女は歴史に深い知識を持っている。 | 教育
+To my knowledge, he's not coming. | 私の知る限り、彼は来ない。 | 日常会話
+The job requires knowledge of computers. | その仕事にはコンピューターの知識が必要だ。 | キャリア
+Share your knowledge with others. | 知識を人と分かち合おう。 | 人生の教訓
+Scientific knowledge grows every year. | 科学的な知識は年々増えている。 | 科学
+He has a good knowledge of local restaurants. | 彼は地元のレストランに詳しい。 | レストラン
+Basic knowledge of first aid is useful. | 応急手当の基本的な知識は役に立つ。 | 安全
+The company protects its knowledge carefully. | その会社はノウハウを大切に守っている。 | ビジネス
+Travel broadens your knowledge of the world. | 旅は世界についての知識を広げる。 | 旅行
+
+@ language
+How many languages do you speak? | 何か国語を話せますか？ | 教育
+English is an international language. | 英語は国際語だ。 | 教育
+Please don't use bad language. | 汚い言葉は使わないでください。 | 家族
+The app is available in ten languages. | そのアプリは十か国語で利用できる。 | テクノロジー
+Body language says a lot. | 身振りは多くを物語る。 | 一般的な使い方
+Music is a universal language. | 音楽は世界共通の言語だ。 | 芸術
+Language is closely tied to culture. | 言語は文化と密接に結びついている。 | 文化
+Python is a popular programming language. | Pythonは人気のあるプログラミング言語だ。 | テクノロジー
+The contract is written in legal language. | その契約書は法律用語で書かれている。 | 法律
+Learning a language opens new doors. | 言語を学ぶと新しい道が開ける。 | 人生の教訓
+
+@ leadership
+She showed strong leadership. | 彼女は強い指導力を発揮した。 | ビジネス
+The team needs better leadership. | そのチームにはもっと良いリーダーシップが必要だ。 | スポーツ
+Leadership is about serving others. | リーダーシップとは人に尽くすことだ。 | 人生の教訓
+Under his leadership, the company grew. | 彼の指導のもとで会社は成長した。 | ビジネス
+The party has new leadership. | その党には新しい指導部ができた。 | 政治
+She took a leadership course. | 彼女はリーダーシップ研修を受けた。 | キャリア
+Good leadership builds trust. | 良いリーダーシップは信頼を築く。 | ビジネス
+Students learn leadership through clubs. | 生徒たちは部活動を通じて統率力を学ぶ。 | 教育
+Leadership in a crisis is tested. | 危機の時にこそ指導力が試される。 | 社会
+Leadership means listening first. | リーダーシップとはまず耳を傾けることだ。 | ビジネス
+
+@ level
+What's your English level? | あなたの英語のレベルはどのくらいですか？ | 教育
+The water level is rising. | 水位が上がっている。 | 天気
+The office is on the third level. | 事務所は三階にある。 | ビジネス
+Stress levels are high this week. | 今週はストレスがたまっている。 | 健康
+She plays tennis at a high level. | 彼女は高いレベルでテニスをしている。 | スポーツ
+Check your blood sugar level regularly. | 血糖値を定期的に確認しよう。 | 医療
+The game has twenty levels. | そのゲームには二十のステージがある。 | テクノロジー
+Talks were held at the highest level. | 最高レベルの会談が行われた。 | 政治
+Let's keep the noise at a low level. | 騒音は小さく抑えよう。 | 日常会話
+Prices are at the same level as last year. | 物価は去年と同じ水準だ。 | 経済
+
+@ logic
+I don't follow your logic. | あなたの理屈がわからない。 | 日常会話
+There's no logic to his decision. | 彼の決定には筋が通っていない。 | ビジネス
+Math teaches logic. | 数学は論理を教える。 | 教育
+The logic of the plan is simple. | その計画の考え方は単純だ。 | ビジネス
+Use logic, not emotion. | 感情ではなく論理で考えよう。 | 人生の教訓
+The program's logic is hard to understand. | そのプログラムの処理の流れはわかりにくい。 | テクノロジー
+Her argument was full of logic. | 彼女の主張は論理的だった。 | 教育
+The detective used logic to solve the case. | 刑事は推理で事件を解決した。 | 法律
+Children's logic can be surprising. | 子どもの理屈は意外なことがある。 | 家族
+Scientific logic depends on evidence. | 科学の論理は証拠に依存する。 | 科学
+
+@ management
+She studied business management. | 彼女は経営学を学んだ。 | 教育
+The hotel is under new management. | そのホテルは経営者が変わった。 | 旅行
+Good time management reduces stress. | 時間をうまく管理するとストレスが減る。 | 健康
+Management decided to close the factory. | 経営陣は工場の閉鎖を決めた。 | ビジネス
+She has ten years of management experience. | 彼女には十年の管理職経験がある。 | キャリア
+Waste management is a big issue in cities. | 都市ではごみ処理が大きな課題だ。 | 環境
+Money management is an important skill. | お金の管理は大切な技術だ。 | 金融
+The management of the disease takes time. | その病気の管理には時間がかかる。 | 医療
+Project management keeps work on track. | プロジェクト管理が作業を順調に進める。 | ビジネス
+Classroom management is hard for new teachers. | 新任教師にとって学級運営は難しい。 | 教育
+
+@ meaning
+What's the meaning of this word? | この単語の意味は何ですか？ | 教育
+Her life has meaning and purpose. | 彼女の人生には意味と目的がある。 | 人生の教訓
+The poem has a deep meaning. | その詩には深い意味がある。 | 文化
+I didn't get the meaning of his joke. | 彼の冗談の意味がわからなかった。 | 日常会話
+Work gives meaning to many people's lives. | 多くの人にとって仕事は生きがいだ。 | キャリア
+Look up the meaning in the dictionary. | 辞書で意味を調べなさい。 | 教育
+The meaning of the gift touched her. | その贈り物に込められた思いが彼女の心を打った。 | 家族
+The data has no meaning without context. | 文脈がなければデータは意味をなさない。 | 科学
+Colors have different meanings in different cultures. | 色の意味は文化によって異なる。 | 文化
+Search for meaning, not just success. | 成功だけでなく意味を求めよう。 | 人生の教訓
+
+@ method
+What method did you use? | どんな方法を使いましたか？ | ビジネス
+This method of cooking keeps vegetables fresh. | この調理法なら野菜が新鮮なままだ。 | 料理
+The teacher uses a new teaching method. | その先生は新しい教え方を使っている。 | 教育
+Scientists follow a strict method. | 科学者は厳格な手法に従う。 | 科学
+Choose your payment method. | お支払い方法を選んでください。 | 買い物
+There's a method to his madness. | 彼の奇行にも筋道がある。 | 日常会話
+Which method of transport is fastest? | どの交通手段が一番速いですか？ | 旅行
+The method is simple but effective. | その方法は単純だが効果的だ。 | ビジネス
+The doctor tried a different method of treatment. | 医師は別の治療法を試した。 | 医療
+Find a study method that works for you. | 自分に合う勉強法を見つけよう。 | 教育
+
+@ mission
+Our mission is to help children learn. | 私たちの使命は子どもの学びを助けることだ。 | 教育
+The mission to Mars was a success. | 火星探査は成功した。 | 科学
+She is on a mission to find the best ramen. | 彼女は最高のラーメンを探すことに燃えている。 | レストラン
+The company has a clear mission. | その会社には明確な使命がある。 | ビジネス
+The rescue mission lasted all night. | 救助活動は一晩中続いた。 | 安全
+He went on a mission to help refugees. | 彼は難民支援の任務に就いた。 | 社会
+Our mission is to protect the forest. | 私たちの使命は森を守ることだ。 | 環境
+The doctors went on a medical mission abroad. | 医師たちは海外へ医療支援に向かった。 | 医療
+Find your mission in life. | 人生の使命を見つけよう。 | 人生の教訓
+The team's mission is to win the cup. | チームの目標はカップを勝ち取ることだ。 | スポーツ
+
+@ model
+She works as a fashion model. | 彼女はファッションモデルとして働いている。 | 芸術
+This is the latest model of the phone. | これはその電話の最新機種だ。 | テクノロジー
+He is a model student. | 彼は模範的な生徒だ。 | 教育
+The company changed its business model. | その会社はビジネスモデルを変えた。 | ビジネス
+My son likes building model trains. | 息子は鉄道模型を作るのが好きだ。 | 家族
+Scientists use computer models to predict weather. | 科学者たちはコンピューターモデルで天気を予測する。 | 天気
+Parents are role models for their children. | 親は子どもの手本だ。 | 家族
+The city is a model for others. | その市はほかの都市の手本になっている。 | 社会
+Which car model do you drive? | どの車種に乗っていますか？ | 日常会話
+The model predicts prices will rise. | その予測モデルは価格が上がると見ている。 | 経済
+
+@ network
+She has a large network of friends. | 彼女には友人の輪が広い。 | 日常会話
+Connect to the Wi-Fi network. | Wi-Fiネットワークに接続してください。 | テクノロジー
+Networking is important for your career. | 人脈作りはキャリアにとって大切だ。 | キャリア
+The city has a good train network. | その都市は鉄道網が整っている。 | 旅行
+The TV network showed the game live. | そのテレビ局は試合を生中継した。 | 文化
+The network is down right now. | 今ネットワークがつながらない。 | テクノロジー
+We have a network of stores across Japan. | 当社は日本全国に店舗網を持っている。 | ビジネス
+Support networks help new parents. | 支援の輪は新米の親を助ける。 | 家族
+She met many people at a networking event. | 彼女は交流会で多くの人と知り合った。 | イベント
+The brain is a network of cells. | 脳は細胞のネットワークだ。 | 科学
+
+@ outcome
+We are happy with the outcome. | 結果に満足している。 | ビジネス
+The outcome of the game was a surprise. | 試合の結果は意外だった。 | スポーツ
+No one knows the outcome yet. | 結果はまだ誰にもわからない。 | 一般的な使い方
+The outcome of the election will be known tonight. | 選挙の結果は今夜わかる。 | 政治
+Focus on the process, not just the outcome. | 結果だけでなく過程に目を向けよう。 | 人生の教訓
+Patient outcomes improved with the new treatment. | 新しい治療で患者の経過が改善した。 | 医療
+The outcome of the trial was fair. | 裁判の結果は公正だった。 | 法律
+Learning outcomes are listed in the syllabus. | 学習の到達目標はシラバスに書いてある。 | 教育
+We want a good outcome for everyone. | 全員にとって良い結果を望んでいる。 | ビジネス
+The outcome depends on the weather. | 結果は天気次第だ。 | 天気
+
+@ overview
+Here is a brief overview of the plan. | 計画の簡単な概要はこちらです。 | ビジネス
+The book gives an overview of world history. | その本は世界史を概観している。 | 教育
+Let me give you a quick overview. | 手短に概要を説明させてください。 | ビジネス
+The first chapter is an overview. | 第一章は概説だ。 | 文化
+The map gives an overview of the city. | その地図で街の全体像がわかる。 | 旅行
+The dashboard shows an overview of sales. | ダッシュボードに売上の概要が表示される。 | テクノロジー
+The doctor gave an overview of my test results. | 医師は検査結果の概要を説明した。 | 医療
+We need an overview before we decide. | 決める前に全体像を把握する必要がある。 | ビジネス
+The tour began with an overview of the castle's history. | ツアーは城の歴史の概要説明から始まった。 | 旅行
+An overview helps new staff understand the job. | 概要があると新しいスタッフは仕事を理解しやすい。 | キャリア
+
+@ participation
+Thank you for your participation. | ご参加ありがとうございました。 | イベント
+Participation in class is part of the grade. | 授業への参加度も成績に含まれる。 | 教育
+Voter participation was low. | 投票率は低かった。 | 政治
+Participation is free. | 参加は無料です。 | イベント
+We encourage participation from everyone. | 全員の参加を歓迎しています。 | ビジネス
+Participation in sports helps children grow. | スポーツへの参加は子どもの成長を助ける。 | スポーツ
+Community participation made the project a success. | 地域の協力でそのプロジェクトは成功した。 | 社会
+Active participation improves learning. | 積極的に参加すると学びが深まる。 | 教育
+Participation in the study is voluntary. | その研究への参加は任意だ。 | 科学
+Your participation makes a difference. | あなたの参加が変化を生む。 | 励まし
+
+@ performance
+The performance was amazing. | その公演は素晴らしかった。 | 芸術
+The company's performance improved this year. | 今年、会社の業績が上がった。 | ビジネス
+Sleep affects your performance at work. | 睡眠は仕事の能率に影響する。 | 健康
+The team gave a strong performance. | チームは力強い試合を見せた。 | スポーツ
+My performance review is next week. | 来週、人事評価がある。 | キャリア
+The new phone has better performance. | 新しい電話は性能が向上している。 | テクノロジー
+Her performance in the exam was excellent. | 彼女の試験の出来は素晴らしかった。 | 教育
+The first performance starts at seven. | 初回の公演は七時に始まる。 | イベント
+The car's performance on snowy roads is good. | その車は雪道での走行性能が良い。 | 安全
+Stock performance was weak this month. | 今月は株の値動きが弱かった。 | 金融
+
+@ policy
+What is the company's policy on remote work? | 会社の在宅勤務の方針はどうなっていますか？ | ビジネス
+The store has a no-return policy. | その店は返品を受け付けていない。 | 買い物
+The government changed its policy. | 政府は政策を変えた。 | 政治
+Honesty is the best policy. | 正直は最善の策。 | 人生の教訓
+Read the privacy policy. | プライバシーポリシーを読んでください。 | テクノロジー
+The insurance policy covers fire damage. | その保険契約は火災の損害を補償する。 | 金融
+The school has a strict policy on phones. | その学校は携帯電話について厳しい方針をとっている。 | 教育
+Our policy is to answer within 24 hours. | 二十四時間以内に返答するのが当社の方針だ。 | ビジネス
+Environmental policy is important. | 環境政策は重要だ。 | 環境
+The hotel has a pet-friendly policy. | そのホテルはペット同伴可の方針だ。 | 旅行
+
+@ principle
+It's against my principles. | それは私の信条に反する。 | 人生の教訓
+I agree in principle. | 原則としては賛成だ。 | ビジネス
+The basic principle is simple. | 基本的な原理は単純だ。 | 科学
+He is a man of principle. | 彼は信念のある人だ。 | 一般的な使い方
+The principles of design are easy to learn. | デザインの原則は覚えやすい。 | 芸術
+Equality is a basic principle of democracy. | 平等は民主主義の基本原則だ。 | 政治
+The company follows strict principles. | その会社は厳格な原則に従っている。 | ビジネス
+The principle of the machine is simple. | その機械の仕組みは単純だ。 | 科学
+Teach children good principles. | 子どもに正しい考え方を教えよう。 | 家族
+Stick to your principles. | 自分の信念を貫こう。 | 人生の教訓
+
+@ problem
+No problem! | 大丈夫だよ！ | 日常会話
+What's the problem? | どうしたの？ | 日常会話
+We have a problem with the computer. | パソコンに問題がある。 | テクノロジー
+Can you solve this math problem? | この数学の問題、解ける？ | 教育
+Traffic is a big problem in the city. | 渋滞は街の大きな問題だ。 | 社会
+He has a health problem. | 彼は健康上の問題を抱えている。 | 健康
+Every problem has a solution. | どんな問題にも解決策がある。 | 励まし
+Let's talk about the problem calmly. | 落ち着いてその問題について話そう。 | 家族
+The problem is that we don't have time. | 問題は時間がないことだ。 | ビジネス
+Pollution is a global problem. | 汚染は世界的な問題だ。 | 環境
+
+@ purpose
+What is the purpose of your visit? | 訪問の目的は何ですか？ | 旅行
+She did it on purpose. | 彼女はわざとやった。 | 日常会話
+The purpose of the meeting is to share ideas. | 会議の目的はアイデアを共有することだ。 | ビジネス
+Everyone needs a sense of purpose. | 誰にでも生きる目的が必要だ。 | 人生の教訓
+This room is used for many purposes. | この部屋はいろいろな用途に使われる。 | 不動産
+For safety purposes, please stay seated. | 安全のため、着席したままでお願いします。 | 安全
+The purpose of the study was to find a cure. | その研究の目的は治療法を見つけることだった。 | 医療
+What's the purpose of this button? | このボタンは何のためのもの？ | テクノロジー
+The charity's purpose is to help children. | その慈善団体の目的は子どもを助けることだ。 | 社会
+Learning with purpose makes it easier. | 目的を持って学ぶと身につきやすい。 | 教育
+
+@ quality
+Quality is more important than quantity. | 量より質が大切だ。 | 人生の教訓
+The food here is high quality. | ここの料理は質が高い。 | レストラン
+Patience is a good quality. | 忍耐は長所だ。 | 人生の教訓
+The video quality is poor. | 動画の画質が悪い。 | テクノロジー
+We check the quality of every product. | すべての製品の品質を検査している。 | ビジネス
+Air quality is bad today. | 今日は大気の状態が悪い。 | 環境
+She has leadership qualities. | 彼女にはリーダーの資質がある。 | キャリア
+Spend quality time with your family. | 家族と充実した時間を過ごそう。 | 家族
+Good sleep improves your quality of life. | 良い睡眠は生活の質を高める。 | 健康
+The school is known for its quality teaching. | その学校は質の高い授業で知られている。 | 教育
+
+@ question
+Can I ask a question? | 質問してもいいですか？ | 教育
+That's a good question. | いい質問ですね。 | ビジネス
+There's no question that she's the best. | 彼女が一番であることは間違いない。 | スポーツ
+It's only a question of time. | 時間の問題にすぎない。 | 一般的な使い方
+The police questioned the suspect. | 警察は容疑者を取り調べた。 | 法律
+Answer the questions in English. | 英語で質問に答えなさい。 | 教育
+Do you have any questions? | 何か質問はありますか？ | ビジネス
+He questioned the results. | 彼は結果に疑問を投げかけた。 | 科学
+The question is whether we can afford it. | 問題はそれを買う余裕があるかどうかだ。 | 金融
+Never stop asking questions. | 問い続けることをやめないで。 | 人生の教訓
+
+@ reality
+The reality is that we need more money. | 実際のところ、もっとお金が必要だ。 | ビジネス
+Her dream became a reality. | 彼女の夢が現実になった。 | 励まし
+Face reality. | 現実を直視しよう。 | 人生の教訓
+Virtual reality is used in games. | 仮想現実はゲームで使われている。 | テクノロジー
+In reality, the trip was very tiring. | 実際には、その旅はとても疲れた。 | 旅行
+TV shows don't always reflect reality. | テレビ番組がいつも現実を映しているとは限らない。 | 文化
+The reality of climate change is clear. | 気候変動の現実ははっきりしている。 | 環境
+The plan doesn't match reality. | その計画は現実と合っていない。 | ビジネス
+Children learn to tell fantasy from reality. | 子どもは空想と現実を区別できるようになる。 | 家族
+The reality of the job was different. | その仕事の実態は違っていた。 | キャリア
+
+@ reason
+What's the reason for the delay? | 遅れの理由は何ですか？ | ビジネス
+There's no reason to worry. | 心配する理由はない。 | 励まし
+For some reason, the door won't open. | なぜかドアが開かない。 | 日常会話
+I have my reasons. | 私なりの理由がある。 | 日常会話
+She left for personal reasons. | 彼女は個人的な理由で辞めた。 | キャリア
+The reason I study English is to travel. | 英語を勉強するのは旅行のためだ。 | 教育
+Everything happens for a reason. | 物事にはすべて理由がある。 | 人生の教訓
+Try to reason with him. | 彼を説得してみて。 | 家族
+Scientists use reason and evidence. | 科学者は理性と証拠を用いる。 | 科学
+Prices rose for several reasons. | いくつかの理由で値上がりした。 | 経済
+
+@ relationship
+They have a good relationship. | 二人は良い関係にある。 | 人生の教訓
+I have a close relationship with my sister. | 姉とは仲が良い。 | 家族
+Building relationships with clients is important. | 顧客と関係を築くことが大切だ。 | ビジネス
+What's the relationship between them? | 二人はどういう関係ですか？ | 日常会話
+There is a relationship between sleep and health. | 睡眠と健康には関係がある。 | 健康
+The two countries have a long relationship. | 両国は長い関係を持っている。 | 政治
+Is she in a relationship? | 彼女は誰かと付き合っているの？ | 日常会話
+Good relationships make work enjoyable. | 良い人間関係があると仕事が楽しくなる。 | キャリア
+Teachers build relationships with students. | 教師は生徒と信頼関係を築く。 | 教育
+Relationships need time and effort. | 人間関係には時間と努力が必要だ。 | 人生の教訓
+
+@ result
+The test results came back. | 検査結果が出た。 | 医療
+As a result, the game was canceled. | その結果、試合は中止になった。 | スポーツ
+We need results, not excuses. | 言い訳ではなく結果が必要だ。 | ビジネス
+The election results surprised everyone. | 選挙結果は皆を驚かせた。 | 政治
+Hard work brings good results. | 努力は良い結果をもたらす。 | 励まし
+The search returned no results. | 検索結果はゼロだった。 | テクノロジー
+The accident was the result of carelessness. | その事故は不注意の結果だった。 | 安全
+She got good results in her exams. | 彼女は試験で良い成績を取った。 | 教育
+The cake was the result of many tries. | そのケーキは何度も試した末にできたものだ。 | 料理
+Results take time. | 結果が出るには時間がかかる。 | 人生の教訓
+
+@ risk
+There is a risk of rain tomorrow. | 明日は雨の可能性がある。 | 天気
+Don't take unnecessary risks. | 不要な危険を冒さないで。 | 安全
+Smoking increases the risk of cancer. | 喫煙はがんのリスクを高める。 | 健康
+Every investment carries some risk. | どんな投資にも多少のリスクがある。 | 金融
+She took a risk and started her own company. | 彼女は思い切って起業した。 | ビジネス
+We need to reduce the risk of fire. | 火災の危険を減らす必要がある。 | 安全
+Is it worth the risk? | その危険を冒す価値はある？ | 日常会話
+Children at risk need extra support. | 危険にさらされている子どもには追加の支援が必要だ。 | 社会
+Life without risk is boring. | リスクのない人生は退屈だ。 | 人生の教訓
+The project has some technical risks. | そのプロジェクトには技術的なリスクがある。 | テクノロジー
+
+@ role
+She plays an important role in the team. | 彼女はチームで重要な役割を果たしている。 | ビジネス
+He got the lead role in the play. | 彼はその劇で主役を得た。 | 芸術
+What is your role in the company? | 会社でのあなたの役割は何ですか？ | キャリア
+Parents are role models for their kids. | 親は子どもの手本だ。 | 家族
+Diet plays a big role in health. | 食事は健康に大きく関わる。 | 健康
+The media plays a role in democracy. | メディアは民主主義の中で役割を担っている。 | 政治
+Teachers have many roles. | 教師にはさまざまな役割がある。 | 教育
+Let's do a role play. | ロールプレイをしよう。 | 教育
+Luck played a role in his success. | 彼の成功には運も関わっていた。 | 人生の教訓
+Technology plays a key role in modern life. | テクノロジーは現代生活で重要な役割を担っている。 | テクノロジー
+
+@ rule
+Please follow the rules. | ルールを守ってください。 | 一般的な使い方
+As a rule, I don't eat after nine. | 原則として九時以降は食べない。 | 健康
+The rules of the game are simple. | その試合のルールは簡単だ。 | スポーツ
+The school has strict rules. | その学校は校則が厳しい。 | 教育
+The king ruled for forty years. | その王は四十年間統治した。 | 政治
+Rules are made to protect people. | 規則は人を守るために作られる。 | 社会
+The court ruled in her favor. | 裁判所は彼女に有利な判決を下した。 | 法律
+Our family rule is no phones at dinner. | 我が家では夕食中は携帯禁止というルールだ。 | 家族
+Rule number one: never give up. | 鉄則その一、決してあきらめないこと。 | 励まし
+The rule of thumb is to save 10 percent. | 目安は収入の一割を貯めることだ。 | 金融
+
+@ satisfaction
+Customer satisfaction is our goal. | 顧客満足が私たちの目標だ。 | ビジネス
+She smiled with satisfaction. | 彼女は満足そうに笑った。 | 一般的な使い方
+Job satisfaction is more important than salary. | 仕事のやりがいは給料より大切だ。 | キャリア
+Helping others brings great satisfaction. | 人を助けると大きな満足感が得られる。 | 人生の教訓
+The survey measures guest satisfaction. | その調査は宿泊客の満足度を測る。 | 旅行
+Finishing a hard task gives me satisfaction. | 大変な仕事をやり終えると満足感がある。 | ビジネス
+The food was cooked to our satisfaction. | 料理は私たちが満足する仕上がりだった。 | レストラン
+Patient satisfaction has improved. | 患者の満足度が上がった。 | 医療
+There's satisfaction in a clean house. | きれいな家には満足感がある。 | 家族
+Satisfaction guaranteed or your money back. | ご満足いただけなければ返金します。 | 買い物
+
+@ service
+The service at this restaurant is excellent. | このレストランのサービスは素晴らしい。 | レストラン
+Is there bus service on Sundays? | 日曜日にバスは運行していますか？ | 旅行
+My car needs a service. | 車の点検が必要だ。 | 日常会話
+The company provides IT services. | その会社はITサービスを提供している。 | テクノロジー
+There is no phone service here. | ここは電波が入らない。 | テクノロジー
+Service is included in the bill. | サービス料は料金に含まれている。 | レストラン
+He was honored for his public service. | 彼は公共への奉仕で表彰された。 | 社会
+Customer service is open 24 hours. | カスタマーサービスは二十四時間対応している。 | ビジネス
+Health services are free for children. | 子どもは医療サービスを無料で受けられる。 | 医療
+She served the ball well in tennis. | 彼女はテニスでうまくサーブした。 | スポーツ
+
+@ skill
+Communication is an important skill. | コミュニケーションは大切な能力だ。 | キャリア
+She has great cooking skills. | 彼女は料理の腕が抜群だ。 | 料理
+Reading is a basic skill. | 読む力は基本的な能力だ。 | 教育
+It takes skill to play the violin. | バイオリンを弾くには技術がいる。 | 芸術
+He has good computer skills. | 彼はパソコンの扱いが得意だ。 | テクノロジー
+Learn new skills to grow your career. | キャリアを伸ばすために新しいスキルを身につけよう。 | キャリア
+Driving is a skill that takes practice. | 運転は練習が必要な技術だ。 | 安全
+The player showed great skill. | その選手は素晴らしい技術を見せた。 | スポーツ
+Problem-solving is a useful life skill. | 問題解決能力は生きる上で役立つ。 | 人生の教訓
+Children develop social skills at school. | 子どもは学校で社会性を身につける。 | 家族
+
+@ society
+Society is changing quickly. | 社会は急速に変化している。 | 社会
+We live in a modern society. | 私たちは現代社会に生きている。 | 社会
+She joined the music society at university. | 彼女は大学の音楽サークルに入った。 | 教育
+Education helps build a better society. | 教育はより良い社会を作るのに役立つ。 | 教育
+Technology has changed society. | テクノロジーは社会を変えた。 | テクノロジー
+Everyone has a role in society. | 誰もが社会の中で役割を持っている。 | 人生の教訓
+An aging society needs more nurses. | 高齢化社会ではもっと看護師が必要だ。 | 医療
+The law protects all members of society. | 法律は社会のすべての人を守る。 | 法律
+Japanese society values politeness. | 日本の社会は礼儀を重んじる。 | 文化
+A healthy society cares for its weakest members. | 健全な社会は最も弱い人を大切にする。 | 政治
+
+@ solution
+We need to find a solution. | 解決策を見つける必要がある。 | ビジネス
+There's no easy solution. | 簡単な解決策はない。 | 社会
+The solution was simple. | 解決策は簡単だった。 | 一般的な使い方
+The company offers software solutions. | その会社はソフトウェアによる解決策を提供している。 | テクノロジー
+Talking is the best solution to conflict. | 対立には話し合うのが一番の解決策だ。 | 家族
+Check your solution to the math problem. | 数学の問題の答えを確かめなさい。 | 教育
+Clean energy is part of the solution. | クリーンエネルギーは解決策の一部だ。 | 環境
+Mix the salt into a water solution. | 塩を水に溶かして溶液にする。 | 科学
+Every problem has a solution. | どんな問題にも解決策がある。 | 励まし
+Rest may be the best solution for a cold. | 風邪には休むのが一番かもしれない。 | 健康
+
+@ system
+The new system is easy to use. | 新しいシステムは使いやすい。 | テクノロジー
+The education system is changing. | 教育制度は変わりつつある。 | 教育
+The train system in Tokyo is very good. | 東京の鉄道網はとても優れている。 | 旅行
+The body's immune system fights disease. | 体の免疫システムが病気と戦う。 | 健康
+We need a better system for sharing files. | ファイルを共有するもっと良い仕組みが必要だ。 | ビジネス
+The legal system protects citizens. | 法制度は市民を守る。 | 法律
+The solar system has eight planets. | 太陽系には八つの惑星がある。 | 科学
+She has a system for organizing her desk. | 彼女には机を整理する自分なりの方法がある。 | 日常会話
+The tax system is complicated. | 税制は複雑だ。 | 金融
+The system went down for an hour. | システムが一時間ダウンした。 | テクノロジー

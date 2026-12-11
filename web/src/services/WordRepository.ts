@@ -6,7 +6,7 @@
  * and do not come back when the list is emptied.
  */
 
-import { SAMPLE_WORDS } from '@/data/sampleWords'
+import { loadSampleWords } from '@/data/sampleWords'
 import { newId } from '@/lib/id'
 import type { SentenceInput, WordInput } from '@/lib/wordForm'
 import type { Sentence, Word } from '@/types/word'
@@ -39,24 +39,38 @@ function inTransaction<T>(
 }
 
 /**
- * Seeds the samples the first time a database is used, unless it already holds
- * words. The check and the writes share one transaction, so racing first loads
- * cannot double up.
+ * Marks the database seeded, putting the samples in first if it holds no
+ * words. Without `samples` it only marks a database that already has words,
+ * and resolves whether the samples are still needed. The check and the writes
+ * share one transaction, so racing first loads cannot double up.
  */
-function seedOnce(db: IDBDatabase): Promise<void> {
-  return inTransaction<void>(db, (store, finish) => {
+function seedIfEmpty(db: IDBDatabase, samples?: Word[]): Promise<boolean> {
+  return inTransaction<boolean>(db, (store, finish) => {
     const marker = store.get(SEEDED_MARKER_ID)
     marker.onsuccess = () => {
-      if (marker.result) return finish()
+      if (marker.result) return finish(false)
       // Only the first read of a database gets here, so reading it all is cheap.
       const all = store.getAll()
       all.onsuccess = () => {
-        if (!all.result.some(isWord)) SAMPLE_WORDS.forEach((word) => store.put(word))
+        if (!all.result.some(isWord)) {
+          if (!samples) return finish(true)
+          samples.forEach((word) => store.put(word))
+        }
         store.put({ id: SEEDED_MARKER_ID })
-        finish()
+        finish(false)
       }
     }
   })
+}
+
+/**
+ * Seeds the samples the first time a database is used, unless it already holds
+ * words. They are loaded only when needed, outside any transaction: one would
+ * commit while the import is pending, so the second pass checks again.
+ */
+async function seedOnce(db: IDBDatabase): Promise<void> {
+  if (!(await seedIfEmpty(db))) return
+  await seedIfEmpty(db, await loadSampleWords())
 }
 
 async function read<T>(query: (store: IDBObjectStore) => IDBRequest<T>): Promise<T> {
