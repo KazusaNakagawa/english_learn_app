@@ -160,7 +160,7 @@ export default function SentenceListPage() {
                   {isPlaying
                     ? <Loader2 size={14} className="animate-spin mr-1" />
                     : <Volume2 size={14} className="mr-1" />}
-                  {lang === 'en' ? '英語を聞く' : '日本語を聞く'}
+                  {lang === 'en' ? '英語' : '日本語'}
                 </Button>
               )
             })}
@@ -177,7 +177,7 @@ export default function SentenceListPage() {
             >
               {isAnyPlaying
                 ? <><Square size={14} className="mr-1" fill="currentColor" />停止</>
-                : <><Play size={14} className="mr-1" fill="currentColor" />全て再生</>}
+                : <><Play size={14} className="mr-1" fill="currentColor" />全て</>}
             </Button>
           </div>
         </div>
