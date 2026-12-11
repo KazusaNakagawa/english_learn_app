@@ -1,0 +1,599 @@
+@ age
+What age did you start school? | 何歳で学校に入りましたか？ | 教育
+He looks young for his age. | 彼は年の割に若く見える。 | 一般的な使い方
+Children under the age of six ride for free. | 六歳未満の子どもは無料で乗れる。 | 旅行
+We live in the digital age. | 私たちはデジタル時代に生きている。 | テクノロジー
+I haven't seen you in ages! | 久しぶりだね！ | 日常会話
+Age is just a number. | 年齢なんてただの数字だ。 | 励まし
+The building dates from the Middle Ages. | その建物は中世のものだ。 | 文化
+Your body changes with age. | 年齢とともに体は変わる。 | 健康
+People of all ages enjoy the park. | その公園はあらゆる年代の人に親しまれている。 | 社会
+The age limit for this job is 65. | この仕事の年齢上限は六十五歳だ。 | キャリア
+
+@ agreement
+We reached an agreement. | 私たちは合意に達した。 | ビジネス
+Please sign the agreement. | 契約書に署名してください。 | 法律
+I'm in complete agreement with you. | あなたにまったく同感です。 | 日常会話
+The two countries signed a trade agreement. | 両国は貿易協定に署名した。 | 政治
+There was general agreement on the plan. | その計画にはおおむね賛成が得られた。 | ビジネス
+Read the user agreement carefully. | 利用規約をよく読んでください。 | テクノロジー
+They nodded in agreement. | 彼らは同意してうなずいた。 | 一般的な使い方
+The rental agreement is for two years. | 賃貸契約は二年間だ。 | 不動産
+Family members came to an agreement about the trip. | 家族は旅行について話がまとまった。 | 家族
+The agreement protects both sides. | その合意は双方を守るものだ。 | 法律
+
+@ answer
+Do you know the answer? | 答えがわかりますか？ | 教育
+She didn't answer my email. | 彼女は私のメールに返事をしなかった。 | ビジネス
+Can you answer the phone? | 電話に出てくれる？ | 日常会話
+There's no easy answer to this problem. | この問題に簡単な答えはない。 | 社会
+Please answer all the questions. | すべての質問に答えてください。 | 教育
+I knocked, but nobody answered. | ノックしたが誰も出なかった。 | 日常会話
+The answer is no. | 答えはノーだ。 | 日常会話
+Scientists are looking for answers. | 科学者たちは答えを探している。 | 科学
+He answered with a smile. | 彼は笑顔で答えた。 | 一般的な使い方
+Sometimes the answer is to rest. | 休むことが答えのときもある。 | 健康
+
+@ area
+Do you live in this area? | この辺りにお住まいですか？ | 日常会話
+The area around the station is busy. | 駅周辺はにぎやかだ。 | 旅行
+This is a no-smoking area. | ここは禁煙区域だ。 | 健康
+She is an expert in this area. | 彼女はこの分野の専門家だ。 | キャリア
+What is the area of this room? | この部屋の面積はどのくらいですか？ | 不動産
+Mountain areas get a lot of snow. | 山間部は雪が多い。 | 天気
+There are good schools in this area. | この地域には良い学校がある。 | 教育
+We need to improve in three areas. | 三つの面で改善が必要だ。 | ビジネス
+The play area is for children only. | 遊び場は子ども専用だ。 | 家族
+Rural areas need better transport. | 農村部にはもっと良い交通手段が必要だ。 | 社会
+
+@ aspect
+Let's look at every aspect of the plan. | 計画のあらゆる面を検討しよう。 | ビジネス
+Money is only one aspect of the job. | お金は仕事の一側面にすぎない。 | キャリア
+Health is an important aspect of life. | 健康は人生の大切な一面だ。 | 健康
+The book covers many aspects of Japanese culture. | その本は日本文化のさまざまな面を扱っている。 | 文化
+What aspect of your work do you enjoy most? | 仕事のどんなところが一番楽しいですか？ | キャリア
+Safety is the most important aspect. | 安全が最も重要な点だ。 | 安全
+The legal aspects are complex. | 法的な側面は複雑だ。 | 法律
+Each aspect of the design was carefully planned. | デザインの細部まで慎重に計画された。 | 芸術
+Language is a key aspect of identity. | 言語はアイデンティティの重要な要素だ。 | 社会
+Look at the positive aspects of the situation. | 状況の良い面に目を向けよう。 | 人生の教訓
+
+@ attention
+May I have your attention, please? | 皆さま、ご注目ください。 | イベント
+Pay attention in class. | 授業はちゃんと聞きなさい。 | 教育
+The baby needs a lot of attention. | 赤ちゃんには多くの手間がかかる。 | 家族
+The news attracted a lot of attention. | そのニュースは大きな注目を集めた。 | 社会
+Thank you for your attention. | ご清聴ありがとうございました。 | ビジネス
+The wound needs medical attention. | その傷は手当てが必要だ。 | 医療
+Attention to detail is important in this job. | この仕事では細部への気配りが大切だ。 | キャリア
+Don't pay attention to rumors. | うわさは気にしないで。 | 人生の教訓
+My phone keeps stealing my attention. | スマホについ気を取られてしまう。 | テクノロジー
+She likes being the center of attention. | 彼女は注目の的になるのが好きだ。 | 一般的な使い方
+
+@ attitude
+She has a positive attitude. | 彼女は前向きな姿勢を持っている。 | 人生の教訓
+His attitude toward work has changed. | 彼の仕事に対する態度が変わった。 | キャリア
+I don't like your attitude. | あなたのその態度は気に入らない。 | 家族
+Attitude is everything. | 心構えがすべてだ。 | 励まし
+Attitudes toward smoking have changed. | 喫煙に対する人々の考え方は変わった。 | 社会
+The team has a winning attitude. | そのチームには勝者のメンタリティがある。 | スポーツ
+A good attitude helps you learn faster. | 前向きな姿勢は上達を早める。 | 教育
+Customers noticed the staff's friendly attitude. | 客は店員の感じの良い対応に気づいた。 | 買い物
+Change your attitude, change your life. | 考え方を変えれば人生が変わる。 | 人生の教訓
+Her attitude toward money is careful. | 彼女はお金に対して慎重だ。 | 金融
+
+@ audience | 聴衆、観客
+The audience clapped loudly. | 観客は盛大に拍手した。 | イベント
+The show has a large audience. | その番組は視聴者が多い。 | 文化
+Know your audience before you speak. | 話す前に聞き手を知っておこう。 | ビジネス
+The movie is for a young audience. | その映画は若者向けだ。 | 文化
+The speaker kept the audience interested. | 講演者は聴衆の関心を保った。 | ビジネス
+The band played to an audience of thousands. | そのバンドは数千人の観客の前で演奏した。 | 芸術
+Our target audience is students. | 私たちの対象は学生だ。 | マーケティング
+The audience laughed at every joke. | 観客は冗談のたびに笑った。 | 文化
+She is nervous about speaking to an audience. | 彼女は人前で話すことに緊張している。 | 一般的な使い方
+He was granted an audience with the king. | 彼は国王に謁見を許された。 | 政治
+
+@ authority
+She has the authority to make decisions. | 彼女には決定権がある。 | ビジネス
+He is an authority on Japanese history. | 彼は日本史の権威だ。 | 教育
+Report the problem to the authorities. | 問題を当局に報告してください。 | 法律
+The local authority runs the library. | 地方自治体が図書館を運営している。 | 社会
+Teenagers often question authority. | 十代の若者はよく権威に疑問を持つ。 | 家族
+The health authorities issued a warning. | 保健当局は警告を出した。 | 医療
+Who gave you the authority to do that? | 誰があなたにそんな権限を与えたの？ | ビジネス
+She speaks with authority. | 彼女は自信に満ちた話し方をする。 | 一般的な使い方
+The airport authority closed the runway. | 空港当局は滑走路を閉鎖した。 | 旅行
+The tax authority checks returns. | 税務当局は申告書を確認する。 | 金融
+
+@ background
+What is your educational background? | あなたの学歴を教えてください。 | キャリア
+She comes from a musical background. | 彼女は音楽一家の出身だ。 | 家族
+There was music playing in the background. | 背景で音楽が流れていた。 | 日常会話
+I need some background information. | 背景となる情報が必要だ。 | ビジネス
+The photo has mountains in the background. | その写真の背景には山が写っている。 | 芸術
+People from different backgrounds work here. | ここではさまざまな経歴の人が働いている。 | 社会
+The app runs in the background. | そのアプリはバックグラウンドで動いている。 | テクノロジー
+They did a background check on him. | 彼の身元調査が行われた。 | キャリア
+Let me give you some background on the case. | その件の経緯を説明させてください。 | 法律
+The noise in the background made it hard to hear. | 周りの雑音で聞き取りにくかった。 | 日常会話
+
+@ balance
+It's important to keep a balance between work and life. | 仕事と生活のバランスを保つことが大切だ。 | キャリア
+I lost my balance and fell. | バランスを崩して転んだ。 | 安全
+Check your account balance. | 口座の残高を確認しよう。 | 金融
+A balanced diet is good for you. | バランスの取れた食事は体に良い。 | 健康
+The story is told with balance and fairness. | その話は公平に偏りなく語られている。 | 社会
+Yoga improves your balance. | ヨガはバランス感覚を高める。 | 健康
+Find a balance between saving and spending. | 貯金と支出のバランスを見つけよう。 | 金融
+The balance of power shifted. | 力の均衡が変わった。 | 政治
+Nature has a delicate balance. | 自然には繊細な均衡がある。 | 環境
+The remaining balance is due next month. | 残りの支払いは来月が期限だ。 | 買い物
+
+@ barrier
+Language can be a barrier. | 言葉が壁になることがある。 | 旅行
+The police put up barriers on the road. | 警察は道路にバリケードを設置した。 | 安全
+Cost is a barrier to education for some. | 費用が教育の妨げになる人もいる。 | 教育
+We must remove barriers for disabled people. | 障害のある人のための障壁をなくさなければならない。 | 社会
+Fear is the biggest barrier to success. | 恐れこそ成功の最大の壁だ。 | 人生の教訓
+Trade barriers hurt the economy. | 貿易障壁は経済に打撃を与える。 | 経済
+The skin is a barrier against germs. | 皮膚は細菌を防ぐ障壁だ。 | 健康
+She broke the barrier as the first female president. | 彼女は初の女性社長として壁を打ち破った。 | キャリア
+The coral reef is a natural barrier. | サンゴ礁は天然の防波堤だ。 | 環境
+There's no barrier between the team and the managers. | チームと管理職の間に隔たりはない。 | ビジネス
+
+@ basis
+We meet on a weekly basis. | 私たちは週一回会っている。 | ビジネス
+Trust is the basis of friendship. | 信頼は友情の土台だ。 | 人生の教訓
+On what basis did you make that decision? | 何に基づいてその決定をしたのですか？ | ビジネス
+He works on a part-time basis. | 彼はパートタイムで働いている。 | キャリア
+The movie is based on a true story. | その映画は実話に基づいている。 | 文化
+Seats are given on a first-come basis. | 席は先着順だ。 | イベント
+The basis of good health is sleep. | 健康の基本は睡眠だ。 | 健康
+Data is the basis of the report. | データがその報告書の根拠だ。 | 科学
+She exercises on a daily basis. | 彼女は毎日運動している。 | 健康
+Prices are set on the basis of cost. | 価格は原価をもとに決められる。 | 買い物
+
+@ behavior
+His behavior at the party was rude. | パーティーでの彼の振る舞いは失礼だった。 | 日常会話
+The teacher praised the students' good behavior. | 先生は生徒たちの行儀の良さをほめた。 | 教育
+Scientists study animal behavior. | 科学者たちは動物の行動を研究している。 | 科学
+Children copy their parents' behavior. | 子どもは親の行動をまねする。 | 家族
+The company tracks customer behavior online. | その会社はネット上の顧客行動を追跡している。 | マーケティング
+Changing your behavior takes time. | 行動を変えるには時間がかかる。 | 人生の教訓
+Bad behavior is not allowed. | 悪い振る舞いは許されない。 | 一般的な使い方
+Sleep problems can affect behavior. | 睡眠の問題は行動に影響することがある。 | 健康
+The app changed its behavior after the update. | アップデート後にアプリの動作が変わった。 | テクノロジー
+Fans' behavior at the stadium was excellent. | スタジアムでのファンのマナーは素晴らしかった。 | スポーツ
+
+@ belief
+She has a strong belief in hard work. | 彼女は努力の大切さを固く信じている。 | 人生の教訓
+Religious beliefs differ around the world. | 宗教的な信仰は世界中で異なる。 | 文化
+Contrary to popular belief, it's safe. | 一般に信じられているのとは逆に、それは安全だ。 | 一般的な使い方
+It's my belief that we can win. | 私たちは勝てると私は信じている。 | スポーツ
+Respect other people's beliefs. | 他人の信念を尊重しよう。 | 社会
+Belief in yourself is important. | 自分を信じることが大切だ。 | 励まし
+The old belief was proven wrong. | 古い考えは誤りだと証明された。 | 科学
+He acted on the belief that he was right. | 彼は自分が正しいと信じて行動した。 | 一般的な使い方
+Political beliefs can divide families. | 政治的な信条で家族が分かれることもある。 | 政治
+Children learn beliefs from their parents. | 子どもは親から価値観を学ぶ。 | 家族
+
+@ budget
+We need to stay within budget. | 予算内に収める必要がある。 | ビジネス
+I'm on a tight budget this month. | 今月は家計が苦しい。 | 金融
+The government announced next year's budget. | 政府は来年度の予算を発表した。 | 政治
+Make a budget for your trip. | 旅行の予算を立てよう。 | 旅行
+This is a budget hotel. | これは格安ホテルだ。 | 旅行
+The project went over budget. | そのプロジェクトは予算を超えた。 | ビジネス
+Families budget carefully for food. | 家庭は食費をやりくりしている。 | 家族
+The school budget was cut. | 学校の予算が削減された。 | 教育
+Budget airlines are popular with students. | 格安航空会社は学生に人気がある。 | 旅行
+A budget helps you save money. | 予算を立てると貯金しやすい。 | 金融
+
+@ career
+She has a successful career in law. | 彼女は法律の仕事で成功を収めている。 | キャリア
+What career do you want? | どんな仕事に就きたいですか？ | キャリア
+He started his career as a teacher. | 彼は教師としてキャリアを始めた。 | 教育
+She changed careers at forty. | 彼女は四十歳で転職した。 | キャリア
+The school offers career advice. | その学校では進路相談を受けられる。 | 教育
+He had a long career in football. | 彼は長くサッカー選手として活躍した。 | スポーツ
+Balancing a career and family is hard. | 仕事と家庭の両立は難しい。 | 家族
+A career in medicine takes years of study. | 医療の道に進むには何年もの勉強が必要だ。 | 医療
+Her acting career began on stage. | 彼女の俳優としての経歴は舞台から始まった。 | 芸術
+Your career is a marathon, not a sprint. | キャリアは短距離走ではなくマラソンだ。 | 人生の教訓
+
+@ category
+Which category does this book belong to? | この本はどのカテゴリーに入りますか？ | 教育
+Sort the items into categories. | 品物をカテゴリーごとに分けてください。 | 一般的な使い方
+She won in the best actress category. | 彼女は主演女優賞を受賞した。 | 芸術
+The shop's website has many categories. | その店のサイトにはたくさんのカテゴリーがある。 | 買い物
+The storm was in the highest category. | その嵐は最も強い階級だった。 | 天気
+Choose a category for your post. | 投稿のカテゴリーを選んでください。 | テクノロジー
+The company leads in this product category. | その会社はこの製品分野で首位にいる。 | ビジネス
+The race has categories for different ages. | そのレースには年齢別の部門がある。 | スポーツ
+People don't always fit into neat categories. | 人はいつもきれいに分類できるわけではない。 | 社会
+Expenses are grouped into five categories. | 経費は五つの区分にまとめられている。 | 金融
+
+@ collection
+She has a large collection of stamps. | 彼女は切手をたくさん集めている。 | 日常会話
+The museum has a famous art collection. | その美術館には有名な美術品のコレクションがある。 | 芸術
+Garbage collection is on Tuesdays. | ごみの収集は火曜日だ。 | 環境
+The designer showed her new collection. | そのデザイナーは新作コレクションを発表した。 | 買い物
+There will be a collection for the victims. | 被災者のための募金が行われる。 | 社会
+The library has a large collection of books. | その図書館は蔵書が多い。 | 教育
+Data collection takes three months. | データ収集には三か月かかる。 | 科学
+He has a collection of old records. | 彼は古いレコードを集めている。 | 芸術
+The book is a collection of short stories. | その本は短編集だ。 | 文化
+Your package is ready for collection. | お荷物の受け取り準備ができました。 | 買い物
+
+@ commitment
+Learning a language takes commitment. | 言語を学ぶには本気で取り組む覚悟が必要だ。 | 教育
+Thank you for your commitment to the team. | チームへの献身に感謝します。 | ビジネス
+I have a lot of commitments this week. | 今週は予定がたくさん入っている。 | 日常会話
+Marriage is a big commitment. | 結婚は大きな決断だ。 | 家族
+The company has a strong commitment to safety. | その会社は安全に強く取り組んでいる。 | 安全
+The government made a commitment to cut emissions. | 政府は排出削減を約束した。 | 環境
+Her commitment to her patients is admirable. | 彼女の患者への献身ぶりは立派だ。 | 医療
+Owning a dog is a long-term commitment. | 犬を飼うことは長期的な責任を伴う。 | 日常会話
+Success requires commitment. | 成功には覚悟が必要だ。 | 人生の教訓
+The player showed great commitment. | その選手は強い意気込みを見せた。 | スポーツ
+
+@ concept
+The concept is easy to understand. | その考え方はわかりやすい。 | 教育
+Time is a difficult concept for small children. | 時間は幼い子どもには難しい概念だ。 | 家族
+We have a new concept for the store. | 店の新しいコンセプトがある。 | ビジネス
+The restaurant's concept is farm to table. | そのレストランのコンセプトは産地直送だ。 | レストラン
+The concept of zero was a great discovery. | ゼロの概念は偉大な発見だった。 | 科学
+He doesn't understand the concept of saving. | 彼は貯金という考え方がわかっていない。 | 金融
+The design concept is simple. | デザインの基本方針はシンプルだ。 | 芸術
+Freedom is an important concept in democracy. | 自由は民主主義の重要な概念だ。 | 政治
+Explain the concept with an example. | 例を挙げてその概念を説明してください。 | 教育
+The car is a concept model. | その車はコンセプトモデルだ。 | テクノロジー
+
+@ conclusion
+What's your conclusion? | あなたの結論は何ですか？ | ビジネス
+In conclusion, the plan was a success. | 結論として、その計画は成功だった。 | ビジネス
+Don't jump to conclusions. | 早合点しないで。 | 人生の教訓
+We came to the conclusion that we should move. | 引っ越すべきだという結論に至った。 | 家族
+The conclusion of the movie was surprising. | その映画の結末は意外だった。 | 文化
+Write a short conclusion for your essay. | 作文に短い結論を書きなさい。 | 教育
+The study's conclusion was clear. | その研究の結論は明確だった。 | 科学
+The trial came to a conclusion yesterday. | 裁判は昨日決着した。 | 法律
+The talks reached a successful conclusion. | 交渉は成功裏に終わった。 | 政治
+The conclusion of the season was exciting. | シーズンの終盤は盛り上がった。 | スポーツ
+
+@ connection
+The internet connection is slow. | ネット回線が遅い。 | テクノロジー
+I missed my connection in Paris. | パリで乗り継ぎ便に乗り遅れた。 | 旅行
+There's a connection between diet and health. | 食事と健康には関係がある。 | 健康
+She has good connections in the industry. | 彼女は業界に良い人脈がある。 | キャリア
+I felt a strong connection with her. | 彼女と強いつながりを感じた。 | 人生の教訓
+Police found no connection between the crimes. | 警察はその事件同士の関連を見つけられなかった。 | 法律
+Is there a connection between the two events? | その二つの出来事に関係はありますか？ | 一般的な使い方
+Family connections are important to him. | 彼にとって家族のつながりは大切だ。 | 家族
+Art creates connections between people. | 芸術は人と人をつなぐ。 | 芸術
+The new road improves the connection between towns. | 新しい道路で町同士の行き来が良くなる。 | 社会
+
+@ consequence
+Every action has consequences. | どんな行動にも結果が伴う。 | 人生の教訓
+As a consequence, the flight was canceled. | その結果、便は欠航になった。 | 旅行
+Think about the consequences before you act. | 行動する前に結果を考えなさい。 | 人生の教訓
+The decision had serious consequences. | その決定は深刻な結果を招いた。 | ビジネス
+Climate change has global consequences. | 気候変動は世界的な影響を及ぼす。 | 環境
+Children need to learn about consequences. | 子どもは自分の行動の結果について学ぶ必要がある。 | 家族
+The health consequences of smoking are well known. | 喫煙が健康に及ぼす影響はよく知られている。 | 健康
+There will be legal consequences. | 法的な責任を問われることになる。 | 法律
+The economic consequences were huge. | 経済的な影響は甚大だった。 | 経済
+It's of no consequence. | 大したことではない。 | 日常会話
+
+@ context
+You need to understand the context. | 文脈を理解する必要がある。 | 教育
+Guess the meaning from the context. | 文脈から意味を推測しなさい。 | 教育
+His words were taken out of context. | 彼の言葉は文脈から切り離されて伝えられた。 | 社会
+In this context, the word means "happy." | この文脈では、その語は「嬉しい」という意味だ。 | 教育
+The historical context is important. | 歴史的な背景が重要だ。 | 文化
+Let me give you some context. | 少し背景を説明させてください。 | ビジネス
+Cultural context affects how people communicate. | 文化的背景は人の伝え方に影響する。 | 文化
+Data without context can be misleading. | 背景のないデータは誤解を招くことがある。 | 科学
+The doctor considered the patient's context. | 医師は患者の置かれた状況を考慮した。 | 医療
+The context of the decision was a crisis. | その決定の背景には危機があった。 | 政治
+
+@ culture
+I'm interested in Japanese culture. | 日本の文化に興味がある。 | 文化
+The company has a friendly culture. | その会社は和やかな社風だ。 | ビジネス
+Travel helps you learn about other cultures. | 旅をすると他の文化について学べる。 | 旅行
+Food is a big part of culture. | 食は文化の大きな部分を占める。 | 料理
+Pop culture changes quickly. | 大衆文化は移り変わりが早い。 | 文化
+He experienced culture shock in New York. | 彼はニューヨークでカルチャーショックを受けた。 | 旅行
+Schools teach respect for other cultures. | 学校は他の文化を尊重することを教える。 | 教育
+The city has a rich culture of music. | その街には豊かな音楽文化がある。 | 芸術
+A culture of trust helps teams work well. | 信頼し合う風土があるとチームはうまく機能する。 | ビジネス
+Bacteria grew in the culture. | 培養液の中で細菌が増えた。 | 科学
+
+@ customer
+The customer is always right. | お客様は神様だ。 | ビジネス
+We have many regular customers. | 常連客がたくさんいる。 | 買い物
+Customer service is very important. | 顧客サービスはとても大切だ。 | ビジネス
+The shop was full of customers. | 店は客でいっぱいだった。 | 買い物
+Please call customer support. | カスタマーサポートにお電話ください。 | テクノロジー
+We listen to our customers. | お客様の声に耳を傾けている。 | マーケティング
+She is a tough customer. | 彼女は手ごわい相手だ。 | 日常会話
+The restaurant treats every customer like family. | そのレストランはどの客も家族のようにもてなす。 | レストラン
+Customer data must be protected. | 顧客データは保護されなければならない。 | テクノロジー
+Happy customers come back. | 満足した客はまた来てくれる。 | ビジネス
+
+@ data
+We need more data. | もっとデータが必要だ。 | 科学
+The data shows a clear trend. | データははっきりした傾向を示している。 | ビジネス
+Back up your data regularly. | データは定期的にバックアップしよう。 | テクノロジー
+How much data does your phone plan include? | あなたの携帯プランにはどれくらいのデータ量が含まれていますか？ | テクノロジー
+The company collects data on its customers. | その会社は顧客のデータを集めている。 | マーケティング
+Personal data must be kept private. | 個人データは秘密に保たなければならない。 | 法律
+Doctors studied data from thousands of patients. | 医師たちは何千人もの患者のデータを調べた。 | 医療
+Weather data helps farmers plan. | 気象データは農家の計画に役立つ。 | 天気
+The data is stored in the cloud. | データはクラウドに保存されている。 | テクノロジー
+Let the data guide your decision. | データを判断の指針にしよう。 | ビジネス
+
+@ deadline
+The deadline is next Friday. | 締め切りは来週の金曜日だ。 | ビジネス
+I missed the deadline. | 締め切りに間に合わなかった。 | ビジネス
+We're working hard to meet the deadline. | 締め切りに間に合うよう懸命に作業している。 | ビジネス
+The deadline for applications is June 1. | 応募の締め切りは六月一日だ。 | キャリア
+Can we extend the deadline? | 締め切りを延ばせますか？ | ビジネス
+Students must submit essays by the deadline. | 生徒は期限までに作文を提出しなければならない。 | 教育
+The tax deadline is in March. | 税の申告期限は三月だ。 | 金融
+Deadlines help me focus. | 締め切りがあると集中できる。 | 人生の教訓
+We set a deadline for the decision. | 決定の期限を決めた。 | ビジネス
+Tight deadlines can cause stress. | 厳しい締め切りはストレスの原因になる。 | 健康
+
+@ decision
+It was a hard decision. | 難しい決断だった。 | 人生の教訓
+Have you made a decision yet? | もう決めましたか？ | 日常会話
+The decision was made by the team. | その決定はチームで下された。 | ビジネス
+The court's decision was final. | 裁判所の判決は最終的なものだった。 | 法律
+Moving abroad was the best decision of my life. | 海外に移住したのは人生最良の決断だった。 | 人生の教訓
+The referee's decision was controversial. | 審判の判定は物議をかもした。 | スポーツ
+She makes decisions quickly. | 彼女は決断が早い。 | キャリア
+The government's decision surprised many. | 政府の決定は多くの人を驚かせた。 | 政治
+Don't make big decisions when you're tired. | 疲れているときに大きな決断をしないように。 | 健康
+Parents and children made the decision together. | 親子で一緒に決めた。 | 家族
+
+@ demand
+There is high demand for nurses. | 看護師の需要が高い。 | キャリア
+Supply and demand affect prices. | 需要と供給が価格に影響する。 | 経済
+The workers demanded better pay. | 労働者たちは賃上げを要求した。 | 社会
+The job is very demanding. | その仕事はとてもきつい。 | キャリア
+Demand for electric cars is growing. | 電気自動車の需要が高まっている。 | 環境
+The movie is available on demand. | その映画はオンデマンドで見られる。 | 文化
+She demanded an explanation. | 彼女は説明を求めた。 | 一般的な使い方
+The product sold out due to high demand. | 需要が多くてその商品は売り切れた。 | 買い物
+Children can be very demanding. | 子どもは手がかかることがある。 | 家族
+The team met the demands of the client. | チームは顧客の要望に応えた。 | ビジネス
+
+@ detail
+Please give me more details. | もっと詳しく教えてください。 | ビジネス
+She pays attention to every detail. | 彼女は細部まで気を配る。 | キャリア
+Let's discuss the details later. | 詳細は後で話し合おう。 | ビジネス
+The painting is full of detail. | その絵は細部まで描き込まれている。 | 芸術
+I can't remember the details. | 細かいことは覚えていない。 | 日常会話
+Check the details of your order. | ご注文内容をご確認ください。 | 買い物
+The report explains the plan in detail. | 報告書は計画を詳しく説明している。 | ビジネス
+The devil is in the details. | 細部にこそ落とし穴がある。 | 人生の教訓
+Please enter your contact details. | 連絡先を入力してください。 | テクノロジー
+The hotel's attention to detail was impressive. | ホテルの細やかな気配りには感心した。 | 旅行
+
+@ difference
+What's the difference between these two? | この二つの違いは何ですか？ | 一般的な使い方
+Your help made a big difference. | あなたの助けで大きく変わった。 | 日常会話
+There is a big age difference between them. | 二人は年齢差が大きい。 | 家族
+I'll pay the difference. | 差額は私が払います。 | 買い物
+The time difference is eight hours. | 時差は八時間だ。 | 旅行
+We had our differences, but we're friends now. | 意見の違いはあったが、今は友達だ。 | 人生の教訓
+Small changes can make a difference. | 小さな変化が違いを生むことがある。 | 人生の教訓
+Spot the differences between the pictures. | 二つの絵の違いを見つけなさい。 | 教育
+Teachers can make a real difference. | 教師は人生を大きく変える存在になりうる。 | 教育
+The difference in price is small. | 値段の差はわずかだ。 | 買い物
+
+@ direction
+Which direction is the station? | 駅はどちらの方向ですか？ | 旅行
+Can you give me directions to the museum? | 美術館への行き方を教えてもらえますか？ | 旅行
+The company is moving in a new direction. | 会社は新しい方向に進んでいる。 | ビジネス
+Read the directions carefully. | 説明書をよく読んでください。 | 一般的な使い方
+She needs more direction in her life. | 彼女にはもっと人生の方向性が必要だ。 | 人生の教訓
+The wind changed direction. | 風向きが変わった。 | 天気
+Under her direction, the team improved. | 彼女の指揮のもとでチームは向上した。 | ビジネス
+Take the medicine according to the directions. | 薬は用法に従って飲んでください。 | 医療
+We're heading in the right direction. | 私たちは正しい方向に進んでいる。 | 励まし
+The film's direction is excellent. | その映画の演出は素晴らしい。 | 芸術
+
+@ discussion
+We had a long discussion about the plan. | 計画について長い議論をした。 | ビジネス
+The topic is under discussion. | その議題は検討中だ。 | ビジネス
+The class had a discussion about the book. | クラスでその本について話し合った。 | 教育
+Let's continue this discussion tomorrow. | この話の続きは明日にしよう。 | ビジネス
+The discussion became heated. | 議論は白熱した。 | 政治
+There was no discussion about money. | お金についての話は出なかった。 | 日常会話
+Online discussions can be helpful. | ネット上の議論は役に立つことがある。 | テクノロジー
+The family had a discussion about moving. | 家族で引っ越しについて話し合った。 | 家族
+A good discussion includes everyone. | 良い議論は全員が参加するものだ。 | 人生の教訓
+After much discussion, we agreed. | 長い話し合いの末に合意した。 | ビジネス
+
+@ diversity
+Diversity makes a team stronger. | 多様性がチームを強くする。 | ビジネス
+The city is known for its diversity. | その都市は多様性で知られている。 | 社会
+The forest has a great diversity of plants. | その森にはさまざまな植物がある。 | 環境
+We celebrate cultural diversity. | 私たちは文化の多様性を大切にしている。 | 文化
+The school values diversity. | その学校は多様性を重視している。 | 教育
+Diversity of opinion leads to better ideas. | 多様な意見がより良いアイデアにつながる。 | ビジネス
+The menu shows the diversity of local food. | メニューから地元料理の多彩さがわかる。 | レストラン
+Biological diversity is under threat. | 生物多様性が脅かされている。 | 科学
+The company wants more diversity in leadership. | その会社は経営陣の多様性を高めたいと考えている。 | キャリア
+Diversity in diet supports health. | 多様な食生活は健康を支える。 | 健康
+
+@ economy
+The economy is growing slowly. | 経済はゆっくり成長している。 | 経済
+Tourism is important to the local economy. | 観光は地域経済にとって重要だ。 | 旅行
+I always fly economy class. | 私はいつもエコノミークラスに乗る。 | 旅行
+The global economy affects us all. | 世界経済は私たち全員に影響する。 | 経済
+The new president promised to fix the economy. | 新大統領は経済を立て直すと約束した。 | 政治
+A strong economy creates jobs. | 経済が強いと雇用が生まれる。 | キャリア
+This car has good fuel economy. | この車は燃費が良い。 | 環境
+The economy suffered during the crisis. | 危機の間、経済は打撃を受けた。 | 経済
+Students study how the economy works. | 学生は経済の仕組みを学ぶ。 | 教育
+A green economy protects the planet. | 環境に優しい経済は地球を守る。 | 環境
+
+@ education
+Education is the key to success. | 教育は成功への鍵だ。 | 教育
+She received a good education. | 彼女は良い教育を受けた。 | 教育
+The government spends a lot on education. | 政府は教育に多くの予算を使っている。 | 政治
+He wants to continue his education. | 彼は勉強を続けたいと思っている。 | キャリア
+Health education is taught in schools. | 学校では保健教育が行われている。 | 健康
+Travel is a kind of education. | 旅は一種の教育だ。 | 旅行
+Everyone has the right to education. | 誰もが教育を受ける権利を持っている。 | 社会
+Online education is becoming popular. | オンライン教育が広まっている。 | テクノロジー
+Parents play a big role in a child's education. | 子どもの教育では親が大きな役割を果たす。 | 家族
+Education never ends. | 学びに終わりはない。 | 人生の教訓
+
+@ effort
+Thank you for your effort. | ご尽力ありがとうございます。 | ビジネス
+It takes effort to learn a language. | 言語を学ぶには努力が必要だ。 | 教育
+She made an effort to be on time. | 彼女は時間に遅れないよう努めた。 | 日常会話
+All your effort paid off. | あなたの努力はすべて報われた。 | 励まし
+It was a team effort. | チーム全員の頑張りの成果だった。 | スポーツ
+Effort matters more than talent. | 才能より努力が大切だ。 | 人生の教訓
+The rescue effort lasted all night. | 救助活動は一晩中続いた。 | 安全
+Saving money requires effort. | お金を貯めるには努力が必要だ。 | 金融
+He put a lot of effort into the meal. | 彼はその料理にとても手間をかけた。 | 料理
+Make an effort to meet new people. | 新しい人と知り合うよう心がけよう。 | 社会
+
+@ element
+Trust is a key element of teamwork. | 信頼はチームワークの重要な要素だ。 | ビジネス
+Water is made of two elements. | 水は二つの元素からできている。 | 科学
+There is an element of truth in what he says. | 彼の言うことにも一理ある。 | 一般的な使い方
+The story has elements of comedy. | その物語には喜劇的な要素がある。 | 文化
+She is in her element on stage. | 彼女は舞台の上では水を得た魚だ。 | 芸術
+The design has a few simple elements. | そのデザインはいくつかのシンプルな要素でできている。 | 芸術
+Surprise is an important element in sports. | 意外性はスポーツの重要な要素だ。 | スポーツ
+The house was exposed to the elements. | その家は風雨にさらされていた。 | 天気
+Practice is the most important element of learning. | 練習は学びの最も重要な要素だ。 | 教育
+Click an element on the page to edit it. | 編集するにはページ上の要素をクリックしてください。 | テクノロジー
+
+@ energy
+I don't have the energy to go out tonight. | 今夜は出かける元気がない。 | 日常会話
+Solar energy is clean. | 太陽エネルギーはクリーンだ。 | 環境
+Children have so much energy. | 子どもはとても元気だ。 | 家族
+Save energy by turning off the lights. | 電気を消して省エネしよう。 | 環境
+The country imports most of its energy. | その国はエネルギーの大半を輸入している。 | 経済
+Breakfast gives you energy for the day. | 朝食は一日のエネルギーになる。 | 健康
+She puts all her energy into her work. | 彼女は仕事に全力を注いでいる。 | キャリア
+The concert was full of energy. | コンサートは熱気にあふれていた。 | 芸術
+Energy prices went up this winter. | この冬、光熱費が上がった。 | 金融
+Focus your energy on what matters. | 大切なことに力を注ごう。 | 人生の教訓
+
+@ event
+The event starts at seven. | イベントは七時に始まる。 | イベント
+It was a sad event. | 悲しい出来事だった。 | 一般的な使い方
+The city holds many events in summer. | その市は夏に多くのイベントを開く。 | 社会
+In the event of fire, use the stairs. | 火事の際は階段を使ってください。 | 安全
+The wedding was a big event for the family. | 結婚式は家族にとって大きな出来事だった。 | 家族
+The main event of the evening is the concert. | その夜のメインイベントはコンサートだ。 | イベント
+She works in event planning. | 彼女はイベントの企画の仕事をしている。 | キャリア
+Historical events shape the present. | 歴史上の出来事が現在を形作る。 | 文化
+He won the 100-meter event. | 彼は百メートル走で優勝した。 | スポーツ
+Life is a series of events. | 人生は出来事の連続だ。 | 人生の教訓
+
+@ evidence
+There is no evidence that he did it. | 彼がやったという証拠はない。 | 法律
+Scientific evidence supports the theory. | 科学的な証拠がその理論を裏付けている。 | 科学
+The police found new evidence. | 警察は新たな証拠を見つけた。 | 法律
+Is there any evidence that this diet works? | このダイエットが効くという根拠はありますか？ | 健康
+His success is evidence of his hard work. | 彼の成功は努力の証だ。 | 人生の教訓
+The evidence suggests that prices will rise. | 証拠からすると物価は上がりそうだ。 | 経済
+Doctors use evidence to choose treatments. | 医師は根拠に基づいて治療法を選ぶ。 | 医療
+Use evidence to support your opinion. | 根拠を示して意見を述べなさい。 | 教育
+There's growing evidence of climate change. | 気候変動の証拠が増えている。 | 環境
+The data provides strong evidence. | そのデータは強力な裏付けとなる。 | ビジネス
+
+@ example
+Can you give me an example? | 例を挙げてもらえますか？ | 教育
+For example, you could take the train. | 例えば、電車で行くこともできる。 | 旅行
+She sets a good example for her sister. | 彼女は妹の良いお手本になっている。 | 家族
+This is a good example of modern art. | これは現代美術の良い例だ。 | 芸術
+Follow the example in the textbook. | 教科書の例にならいなさい。 | 教育
+Leaders should lead by example. | リーダーは自ら手本を示すべきだ。 | ビジネス
+Let me show you an example of the report. | 報告書の見本をお見せしましょう。 | ビジネス
+Japan is an example of a safe country. | 日本は安全な国の一例だ。 | 社会
+Learn from the example of others. | 他人の例から学ぼう。 | 人生の教訓
+The code example is easy to follow. | そのコード例はわかりやすい。 | テクノロジー
+
+@ expectation
+The results exceeded our expectations. | 結果は私たちの期待を上回った。 | ビジネス
+Don't set your expectations too high. | 期待しすぎないように。 | 人生の教訓
+Parents have high expectations for their children. | 親は子どもに大きな期待をかけている。 | 家族
+The movie didn't meet my expectations. | その映画は期待外れだった。 | 文化
+What are your expectations for this job? | この仕事に何を期待していますか？ | キャリア
+Clear expectations help teams work well. | 期待することを明確にするとチームはうまく動く。 | ビジネス
+There's an expectation that prices will rise. | 物価が上がるという見方がある。 | 経済
+The hotel was beyond my expectations. | そのホテルは期待以上だった。 | 旅行
+Teachers should set clear expectations. | 教師ははっきりした目標を示すべきだ。 | 教育
+Patients' expectations of doctors are high. | 患者の医師への期待は高い。 | 医療
+
+@ expertise
+We need your expertise. | あなたの専門知識が必要だ。 | ビジネス
+She has expertise in marketing. | 彼女はマーケティングの専門知識を持っている。 | マーケティング
+This job requires technical expertise. | この仕事には技術的な専門知識が必要だ。 | キャリア
+His expertise is in heart surgery. | 彼の専門は心臓外科だ。 | 医療
+The team has a wide range of expertise. | そのチームは幅広い専門性を持っている。 | ビジネス
+We hired a lawyer for her legal expertise. | 法律の専門知識を見込んで弁護士を雇った。 | 法律
+Cooking at this level takes expertise. | このレベルの料理には熟練の技が必要だ。 | 料理
+She shares her expertise through online classes. | 彼女はオンライン講座で専門知識を伝えている。 | 教育
+Local expertise helps when traveling. | 旅行では地元の人の知恵が役に立つ。 | 旅行
+Expertise comes from years of practice. | 専門性は長年の経験から生まれる。 | 人生の教訓
+
+@ factor
+Price is an important factor. | 値段は重要な要素だ。 | 買い物
+Many factors affect our health. | 多くの要因が健康に影響する。 | 健康
+Weather was a factor in the accident. | 天候が事故の一因だった。 | 安全
+Luck was a big factor in our success. | 運が成功の大きな要因だった。 | 人生の教訓
+What factors did you consider? | どんな要素を考慮しましたか？ | ビジネス
+Stress is a risk factor for heart disease. | ストレスは心臓病の危険因子だ。 | 医療
+Location is a key factor when buying a house. | 家を買うときは立地が重要な要素だ。 | 不動産
+Several factors caused the price rise. | いくつかの要因で値上がりした。 | 経済
+Use sunscreen with a high protection factor. | 防御効果の高い日焼け止めを使おう。 | 健康
+Teamwork was the deciding factor. | チームワークが決め手だった。 | スポーツ
+
+@ failure
+Failure is part of success. | 失敗は成功の一部だ。 | 人生の教訓
+The project ended in failure. | そのプロジェクトは失敗に終わった。 | ビジネス
+Don't be afraid of failure. | 失敗を恐れないで。 | 励まし
+The accident was caused by engine failure. | 事故はエンジンの故障が原因だった。 | 安全
+He died of heart failure. | 彼は心不全で亡くなった。 | 医療
+A power failure hit the city. | 停電が街を襲った。 | 社会
+Learn from your failures. | 失敗から学ぼう。 | 人生の教訓
+The crop failure raised food prices. | 不作で食料価格が上がった。 | 経済
+The system failure lasted two hours. | システム障害は二時間続いた。 | テクノロジー
+One failure doesn't define you. | 一度の失敗で人の価値は決まらない。 | 励まし
+
+@ feature
+The phone has many new features. | その電話には新しい機能がたくさんある。 | テクノロジー
+Her eyes are her best feature. | 彼女の目は一番の魅力だ。 | 一般的な使い方
+The magazine featured an article about Kyoto. | その雑誌は京都の特集記事を載せた。 | 旅行
+The main feature of the house is the garden. | その家の一番の特徴は庭だ。 | 不動産
+The film features a famous actor. | その映画には有名な俳優が出演している。 | 文化
+Safety features are standard on this car. | 安全装備はこの車では標準だ。 | 安全
+Rain is a common feature of the weather here. | ここでは雨がよく降る。 | 天気
+We're adding a new feature next month. | 来月新しい機能を追加する。 | テクノロジー
+The restaurant features local dishes. | そのレストランは地元料理を売りにしている。 | レストラン
+A key feature of the course is group work. | その講座の主な特徴はグループ活動だ。 | 教育
+
+@ feedback
+Thank you for your feedback. | ご意見ありがとうございます。 | ビジネス
+The teacher gave me useful feedback. | 先生は役に立つ講評をくれた。 | 教育
+We welcome customer feedback. | お客様のご意見をお待ちしています。 | マーケティング
+Positive feedback motivates people. | 前向きな評価は人のやる気を高める。 | キャリア
+Ask for feedback on your presentation. | 発表について意見を求めよう。 | ビジネス
+The feedback was mostly negative. | 反応はほとんど否定的だった。 | ビジネス
+The microphone made a loud feedback noise. | マイクが大きなハウリングを起こした。 | イベント
+Feedback helps you improve. | 意見をもらうことで上達できる。 | 人生の教訓
+The app asks users for feedback. | そのアプリは利用者に感想を求める。 | テクノロジー
+The coach gives feedback after each game. | コーチは試合のたびに講評する。 | スポーツ

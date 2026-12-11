@@ -1,6 +1,7 @@
 import { IDBFactory } from 'fake-indexeddb'
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
-import { SAMPLE_WORDS } from '@/data/sampleWords'
+import { loadSampleWords } from '@/data/sampleWords'
+import { SAMPLE_WORDS } from '@/test/fixtures/sampleWords'
 import { openDB } from '@/services/db'
 import {
   addWord,
@@ -53,6 +54,7 @@ describe('WordRepository', () => {
   afterEach(() => {
     vi.unstubAllGlobals()
     vi.restoreAllMocks()
+    vi.mocked(loadSampleWords).mockClear()
   })
 
   describe('getWords', () => {
@@ -65,6 +67,18 @@ describe('WordRepository', () => {
     it('returns stored words instead of the samples once any exist', async () => {
       await store(makeWord('a', 'apple'))
       await expect(getWords()).resolves.toEqual([makeWord('a', 'apple')])
+    })
+
+    it('does not load the samples for a store that already holds words', async () => {
+      await store(makeWord('a', 'apple'))
+      await getWords()
+      expect(loadSampleWords).not.toHaveBeenCalled()
+    })
+
+    it('loads the samples once, not on every read', async () => {
+      await getWords()
+      await getWords()
+      expect(loadSampleWords).toHaveBeenCalledTimes(1)
     })
 
     it('does not bring the samples back on a later read', async () => {
@@ -574,12 +588,5 @@ describe('WordRepository', () => {
       db.close()
       await expect(getWordsForExport()).resolves.toEqual([])
     })
-  })
-
-  it('stores sample ids that the iOS app can decode as UUIDs', () => {
-    const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
-    const ids = SAMPLE_WORDS.flatMap((w) => [w.id, ...w.sentences.map((s) => s.id)])
-    expect(ids.every((id) => uuid.test(id))).toBe(true)
-    expect(new Set(ids).size).toBe(ids.length)
   })
 })

@@ -1,0 +1,599 @@
+@ lifecycle
+Every product has a lifecycle. | どの製品にもライフサイクルがある。 | ビジネス
+The lifecycle of a butterfly has four stages. | 蝶の一生には四つの段階がある。 | 科学
+We manage the full lifecycle of the software. | ソフトウェアの開発から廃止までを管理している。 | テクノロジー
+The lifecycle of a phone is about three years. | 携帯電話の寿命はおよそ三年だ。 | 買い物
+Consider the environmental lifecycle of plastic. | プラスチックが環境に与える影響を一生涯で考えよう。 | 環境
+Each stage of the customer lifecycle matters. | 顧客との関係のどの段階も大切だ。 | マーケティング
+The lifecycle of a building can be a hundred years. | 建物の寿命は百年に及ぶこともある。 | 不動産
+Students learned about the lifecycle of frogs. | 生徒たちはカエルの一生について学んだ。 | 教育
+Understanding the disease's lifecycle helps treatment. | 病気の進行過程を理解すると治療に役立つ。 | 医療
+Careers have a lifecycle too. | キャリアにも移り変わりがある。 | キャリア
+
+@ metric
+Sales is our most important metric. | 売上が最も重要な指標だ。 | ビジネス
+Which metrics do you track? | どの指標を追っていますか？ | ビジネス
+Japan uses the metric system. | 日本はメートル法を使っている。 | 科学
+Customer satisfaction is a key metric. | 顧客満足度は重要な指標だ。 | マーケティング
+The app shows health metrics like heart rate. | そのアプリは心拍数などの健康指標を表示する。 | 健康
+Don't focus on just one metric. | 一つの指標だけに注目しないように。 | ビジネス
+Test scores are not the only metric of learning. | テストの点数だけが学習の指標ではない。 | 教育
+Server metrics show high traffic. | サーバーの指標はアクセスの多さを示している。 | テクノロジー
+The team uses metrics to measure progress. | チームは指標を使って進捗を測っている。 | スポーツ
+Happiness is hard to turn into a metric. | 幸福を数値化するのは難しい。 | 人生の教訓
+
+@ milestone
+The project reached an important milestone. | プロジェクトは重要な節目を迎えた。 | ビジネス
+Walking is a big milestone for babies. | 歩けるようになることは赤ちゃんにとって大きな節目だ。 | 家族
+Her fiftieth birthday was a milestone. | 五十歳の誕生日は彼女にとって節目だった。 | 人生の教訓
+The company passed a milestone of one million users. | その会社は利用者百万人の大台を突破した。 | テクノロジー
+Graduation is a major milestone. | 卒業は人生の大きな節目だ。 | 教育
+We set milestones for each month. | 毎月の目標地点を設定した。 | ビジネス
+The law was a milestone for human rights. | その法律は人権にとって画期的なものだった。 | 法律
+Reaching 100 games was a milestone for him. | 百試合出場は彼にとって節目だった。 | スポーツ
+Celebrate every milestone, big or small. | 大きくても小さくても節目を祝おう。 | 励まし
+The discovery marked a milestone in medicine. | その発見は医学の歴史に残る出来事だった。 | 医療
+
+@ module
+The course has five modules. | その講座は五つの単元で構成されている。 | 教育
+Each module covers one topic. | 各単元で一つのテーマを扱う。 | 教育
+The software is built from small modules. | そのソフトは小さなモジュールで構成されている。 | テクノロジー
+The space station added a new module. | 宇宙ステーションに新しいモジュールが追加された。 | 科学
+Import the module before using it. | 使う前にそのモジュールを読み込んでください。 | テクノロジー
+The kitchen is made of modular units. | その台所は組み合わせ式のユニットでできている。 | 不動産
+Finish the first module before moving on. | 次に進む前に最初の単元を終えよう。 | 教育
+The training has a safety module. | 研修には安全に関する単元がある。 | 安全
+The furniture comes in modules you can rearrange. | その家具は並べ替えられるユニット式だ。 | 買い物
+Break big problems into modules. | 大きな問題は小さな部分に分けよう。 | 人生の教訓
+
+@ momentum
+The team gained momentum in the second half. | チームは後半に勢いづいた。 | スポーツ
+We need to keep the momentum going. | この勢いを保つ必要がある。 | ビジネス
+The campaign lost momentum. | キャンペーンは勢いを失った。 | マーケティング
+The movement is gaining momentum. | その運動は勢いを増している。 | 社会
+Small wins create momentum. | 小さな成功が勢いを生む。 | 励まし
+Momentum in physics equals mass times velocity. | 物理学では運動量は質量と速度の積だ。 | 科学
+The economy has lost momentum. | 経済は勢いを失った。 | 経済
+The candidate has momentum before the election. | その候補者は選挙前に勢いがある。 | 政治
+Daily practice builds momentum. | 毎日の練習が弾みをつける。 | 教育
+Don't lose momentum after a good start. | 良いスタートの後で勢いを失わないように。 | 人生の教訓
+
+@ notion
+I have no notion of what he means. | 彼が何を言いたいのか見当もつかない。 | 日常会話
+The notion of time is hard for children. | 時間という概念は子どもには難しい。 | 家族
+She rejected the notion that money brings happiness. | 彼女はお金が幸せをもたらすという考えを否定した。 | 人生の教訓
+The notion of freedom differs between cultures. | 自由の概念は文化によって異なる。 | 文化
+He had a sudden notion to travel. | 彼はふと旅に出たくなった。 | 旅行
+The study challenges a common notion. | その研究は一般的な考えに異を唱えている。 | 科学
+The notion of working from home is now normal. | 在宅勤務という考え方は今では普通になった。 | キャリア
+The old notion of a career for life is gone. | 一生同じ仕事を続けるという古い考えは消えた。 | キャリア
+That's a strange notion. | それは奇妙な考えだ。 | 一般的な使い方
+The notion of fairness is important in law. | 公平という考え方は法律において重要だ。 | 法律
+
+@ obligation
+You are under no obligation to buy. | ご購入の義務はありません。 | 買い物
+Parents have an obligation to protect their children. | 親には子どもを守る義務がある。 | 家族
+The company has legal obligations. | 会社には法的な義務がある。 | 法律
+I felt an obligation to help. | 助けなければという責任を感じた。 | 人生の教訓
+The free trial comes with no obligation. | 無料お試しに契約の義務はない。 | テクノロジー
+Citizens have an obligation to pay taxes. | 市民には納税の義務がある。 | 政治
+Doctors have an obligation to keep secrets. | 医師には守秘義務がある。 | 医療
+We have an obligation to future generations. | 私たちには将来の世代に対する責任がある。 | 環境
+She met all her financial obligations. | 彼女は支払い義務をすべて果たした。 | 金融
+Don't do things only out of obligation. | 義務感だけで行動しないように。 | 人生の教訓
+
+@ parameter
+Set the parameters before running the test. | テストを実行する前にパラメータを設定してください。 | テクノロジー
+The function takes two parameters. | その関数は二つの引数を受け取る。 | テクノロジー
+We must work within the parameters of the budget. | 予算の範囲内で作業しなければならない。 | ビジネス
+Scientists changed one parameter at a time. | 科学者たちは一度に一つの条件だけを変えた。 | 科学
+The project has clear parameters. | そのプロジェクトには明確な条件がある。 | ビジネス
+Doctors monitor several health parameters. | 医師はいくつかの健康の指標を監視している。 | 医療
+The parameters of the study were strict. | その研究の条件は厳しかった。 | 科学
+Within these parameters, you are free to decide. | この範囲内であれば自由に決めてよい。 | 人生の教訓
+The search uses date as a parameter. | その検索は日付を条件として使う。 | テクノロジー
+Weather parameters affect crop growth. | 気象条件は作物の育ちに影響する。 | 天気
+
+@ pipeline
+The new drug is still in the pipeline. | その新薬はまだ開発中だ。 | 医療
+Oil is moved through a pipeline. | 石油はパイプラインで運ばれる。 | 環境
+We have several projects in the pipeline. | いくつかのプロジェクトが進行中だ。 | ビジネス
+The sales pipeline looks strong. | 商談の見込みは良好だ。 | ビジネス
+The build pipeline runs all the tests. | ビルドの処理ではすべてのテストが実行される。 | テクノロジー
+The company has a pipeline of new products. | その会社には新製品が控えている。 | ビジネス
+The talent pipeline starts with schools. | 人材の育成は学校から始まる。 | 教育
+A gas pipeline crosses the country. | ガスパイプラインがその国を横断している。 | 経済
+The data pipeline processes millions of records. | データ処理の流れは何百万件もの記録を処理している。 | テクノロジー
+Good ideas need a pipeline to become products. | 良いアイデアが製品になるには仕組みが必要だ。 | ビジネス
+
+@ platform
+The train leaves from platform three. | 電車は三番線から出発する。 | 旅行
+The app is available on all platforms. | そのアプリはすべての環境で使える。 | テクノロジー
+Social media is a platform for sharing ideas. | SNSはアイデアを共有する場だ。 | テクノロジー
+The candidate explained her platform. | その候補者は公約を説明した。 | 政治
+The speaker stood on the platform. | 講演者は演壇に立った。 | イベント
+Online platforms connect buyers and sellers. | オンラインの場が買い手と売り手をつなぐ。 | ビジネス
+The school uses a learning platform. | その学校は学習用のプラットフォームを使っている。 | 教育
+Stand behind the line on the platform. | ホームでは線の内側に立ってください。 | 安全
+The festival gives young artists a platform. | その祭りは若い芸術家に活躍の場を与えている。 | 芸術
+Use your platform to help others. | 自分の影響力を人のために使おう。 | 人生の教訓
+
+@ precision
+The work requires great precision. | その作業には高い精度が必要だ。 | キャリア
+Surgeons work with precision. | 外科医は正確に作業する。 | 医療
+The watch is made with Swiss precision. | その腕時計はスイスの精密技術で作られている。 | 買い物
+She spoke with precision. | 彼女は的確に話した。 | ビジネス
+The measurements need more precision. | 測定にはもっと精度が必要だ。 | 科学
+Baking requires precision. | お菓子作りには正確さが必要だ。 | 料理
+The dancers moved with precision. | ダンサーたちは寸分の狂いもなく動いた。 | 芸術
+The player's passes have great precision. | その選手のパスはとても正確だ。 | スポーツ
+Precision matters more than speed here. | ここでは速さより正確さが大切だ。 | ビジネス
+Machines cut with high precision. | 機械は高い精度で切断する。 | テクノロジー
+
+@ prerequisite
+English is a prerequisite for this job. | この仕事には英語が必須だ。 | キャリア
+This course has no prerequisites. | この講座には受講条件はない。 | 教育
+Trust is a prerequisite for teamwork. | 信頼はチームワークの前提条件だ。 | ビジネス
+Good health is a prerequisite for happiness. | 健康は幸せの前提だ。 | 健康
+A visa is a prerequisite for entry. | 入国にはビザが必要だ。 | 旅行
+Basic math is a prerequisite for physics. | 物理学を学ぶには基礎的な数学が必要だ。 | 科学
+Experience is a prerequisite for the role. | その役職には経験が必須だ。 | キャリア
+Peace is a prerequisite for growth. | 平和は発展の前提条件だ。 | 政治
+Install the prerequisites before the software. | ソフトの前に必要なものをインストールしてください。 | テクノロジー
+Patience is a prerequisite for learning. | 学ぶには忍耐が欠かせない。 | 人生の教訓
+
+@ procedure
+Please follow the safety procedures. | 安全手順に従ってください。 | 安全
+The procedure takes about an hour. | その処置は一時間ほどかかる。 | 医療
+What's the procedure for getting a visa? | ビザ取得の手続きはどうなっていますか？ | 旅行
+The company changed its hiring procedure. | 会社は採用手続きを変えた。 | キャリア
+It's a simple medical procedure. | それは簡単な医療処置だ。 | 医療
+Follow the procedure step by step. | 手順に沿って一つずつ進めてください。 | 一般的な使い方
+Legal procedures can take months. | 法的な手続きには何か月もかかることがある。 | 法律
+Emergency procedures are posted on the wall. | 緊急時の手順は壁に貼られている。 | 安全
+The procedure for returns is on the website. | 返品の手続きはウェブサイトに載っている。 | 買い物
+Standard procedures help prevent mistakes. | 標準的な手順はミスを防ぐ。 | ビジネス
+
+@ prototype
+We built a prototype of the app. | アプリの試作品を作った。 | テクノロジー
+The prototype was tested last week. | 試作品は先週テストされた。 | ビジネス
+The car is still a prototype. | その車はまだ試作段階だ。 | 買い物
+Students made a prototype of a robot. | 生徒たちはロボットの試作品を作った。 | 教育
+The first prototype failed. | 最初の試作品は失敗だった。 | 科学
+Make a quick prototype to test your idea. | アイデアを試すために手早く試作品を作ろう。 | ビジネス
+The prototype got great feedback. | その試作品は高い評価を得た。 | マーケティング
+Designers make prototypes from paper. | デザイナーは紙で試作品を作る。 | 芸術
+The prototype is ready for testing. | 試作品はテストの準備ができている。 | テクノロジー
+Every great product started as a prototype. | どんな優れた製品も最初は試作品だった。 | 人生の教訓
+
+@ provision | 提供、規定、備え
+The contract has a provision for cancellation. | 契約にはキャンセルに関する規定がある。 | 法律
+The provision of clean water is important. | きれいな水の供給は重要だ。 | 社会
+We made provisions for the trip. | 旅行の備えをした。 | 旅行
+The law includes provisions for workers. | その法律には労働者のための条項が含まれている。 | 法律
+They packed provisions for the hike. | 彼らはハイキングのために食料を詰めた。 | 旅行
+The school has provision for students with special needs. | その学校には特別な支援が必要な生徒への体制がある。 | 教育
+The city's provision of public transport is good. | その市は公共交通が充実している。 | 社会
+Make provision for your retirement. | 老後に備えよう。 | 金融
+The provision of health care is a government duty. | 医療の提供は政府の責務だ。 | 医療
+The company made provisions for bad debts. | 会社は貸し倒れに備えて引当金を積んだ。 | ビジネス
+
+@ redundancy | 冗長性、余剰人員の解雇
+The system has redundancy to prevent failure. | そのシステムは障害を防ぐために冗長化されている。 | テクノロジー
+He lost his job through redundancy. | 彼は人員削減で職を失った。 | キャリア
+Remove redundancy from your writing. | 文章から重複をなくそう。 | 教育
+The plane has redundancy in its controls. | その飛行機は操縦系統が二重化されている。 | 安全
+Redundancy payments are required by law. | 解雇手当は法律で義務付けられている。 | 法律
+Data redundancy protects against loss. | データの冗長化は消失を防ぐ。 | テクノロジー
+Too much redundancy wastes money. | 冗長すぎるとお金の無駄になる。 | ビジネス
+The company announced fifty redundancies. | 会社は五十人の人員削減を発表した。 | ビジネス
+Redundancy in nature helps species survive. | 自然界の余裕が種の存続を助けている。 | 科学
+Having a backup plan is a kind of redundancy. | 予備の計画を持つことも一種の備えだ。 | 人生の教訓
+
+@ resilience
+She showed great resilience after the accident. | 彼女は事故の後、強い回復力を見せた。 | 励まし
+Children have amazing resilience. | 子どもは驚くほど立ち直りが早い。 | 家族
+The economy showed resilience. | 経済は底堅さを見せた。 | 経済
+Resilience is an important life skill. | 立ち直る力は大切な生きる力だ。 | 人生の教訓
+The city is building resilience to floods. | 市は洪水に強い街づくりを進めている。 | 環境
+The team showed resilience in the final. | チームは決勝で粘り強さを見せた。 | スポーツ
+We need resilience in our systems. | システムには障害に強い設計が必要だ。 | テクノロジー
+Resilience helps you handle stress. | 回復力があるとストレスに対処できる。 | 健康
+The community's resilience was inspiring. | 地域の人々のたくましさには励まされた。 | 社会
+Failure builds resilience. | 失敗が回復力を育てる。 | 人生の教訓
+
+@ resolution
+What's your New Year's resolution? | 新年の抱負は何ですか？ | 人生の教訓
+The screen has a high resolution. | その画面は解像度が高い。 | テクノロジー
+The council passed a resolution. | 議会は決議を採択した。 | 政治
+We need a quick resolution to this problem. | この問題を早く解決する必要がある。 | ビジネス
+The photo's resolution is too low. | その写真は解像度が低すぎる。 | 芸術
+The dispute reached a peaceful resolution. | その紛争は平和的に解決した。 | 法律
+She made a resolution to exercise more. | 彼女はもっと運動しようと決心した。 | 健康
+Conflict resolution is a valuable skill. | 対立を解決する力は貴重な能力だ。 | キャリア
+The movie's resolution was satisfying. | その映画の結末は満足のいくものだった。 | 文化
+The family found a resolution together. | 家族は一緒に解決策を見つけた。 | 家族
+
+@ retention
+Customer retention is important for growth. | 顧客の維持は成長に重要だ。 | ビジネス
+Employee retention is a challenge. | 社員の定着は課題だ。 | キャリア
+Reviewing helps memory retention. | 復習すると記憶が定着する。 | 教育
+Water retention can cause swelling. | 体に水分がたまるとむくむことがある。 | 健康
+The data retention period is one year. | データの保存期間は一年だ。 | テクノロジー
+The school has a high student retention rate. | その学校は生徒の在籍継続率が高い。 | 教育
+Good service improves retention. | 良いサービスで顧客が離れにくくなる。 | マーケティング
+Soil retention prevents floods. | 土壌の保水力が洪水を防ぐ。 | 環境
+Retention of records is required by law. | 記録の保存は法律で義務付けられている。 | 法律
+Retention is easier when learning is fun. | 楽しく学ぶと記憶に残りやすい。 | 人生の教訓
+
+@ scalability
+Scalability is important for growing businesses. | 成長する企業にとって拡張性は重要だ。 | ビジネス
+The cloud improves scalability. | クラウドで拡張性が向上する。 | テクノロジー
+We tested the system's scalability. | システムの拡張性を検証した。 | テクノロジー
+Scalability was a concern from the start. | 拡張性は最初から懸念事項だった。 | テクノロジー
+The business model has good scalability. | そのビジネスモデルは規模を広げやすい。 | ビジネス
+Investors look for scalability. | 投資家は事業拡大の可能性を重視する。 | 金融
+Online education offers scalability. | オンライン教育は多くの人に広げやすい。 | 教育
+The design was chosen for scalability. | その設計は拡張しやすさを理由に選ばれた。 | テクノロジー
+Scalability problems slowed the website. | 拡張性の問題でウェブサイトが重くなった。 | テクノロジー
+Think about scalability before you grow too fast. | 急成長する前に規模拡大に耐えられるか考えよう。 | 人生の教訓
+
+@ simulation
+The pilot trained in a flight simulation. | パイロットは飛行シミュレーションで訓練した。 | 旅行
+Computer simulations help predict the weather. | コンピューターのシミュレーションは天気予報に役立つ。 | 天気
+We ran a simulation of the plan. | 計画のシミュレーションを行った。 | ビジネス
+The game is a city simulation. | そのゲームは街づくりのシミュレーションだ。 | 文化
+Doctors practice in a simulation lab. | 医師は模擬訓練室で練習する。 | 医療
+The fire drill was a simulation. | 消防訓練は模擬的なものだった。 | 安全
+Students learn through business simulations. | 学生はビジネスの模擬体験を通して学ぶ。 | 教育
+The simulation showed rising sea levels. | そのシミュレーションは海面上昇を示した。 | 環境
+Scientists use simulations to test ideas. | 科学者はシミュレーションを使って仮説を試す。 | 科学
+A simulation can't replace real experience. | シミュレーションは実際の経験の代わりにはならない。 | 人生の教訓
+
+@ specification
+The product meets all specifications. | その製品はすべての仕様を満たしている。 | ビジネス
+Please read the technical specifications. | 技術仕様をお読みください。 | テクノロジー
+The building was made to strict specifications. | その建物は厳しい仕様に従って建てられた。 | 安全
+Write the specification before coding. | コードを書く前に仕様書を書こう。 | テクノロジー
+Check the phone's specifications before buying. | 買う前にその電話の仕様を確認しよう。 | 買い物
+The client changed the specification. | 顧客が仕様を変更した。 | ビジネス
+The specifications are listed on the box. | 仕様は箱に記載されている。 | 買い物
+The kitchen was built to our specifications. | 台所は私たちの希望どおりに作られた。 | 不動産
+Clear specifications prevent mistakes. | 明確な仕様はミスを防ぐ。 | ビジネス
+Each part must meet the specification. | すべての部品が仕様を満たさなければならない。 | 科学
+
+@ transparency
+The government promised more transparency. | 政府は透明性を高めると約束した。 | 政治
+Transparency builds trust. | 透明性が信頼を築く。 | ビジネス
+The company values transparency with customers. | その会社は顧客への透明性を重視している。 | マーケティング
+Price transparency helps shoppers. | 価格がはっきりしていると買い物客が助かる。 | 買い物
+We need transparency in how decisions are made. | 意思決定の過程に透明性が必要だ。 | ビジネス
+Transparency in funding is required. | 資金の使い道を明らかにすることが求められる。 | 金融
+The hospital improved transparency about costs. | その病院は費用の透明性を高めた。 | 医療
+Transparency in the team prevents surprises. | チーム内で情報を隠さないと想定外が防げる。 | キャリア
+Schools should have transparency in grading. | 学校は成績評価の基準を明らかにすべきだ。 | 教育
+Transparency is the basis of good relationships. | 隠し事のなさが良い関係の土台だ。 | 人生の教訓
+
+@ visibility
+Visibility was poor because of the fog. | 霧のため視界が悪かった。 | 天気
+The ad increased our brand's visibility. | その広告でブランドの知名度が上がった。 | マーケティング
+We need more visibility into the project. | プロジェクトの状況をもっと把握できるようにする必要がある。 | ビジネス
+Wear bright colors for visibility at night. | 夜は目立つように明るい色を着よう。 | 安全
+The company wants more online visibility. | その会社はネット上での露出を増やしたいと考えている。 | ビジネス
+Good visibility makes driving safer. | 見通しが良いと運転が安全になる。 | 安全
+The dashboard gives visibility into sales. | ダッシュボードで売上が一目でわかる。 | テクノロジー
+She gained visibility through her speech. | 彼女はスピーチで注目を集めた。 | キャリア
+Visibility of women in leadership is growing. | 女性のリーダーの存在感が高まっている。 | 社会
+Visibility at sea dropped during the storm. | 嵐の間、海上の視界が悪くなった。 | 旅行
+
+@ adaptability
+Adaptability is a key skill today. | 適応力は今日の重要な能力だ。 | キャリア
+Children show great adaptability. | 子どもは高い順応性を見せる。 | 家族
+The company's adaptability helped it survive. | その会社は適応力のおかげで生き残った。 | ビジネス
+Animals rely on adaptability to survive. | 動物は適応力によって生き延びる。 | 科学
+Adaptability helps when you travel. | 旅行では臨機応変さが役に立つ。 | 旅行
+Employers value adaptability. | 雇用主は適応力を重視する。 | キャリア
+The plant's adaptability lets it grow anywhere. | その植物は適応力が高くどこでも育つ。 | 環境
+Adaptability makes teams stronger. | 適応力がチームを強くする。 | ビジネス
+Adaptability is learned through change. | 適応力は変化を通じて身につく。 | 人生の教訓
+Students build adaptability through new challenges. | 生徒は新しい挑戦を通して適応力を身につける。 | 教育
+
+@ accessibility
+The website was redesigned for accessibility. | ウェブサイトは誰でも使いやすいよう作り直された。 | テクノロジー
+Accessibility for wheelchair users is important. | 車いす利用者にとっての利用しやすさは重要だ。 | 社会
+The station improved its accessibility. | その駅はバリアフリー化を進めた。 | 旅行
+Accessibility features help blind users. | アクセシビリティ機能は目の不自由な人を助ける。 | テクノロジー
+Accessibility to health care varies by region. | 医療の受けやすさは地域によって異なる。 | 医療
+Price affects the accessibility of education. | 費用は教育の受けやすさに影響する。 | 教育
+The museum focuses on accessibility. | その美術館は誰もが楽しめることを重視している。 | 芸術
+Check the accessibility settings on your phone. | 携帯電話のアクセシビリティ設定を確認してください。 | テクノロジー
+Accessibility benefits everyone. | 利用しやすさはすべての人のためになる。 | 社会
+The hotel was chosen for its accessibility. | そのホテルは利用しやすさを理由に選ばれた。 | 旅行
+
+@ profitability
+The company's profitability has improved. | その会社の収益性は改善した。 | ビジネス
+We need to increase profitability. | 収益性を高める必要がある。 | ビジネス
+Profitability depends on costs and prices. | 収益性は費用と価格で決まる。 | 経済
+The new store reached profitability in a year. | 新しい店は一年で黒字になった。 | 買い物
+Investors look at profitability. | 投資家は収益性を見る。 | 金融
+High costs hurt profitability. | 高い費用が収益性を損なう。 | ビジネス
+The farm's profitability depends on the weather. | 農場の収益は天候次第だ。 | 天気
+Restaurants have low profitability. | レストランは利益率が低い。 | レストラン
+Long-term profitability matters more than quick wins. | 目先の利益より長期的な収益性のほうが大切だ。 | ビジネス
+Profitability isn't the only measure of success. | 収益性だけが成功の尺度ではない。 | 人生の教訓
+
+@ competitiveness
+Innovation improves competitiveness. | 革新が競争力を高める。 | ビジネス
+The country is losing competitiveness. | その国は競争力を失いつつある。 | 経済
+Price competitiveness attracts customers. | 価格競争力が顧客を引きつける。 | 買い物
+Education boosts national competitiveness. | 教育は国の競争力を高める。 | 教育
+His competitiveness makes him a good athlete. | 負けず嫌いなところが彼を良い選手にしている。 | スポーツ
+We must improve our competitiveness abroad. | 海外での競争力を高めなければならない。 | ビジネス
+A weak yen helps export competitiveness. | 円安は輸出の競争力を高める。 | 金融
+Too much competitiveness can hurt friendships. | 競争心が強すぎると友情が損なわれることもある。 | 人生の教訓
+The company invests in technology for competitiveness. | その会社は競争力のために技術に投資している。 | テクノロジー
+Skilled workers drive competitiveness. | 熟練した労働者が競争力を支える。 | キャリア
+
+@ differentiation
+Differentiation helps a brand stand out. | 差別化はブランドを目立たせる。 | マーケティング
+Our differentiation is excellent service. | 当社の差別化要素は優れたサービスだ。 | ビジネス
+Teachers use differentiation in class. | 教師は授業で個別に指導を変えている。 | 教育
+Cell differentiation creates different tissues. | 細胞の分化によってさまざまな組織ができる。 | 科学
+Product differentiation is key in a crowded market. | 競争の激しい市場では製品の差別化が鍵だ。 | ビジネス
+Price is not the only form of differentiation. | 価格だけが差別化の手段ではない。 | 買い物
+Clear differentiation makes choices easier. | 違いがはっきりしていると選びやすい。 | 買い物
+The restaurant's differentiation is local food. | そのレストランの特色は地元の食材だ。 | レストラン
+Differentiation between the two diseases is difficult. | その二つの病気を区別するのは難しい。 | 医療
+Your differentiation is what makes you unique. | 人との違いこそがあなたの個性だ。 | 人生の教訓
+
+@ consolidation
+The consolidation of the two companies took a year. | 二社の統合には一年かかった。 | ビジネス
+Debt consolidation can lower payments. | 借金の一本化で返済額を減らせることがある。 | 金融
+The market is going through consolidation. | 市場は再編の最中だ。 | 経済
+Sleep helps memory consolidation. | 睡眠は記憶の定着を助ける。 | 健康
+The consolidation of schools saved money. | 学校の統廃合で経費が削減された。 | 教育
+Consolidation of data makes reports easier. | データを集約すると報告書が作りやすくなる。 | テクノロジー
+The airline industry saw consolidation. | 航空業界では再編が進んだ。 | 旅行
+The bank went through a period of consolidation. | 銀行は統合の時期を経た。 | 金融
+After the growth, a period of consolidation is needed. | 急成長の後には足場固めの時期が必要だ。 | ビジネス
+Review helps the consolidation of learning. | 復習は学んだことの定着を助ける。 | 教育
+
+@ standardization
+Standardization makes parts easier to replace. | 規格の統一で部品を交換しやすくなる。 | ビジネス
+The standardization of tests helps compare results. | 試験の標準化で結果を比較しやすくなる。 | 教育
+USB-C is an example of standardization. | USB-Cは規格統一の一例だ。 | テクノロジー
+Standardization reduces costs. | 標準化はコストを下げる。 | ビジネス
+Too much standardization can limit creativity. | 標準化しすぎると創造性が損なわれることがある。 | 芸術
+The standardization of safety rules protects workers. | 安全規則の統一は作業員を守る。 | 安全
+Standardization of medical records helps doctors. | 診療記録の標準化は医師の助けになる。 | 医療
+International standardization helps trade. | 国際的な標準化は貿易を助ける。 | 経済
+Standardization of processes reduces mistakes. | 手順の標準化でミスが減る。 | ビジネス
+Language standardization happened over centuries. | 言語の標準化は何世紀もかけて進んだ。 | 文化
+
+@ modernization
+The modernization of the station is complete. | 駅の近代化工事が完了した。 | 旅行
+The country went through rapid modernization. | その国は急速な近代化を遂げた。 | 社会
+The company invested in modernization. | 会社は設備の近代化に投資した。 | ビジネス
+Modernization of the army was a priority. | 軍の近代化が優先課題だった。 | 政治
+The hospital needs modernization. | その病院は設備の刷新が必要だ。 | 医療
+Modernization changed traditional farming. | 近代化によって伝統的な農業が変わった。 | 環境
+The school's modernization included new computers. | 学校の近代化には新しいコンピューターの導入も含まれた。 | 教育
+Modernization of the law took years. | 法律の近代化には何年もかかった。 | 法律
+Modernization can threaten old traditions. | 近代化は古い伝統を脅かすことがある。 | 文化
+The house needs modernization before we move in. | 引っ越す前にその家は改修が必要だ。 | 不動産
+
+@ transformation
+The city went through a big transformation. | その街は大きく生まれ変わった。 | 社会
+Digital transformation is changing business. | デジタル変革がビジネスを変えている。 | ビジネス
+Her transformation was amazing. | 彼女の変わりようは驚くほどだった。 | 一般的な使い方
+The transformation of the old factory took two years. | 古い工場の改装には二年かかった。 | 芸術
+Exercise led to a physical transformation. | 運動で体つきが大きく変わった。 | 健康
+The caterpillar's transformation into a butterfly is amazing. | 青虫が蝶に変わる様子は驚くべきものだ。 | 科学
+The company is in the middle of a transformation. | その会社は変革の最中だ。 | ビジネス
+Education can bring transformation to a community. | 教育は地域に変革をもたらしうる。 | 教育
+The country's economic transformation was fast. | その国の経済の変化は速かった。 | 経済
+Personal transformation takes time. | 人が変わるには時間がかかる。 | 人生の教訓
+
+@ configuration
+Check the configuration settings. | 設定を確認してください。 | テクノロジー
+The configuration file is missing. | 設定ファイルが見つからない。 | テクノロジー
+The room's configuration can be changed. | その部屋の配置は変えられる。 | 不動産
+The team changed its configuration in the second half. | チームは後半に布陣を変えた。 | スポーツ
+Each computer has a different configuration. | パソコンごとに構成が違う。 | テクノロジー
+The seating configuration fits two hundred people. | その座席配置で二百人が座れる。 | イベント
+The molecule has a unique configuration. | その分子は独特な構造をしている。 | 科学
+The office configuration encourages teamwork. | オフィスの配置がチームワークを促している。 | ビジネス
+The car comes in several configurations. | その車にはいくつかの仕様がある。 | 買い物
+Save the configuration before restarting. | 再起動する前に設定を保存してください。 | テクノロジー
+
+@ documentation
+Please read the documentation first. | まずドキュメントを読んでください。 | テクノロジー
+The documentation is out of date. | その説明書は古い。 | テクノロジー
+Bring documentation of your income. | 収入を証明する書類を持ってきてください。 | 金融
+Good documentation saves time. | 良いドキュメントは時間の節約になる。 | ビジネス
+The visa requires a lot of documentation. | そのビザには多くの書類が必要だ。 | 旅行
+Doctors keep careful documentation. | 医師は記録を丁寧に残している。 | 医療
+Documentation of the meeting is required. | 会議の記録が必要だ。 | ビジネス
+The documentation explains every feature. | その説明書はすべての機能を解説している。 | テクノロジー
+Lack of documentation caused delays. | 書類の不備で遅れが出た。 | 法律
+Keep documentation of all repairs. | 修理の記録はすべて残しておこう。 | 不動産
+
+@ optimization
+Website optimization improved loading speed. | ウェブサイトの最適化で表示速度が上がった。 | テクノロジー
+Search engine optimization helps people find you. | 検索エンジン最適化で見つけてもらいやすくなる。 | マーケティング
+Cost optimization is a priority this year. | 今年はコストの最適化が優先課題だ。 | ビジネス
+The optimization of delivery routes saved fuel. | 配送ルートの最適化で燃料が節約できた。 | 環境
+Battery optimization makes the phone last longer. | 電池の最適化で電話が長持ちする。 | テクノロジー
+Optimization takes time and testing. | 最適化には時間と検証が必要だ。 | ビジネス
+Athletes use data for performance optimization. | アスリートは能力を最大限に引き出すためにデータを使う。 | スポーツ
+Tax optimization is legal if done right. | 正しく行えば節税は合法だ。 | 金融
+Too much optimization can make code hard to read. | 最適化しすぎるとコードが読みにくくなる。 | テクノロジー
+Don't let optimization of every minute stress you. | 一分一秒を有効に使おうとして疲れないように。 | 人生の教訓
+
+@ delegation
+Delegation is a key leadership skill. | 仕事を任せることはリーダーの重要な能力だ。 | ビジネス
+A delegation from Japan visited the factory. | 日本の代表団が工場を訪れた。 | 政治
+Good delegation frees up your time. | 上手に任せると自分の時間ができる。 | キャリア
+The trade delegation arrived yesterday. | 通商使節団が昨日到着した。 | 経済
+Delegation helps team members grow. | 仕事を任せることでメンバーが成長する。 | ビジネス
+Poor delegation causes confusion. | 任せ方がまずいと混乱が生じる。 | ビジネス
+The delegation of household chores helps the family. | 家事を分担すると家族が助かる。 | 家族
+A student delegation met the mayor. | 生徒の代表団が市長と面会した。 | 教育
+Delegation requires trust. | 任せるには信頼が必要だ。 | 人生の教訓
+The delegation of authority speeds up decisions. | 権限を委譲すると決定が速くなる。 | ビジネス
+
+@ transition
+The transition to the new system was smooth. | 新しいシステムへの移行は順調だった。 | テクノロジー
+Moving abroad is a big transition. | 海外への移住は大きな転機だ。 | 人生の教訓
+The transition from school to work can be hard. | 学校から仕事への移行は大変なことがある。 | キャリア
+The country is in a period of transition. | その国は過渡期にある。 | 政治
+The transition to clean energy is necessary. | クリーンエネルギーへの移行は欠かせない。 | 環境
+Babies need time for the transition to solid food. | 赤ちゃんは離乳食に慣れるまで時間が必要だ。 | 家族
+The transition between scenes was smooth. | 場面の切り替えは滑らかだった。 | 芸術
+Use transition words in your essay. | 作文ではつなぎの言葉を使おう。 | 教育
+The new manager helped with the transition. | 新しい部長が引き継ぎを手伝った。 | ビジネス
+Transitions are easier with support. | 支えがあれば変化の時期も乗り越えやすい。 | 励まし
+
+@ allocation
+The allocation of funds was unfair. | 資金の配分は不公平だった。 | 政治
+Each team gets a budget allocation. | 各チームに予算が割り当てられる。 | ビジネス
+The allocation of seats is random. | 座席の割り当ては無作為だ。 | イベント
+Time allocation is key to good study habits. | 時間の配分が良い勉強習慣の鍵だ。 | 教育
+Asset allocation reduces risk. | 資産配分でリスクを減らせる。 | 金融
+The allocation of resources must be careful. | 資源の配分は慎重に行わなければならない。 | ビジネス
+The hospital's bed allocation is full. | 病院の病床の割り当ては満杯だ。 | 医療
+Water allocation is a problem in dry areas. | 乾燥地域では水の配分が問題になる。 | 環境
+Memory allocation slowed the program. | メモリ割り当てでプログラムが遅くなった。 | テクノロジー
+The allocation of chores keeps the house running. | 家事の分担で家がうまく回っている。 | 家族
+
+@ collaboration
+The project was a collaboration between two companies. | そのプロジェクトは二社の共同事業だった。 | ビジネス
+Collaboration makes ideas better. | 協力することでアイデアが良くなる。 | ビジネス
+The album is a collaboration of three artists. | そのアルバムは三人のアーティストの共同作品だ。 | 芸術
+Online tools make collaboration easy. | オンラインツールで共同作業が簡単になる。 | テクノロジー
+International collaboration helps science. | 国際的な協力は科学の発展を助ける。 | 科学
+Doctors work in collaboration with nurses. | 医師は看護師と協力して働く。 | 医療
+Schools encourage collaboration among students. | 学校は生徒同士の協力を促している。 | 教育
+The brands announced a new collaboration. | その二つのブランドは新たなコラボを発表した。 | 買い物
+Collaboration between cities improves transport. | 都市間の協力で交通が良くなる。 | 社会
+Great things come from collaboration. | 素晴らしいものは協力から生まれる。 | 人生の教訓
+
+@ achievement
+Winning the prize was a great achievement. | 賞を取ったのは素晴らしい成果だった。 | 励まし
+Graduating from college is a big achievement. | 大学を卒業するのは大きな達成だ。 | 教育
+She was proud of her achievements. | 彼女は自分の成果を誇りに思っていた。 | キャリア
+Climbing the mountain was a real achievement. | その山に登ったのは本当の快挙だった。 | スポーツ
+The bridge is an engineering achievement. | その橋は工学の偉業だ。 | 科学
+Celebrate small achievements. | 小さな達成を祝おう。 | 人生の教訓
+Her achievements in science are well known. | 彼女の科学での業績はよく知られている。 | 科学
+The team's achievement surprised everyone. | チームの快挙は皆を驚かせた。 | スポーツ
+Learning to cook was an achievement for him. | 料理ができるようになったのは彼にとって大きな一歩だった。 | 料理
+The award recognizes lifetime achievement. | その賞は生涯の功績を称えるものだ。 | 芸術
+
+@ adaptation
+The movie is an adaptation of a novel. | その映画は小説を原作としている。 | 文化
+Adaptation to a new country takes time. | 新しい国に慣れるには時間がかかる。 | 旅行
+Animals show adaptation to cold climates. | 動物は寒い気候への適応を見せる。 | 科学
+Climate adaptation is urgent. | 気候変動への適応は急務だ。 | 環境
+The stage adaptation was excellent. | 舞台化された作品は素晴らしかった。 | 芸術
+Adaptation to a new job can be stressful. | 新しい仕事に慣れるのはストレスになることがある。 | キャリア
+The recipe is an adaptation of my grandmother's. | そのレシピは祖母のものをアレンジしたものだ。 | 料理
+Children's adaptation to school varies. | 子どもが学校に慣れる早さはさまざまだ。 | 教育
+The body's adaptation to exercise makes you stronger. | 体が運動に適応すると強くなる。 | 健康
+Adaptation is the key to survival. | 適応こそが生き残る鍵だ。 | 人生の教訓
+
+@ ambiguity
+There's some ambiguity in the contract. | 契約にはあいまいな点がある。 | 法律
+Please remove any ambiguity from the instructions. | 指示からあいまいさをなくしてください。 | ビジネス
+She is comfortable with ambiguity. | 彼女はあいまいな状況でも落ち着いていられる。 | キャリア
+The ambiguity of his answer worried me. | 彼の答えがはっきりしないので不安になった。 | 日常会話
+Ambiguity in rules causes confusion. | 規則のあいまいさは混乱を生む。 | 社会
+The poem is full of ambiguity. | その詩は多義的な表現に満ちている。 | 文化
+Ambiguity in the data makes it hard to decide. | データがはっきりしないので判断しにくい。 | 科学
+Clear writing avoids ambiguity. | わかりやすい文章はあいまいさを避ける。 | 教育
+Leaders must handle ambiguity well. | リーダーは不確かな状況にうまく対処しなければならない。 | ビジネス
+Life is full of ambiguity. | 人生はあいまいなことだらけだ。 | 人生の教訓
+
+@ anticipation
+The crowd waited in anticipation. | 観衆は期待しながら待っていた。 | イベント
+There was great anticipation for the new movie. | その新作映画は大きな期待を集めていた。 | 文化
+In anticipation of rain, we brought umbrellas. | 雨を見越して傘を持ってきた。 | 天気
+Children are full of anticipation before Christmas. | 子どもたちはクリスマス前にわくわくしている。 | 家族
+The anticipation is half the fun. | 待っている時間も楽しみのうちだ。 | 人生の教訓
+Prices rose in anticipation of the tax. | 増税を見越して価格が上がった。 | 経済
+Thanks in anticipation of your reply. | ご返信をお待ちしております。 | ビジネス
+The goalkeeper's anticipation is excellent. | そのゴールキーパーは読みが鋭い。 | スポーツ
+We bought extra food in anticipation of guests. | 来客に備えて食べ物を多めに買った。 | 料理
+The trip was even better than our anticipation. | その旅は期待以上だった。 | 旅行
+
+@ architecture
+I love the architecture of this city. | この街の建築が大好きだ。 | 旅行
+She studies architecture at university. | 彼女は大学で建築を学んでいる。 | 教育
+The software architecture is simple. | そのソフトウェアの構成はシンプルだ。 | テクノロジー
+Japanese architecture uses a lot of wood. | 日本の建築は木材を多く使う。 | 文化
+The architecture of the brain is complex. | 脳の構造は複雑だ。 | 科学
+Modern architecture can be beautiful. | 現代建築は美しいこともある。 | 芸術
+The company changed its system architecture. | その会社はシステムの構成を変えた。 | テクノロジー
+The church is famous for its architecture. | その教会は建築で有名だ。 | 旅行
+Good architecture considers the environment. | 優れた建築は環境に配慮している。 | 環境
+The architecture of a good team is trust. | 良いチームの骨組みは信頼だ。 | ビジネス
+
+@ assertion
+He made the assertion that he was innocent. | 彼は無実だと主張した。 | 法律
+Her assertion was not supported by evidence. | 彼女の主張は証拠に裏付けられていなかった。 | 科学
+The test checks each assertion. | そのテストは各アサーションを確認する。 | テクノロジー
+I disagree with your assertion. | あなたの主張には賛成できない。 | ビジネス
+The report makes several bold assertions. | その報告書はいくつかの大胆な主張をしている。 | ビジネス
+Self-assertion is important at work. | 職場では自分の意見を主張することが大切だ。 | キャリア
+The politician's assertion was false. | その政治家の主張は事実ではなかった。 | 政治
+Support each assertion with an example. | 主張には必ず例を添えなさい。 | 教育
+His assertion surprised the audience. | 彼の主張は聴衆を驚かせた。 | イベント
+Calm assertion works better than shouting. | 叫ぶより落ち着いて主張するほうが効果的だ。 | 人生の教訓
+
+@ assessment
+The teacher gave a fair assessment. | 先生は公平な評価をした。 | 教育
+We need a risk assessment before we start. | 始める前にリスク評価が必要だ。 | 安全
+The doctor made an assessment of my health. | 医師は私の健康状態を評価した。 | 医療
+Your assessment of the situation is correct. | あなたの状況判断は正しい。 | ビジネス
+The house had a value assessment. | その家は価値の査定を受けた。 | 不動産
+Self-assessment helps you grow. | 自己評価は成長に役立つ。 | 人生の教訓
+The environmental assessment took a year. | 環境影響評価に一年かかった。 | 環境
+Annual assessments help employees improve. | 年に一度の評価は社員の成長を助ける。 | キャリア
+The assessment includes a written test. | その評価には筆記試験が含まれる。 | 教育
+A financial assessment is needed for the loan. | ローンには財務状況の審査が必要だ。 | 金融
+
+@ awareness
+Public awareness of the problem is growing. | その問題に対する社会の認識が高まっている。 | 社会
+The campaign raised awareness of cancer. | そのキャンペーンでがんへの関心が高まった。 | 医療
+Self-awareness helps you grow. | 自分を知ることが成長につながる。 | 人生の教訓
+There is little awareness of the risks. | そのリスクはあまり知られていない。 | 安全
+Environmental awareness is important. | 環境への意識は大切だ。 | 環境
+She has a strong awareness of other cultures. | 彼女は他の文化をよく理解している。 | 文化
+Mindfulness increases awareness. | マインドフルネスで気づく力が高まる。 | 健康
+Brand awareness rose after the ad. | 広告の後、ブランドの認知度が上がった。 | マーケティング
+Safety awareness prevents accidents. | 安全への意識が事故を防ぐ。 | 安全
+Teachers build awareness of bullying. | 教師はいじめへの理解を深める取り組みをしている。 | 教育
+
+@ capacity
+The stadium has a capacity of fifty thousand. | そのスタジアムの収容人数は五万人だ。 | スポーツ
+The hotel is at full capacity. | ホテルは満室だ。 | 旅行
+She has a great capacity for learning. | 彼女は物覚えがとても良い。 | 教育
+The battery capacity is low. | 電池の容量が少ない。 | テクノロジー
+In her capacity as manager, she made the decision. | 彼女は部長という立場でその決定を下した。 | ビジネス
+The factory is working at full capacity. | 工場はフル稼働している。 | ビジネス
+The hospital is over capacity. | その病院は定員を超えている。 | 医療
+The lungs' capacity improves with exercise. | 運動すると肺活量が上がる。 | 健康
+The city's water capacity is limited. | 市の水の供給能力には限りがある。 | 環境
+Don't fill your schedule to capacity. | 予定をぎっしり詰め込みすぎないように。 | 人生の教訓
+
+@ characteristic
+Patience is a characteristic of good teachers. | 忍耐は良い教師の特徴だ。 | 教育
+What are the characteristics of this plant? | この植物の特徴は何ですか？ | 科学
+Her smile is her most charming characteristic. | 彼女の笑顔は一番の魅力だ。 | 一般的な使い方
+The region has characteristic food. | その地域には特色ある料理がある。 | 料理
+Each wine has its own characteristics. | ワインにはそれぞれ個性がある。 | レストラン
+The disease has some typical characteristics. | その病気には典型的な特徴がある。 | 医療
+Leadership is a characteristic of successful people. | 統率力は成功した人に共通する特徴だ。 | キャリア
+The building has characteristic features of the period. | その建物にはその時代特有の特徴がある。 | 文化
+Rain is characteristic of the season. | 雨はその季節の特徴だ。 | 天気
+Kindness is his best characteristic. | 優しさが彼の一番の長所だ。 | 人生の教訓

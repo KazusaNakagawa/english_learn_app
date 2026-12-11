@@ -1,0 +1,599 @@
+@ task
+I have many tasks to finish today. | 今日は片付ける仕事がたくさんある。 | ビジネス
+Cleaning the house is a big task. | 家の掃除は大仕事だ。 | 家族
+She was given the task of planning the event. | 彼女はイベントの企画を任された。 | イベント
+Break big tasks into small steps. | 大きな仕事は小さな手順に分けよう。 | 人生の教訓
+The app helps you manage tasks. | そのアプリは作業の管理に役立つ。 | テクノロジー
+Complete the task in thirty minutes. | 三十分でその課題を終えなさい。 | 教育
+It was a difficult task, but we did it. | 難しい仕事だったが、やり遂げた。 | ビジネス
+Simple tasks can be automated. | 単純な作業は自動化できる。 | テクノロジー
+Kids can help with small tasks at home. | 子どもは家の簡単な手伝いならできる。 | 家族
+Focus on one task at a time. | 一度に一つの作業に集中しよう。 | 健康
+
+@ team
+Our team won the game. | 私たちのチームが試合に勝った。 | スポーツ
+She works well in a team. | 彼女はチームの中でうまく働く。 | キャリア
+The team meets every Monday. | チームは毎週月曜日に集まる。 | ビジネス
+Teamwork makes the dream work. | チームワークが夢を叶える。 | 励まし
+A medical team arrived quickly. | 医療チームがすぐに到着した。 | 医療
+Which team do you support? | どのチームを応援していますか？ | スポーツ
+The rescue team searched all night. | 救助隊は夜通し捜索した。 | 安全
+The team is made up of ten people. | チームは十人で構成されている。 | ビジネス
+Family is the most important team. | 家族は最も大切なチームだ。 | 家族
+A good team supports each other. | 良いチームは互いに支え合う。 | 人生の教訓
+
+@ theme
+The theme of the party is the 1980s. | パーティーのテーマは八十年代だ。 | イベント
+Love is a common theme in songs. | 愛は歌によくあるテーマだ。 | 芸術
+What is the main theme of the book? | その本の主題は何ですか？ | 教育
+We went to a theme park. | テーマパークに行った。 | 旅行
+The theme of this year's conference is AI. | 今年の会議のテーマはAIだ。 | ビジネス
+Change the app's theme to dark mode. | アプリのテーマをダークモードに変えて。 | テクノロジー
+The restaurant has a jungle theme. | そのレストランはジャングルがテーマだ。 | レストラン
+Friendship is a theme in many movies. | 友情は多くの映画のテーマだ。 | 文化
+The festival's theme is peace. | その祭りのテーマは平和だ。 | 社会
+Find the theme of your life. | 人生のテーマを見つけよう。 | 人生の教訓
+
+@ theory
+In theory, the plan should work. | 理論上はその計画はうまくいくはずだ。 | ビジネス
+Einstein's theory changed science. | アインシュタインの理論は科学を変えた。 | 科学
+I have a theory about why he left. | 彼が辞めた理由について私なりの考えがある。 | 日常会話
+The theory has not been proven. | その理論はまだ証明されていない。 | 科学
+Music theory helps you write songs. | 音楽理論は作曲に役立つ。 | 芸術
+Students study both theory and practice. | 学生は理論と実践の両方を学ぶ。 | 教育
+There are many theories about the origin of life. | 生命の起源についてはさまざまな説がある。 | 科学
+Economic theory doesn't always match reality. | 経済理論がいつも現実と一致するとは限らない。 | 経済
+His theory sounds strange but interesting. | 彼の説は奇妙だが面白い。 | 一般的な使い方
+Theory without practice is not enough. | 実践のない理論は十分ではない。 | 人生の教訓
+
+@ tool
+This is a useful tool for learning words. | これは単語を覚えるのに便利な道具だ。 | 教育
+He keeps his tools in the garage. | 彼は道具を車庫にしまっている。 | 日常会話
+Social media is a powerful marketing tool. | SNSは強力なマーケティング手段だ。 | マーケティング
+We use online tools to work together. | オンラインツールを使って共同作業をしている。 | テクノロジー
+Language is a tool for thinking. | 言語は考えるための道具だ。 | 教育
+A good knife is the cook's most important tool. | 良い包丁は料理人にとって最も大切な道具だ。 | 料理
+Doctors use special tools for surgery. | 医師は手術に専用の器具を使う。 | 医療
+Use the right tool for the job. | その作業に合った道具を使おう。 | 安全
+Kindness is a powerful tool. | 優しさは強力な力になる。 | 人生の教訓
+The budget is a tool for saving money. | 予算はお金を貯めるための道具だ。 | 金融
+
+@ trust
+I trust you. | あなたを信頼している。 | 人生の教訓
+Trust is important in a team. | チームでは信頼が大切だ。 | ビジネス
+Don't trust everything you read online. | ネットで読んだことを何でも信じないで。 | テクノロジー
+She lost my trust. | 彼女は私の信頼を失った。 | 日常会話
+Trust your instincts. | 自分の直感を信じよう。 | 励まし
+Patients must trust their doctors. | 患者は医師を信頼できなければならない。 | 医療
+The company has earned customers' trust. | その会社は顧客の信頼を勝ち取った。 | ビジネス
+Children trust their parents completely. | 子どもは親を全面的に信頼している。 | 家族
+Trust takes years to build. | 信頼を築くには何年もかかる。 | 人生の教訓
+People's trust in the government is low. | 政府に対する国民の信頼は低い。 | 政治
+
+@ understanding
+Thank you for your understanding. | ご理解いただきありがとうございます。 | ビジネス
+She has a good understanding of the problem. | 彼女はその問題をよく理解している。 | ビジネス
+They reached an understanding. | 彼らは合意に達した。 | ビジネス
+My parents are very understanding. | 両親はとても理解がある。 | 家族
+Reading improves your understanding of grammar. | 読書は文法の理解を深める。 | 教育
+Science helps our understanding of the world. | 科学は世界の理解を助ける。 | 科学
+Travel builds understanding between cultures. | 旅は文化間の理解を深める。 | 旅行
+My understanding is that the meeting is canceled. | 私の理解では、会議は中止だ。 | ビジネス
+Understanding comes before judgment. | 判断する前にまず理解しよう。 | 人生の教訓
+Doctors want patients to have a clear understanding of their treatment. | 医師は患者に治療を十分理解してほしいと考えている。 | 医療
+
+@ value
+This house has gone up in value. | この家は値上がりした。 | 不動産
+I value your opinion. | あなたの意見を大切にしている。 | ビジネス
+The meal was good value for money. | その食事は値段の割にお得だった。 | レストラン
+Honesty is an important value. | 正直さは大切な価値観だ。 | 人生の教訓
+The value of the yen fell. | 円の価値が下がった。 | 経済
+Education has great value. | 教育には大きな価値がある。 | 教育
+Our company values teamwork. | 当社はチームワークを重視している。 | ビジネス
+Enter a value between 1 and 10. | 1から10までの値を入力してください。 | テクノロジー
+The painting's value is hard to estimate. | その絵の価値を見積もるのは難しい。 | 芸術
+Family is the thing I value most. | 私が一番大切にしているのは家族だ。 | 家族
+
+@ vision
+She has a clear vision for the company. | 彼女は会社について明確な展望を持っている。 | ビジネス
+He has poor vision in his left eye. | 彼は左目の視力が悪い。 | 医療
+The leader shared her vision of the future. | その指導者は未来への展望を語った。 | 政治
+Night vision is important for drivers. | 夜間の視力は運転手にとって重要だ。 | 安全
+The museum was the vision of one artist. | その美術館は一人の芸術家の構想から生まれた。 | 芸術
+A vision without action is just a dream. | 行動のないビジョンはただの夢だ。 | 人生の教訓
+Our vision is a world without hunger. | 私たちの目指すのは飢餓のない世界だ。 | 社会
+Computer vision helps cars see the road. | コンピュータービジョンで車は道路を認識する。 | テクノロジー
+The city has a vision for green energy. | 市には再生可能エネルギーの構想がある。 | 環境
+Eye exams check your vision. | 目の検査で視力を確認する。 | 健康
+
+@ weakness
+What is your greatest weakness? | あなたの最大の弱点は何ですか？ | キャリア
+Chocolate is my weakness. | チョコレートには目がない。 | 料理
+Knowing your weaknesses helps you grow. | 自分の弱点を知ると成長できる。 | 人生の教訓
+The team's weakness is defense. | そのチームの弱点は守備だ。 | スポーツ
+He felt weakness in his legs. | 彼は脚に力が入らなかった。 | 医療
+The plan has some weaknesses. | その計画にはいくつか弱点がある。 | ビジネス
+Asking for help is not a weakness. | 助けを求めることは弱さではない。 | 励まし
+The software has a security weakness. | そのソフトにはセキュリティ上の弱点がある。 | テクノロジー
+The weakness of the yen raises import prices. | 円安で輸入品の価格が上がる。 | 経済
+Teachers help students work on their weaknesses. | 教師は生徒が苦手を克服するのを手助けする。 | 教育
+
+@ accountability
+There is no accountability in this system. | この仕組みには責任を取る人がいない。 | ビジネス
+Leaders must accept accountability. | 指導者は責任を負わなければならない。 | 政治
+The public wants accountability. | 市民は説明責任を求めている。 | 社会
+Accountability builds trust. | 責任を果たすことが信頼を築く。 | ビジネス
+Each team member has clear accountability. | チームの各メンバーには明確な責任がある。 | ビジネス
+Schools need accountability for results. | 学校には成果に対する責任が求められる。 | 教育
+Police accountability is important. | 警察の説明責任は重要だ。 | 法律
+A workout partner adds accountability. | 一緒に運動する相手がいると続けやすい。 | 健康
+Companies need accountability for pollution. | 企業は汚染に対して責任を持つ必要がある。 | 環境
+Accountability means owning your mistakes. | 責任を持つとは自分の過ちを認めることだ。 | 人生の教訓
+
+@ agenda
+What's on the agenda today? | 今日の議題は何ですか？ | ビジネス
+Let's stick to the agenda. | 議題からそれないようにしよう。 | ビジネス
+Please send the agenda before the meeting. | 会議の前に議題を送ってください。 | ビジネス
+Climate change is high on the agenda. | 気候変動は重要な議題になっている。 | 環境
+He has a hidden agenda. | 彼には隠された意図がある。 | 一般的な使い方
+What's on your agenda this weekend? | 今週末の予定は？ | 日常会話
+The president set a busy agenda. | 大統領は多忙な日程を組んだ。 | 政治
+Education is on the government's agenda. | 教育は政府の政策課題の一つだ。 | 教育
+The agenda includes a lunch break. | 予定には昼休みも含まれている。 | イベント
+Make your own health a priority on your agenda. | 自分の健康を予定の最優先にしよう。 | 健康
+
+@ analytics
+We use analytics to track website visits. | ウェブサイトの訪問数を分析ツールで追跡している。 | テクノロジー
+Analytics show that sales are rising. | 分析によると売上は伸びている。 | ビジネス
+She works in data analytics. | 彼女はデータ分析の仕事をしている。 | キャリア
+Sports teams use analytics to choose players. | スポーツチームはデータ分析を使って選手を選ぶ。 | スポーツ
+Marketing analytics help us understand customers. | マーケティング分析は顧客を理解する助けになる。 | マーケティング
+The app has built-in analytics. | そのアプリには分析機能が組み込まれている。 | テクノロジー
+Health analytics can predict risks. | 健康データの分析でリスクを予測できる。 | 医療
+Analytics help shops plan their stock. | 分析は店の在庫計画に役立つ。 | 買い物
+Schools use analytics to support students. | 学校は分析を活用して生徒を支援している。 | 教育
+Good analytics lead to better decisions. | 優れた分析はより良い判断につながる。 | ビジネス
+
+@ audit
+The company has an audit every year. | その会社は毎年監査を受ける。 | ビジネス
+The auditors checked the accounts. | 監査人が帳簿を確認した。 | 金融
+We did an energy audit of the building. | 建物のエネルギー使用量を点検した。 | 環境
+The audit found some mistakes. | 監査でいくつかの誤りが見つかった。 | ビジネス
+A tax audit can be stressful. | 税務調査はストレスになることがある。 | 金融
+We audit our security systems regularly. | セキュリティシステムを定期的に点検している。 | テクノロジー
+The hospital passed its safety audit. | その病院は安全監査に合格した。 | 医療
+An audit of spending showed waste. | 支出を調べたら無駄が見つかった。 | 政治
+She audits classes at the university. | 彼女は大学で講義を聴講している。 | 教育
+Do a time audit to see where your hours go. | 時間の使い方を点検して、何に時間を使っているか見てみよう。 | 人生の教訓
+
+@ automation
+Automation has changed many jobs. | 自動化によって多くの仕事が変わった。 | キャリア
+Home automation makes life easier. | 家電の自動化で暮らしが楽になる。 | テクノロジー
+The factory uses a lot of automation. | その工場は自動化が進んでいる。 | ビジネス
+Automation saves time and money. | 自動化は時間とお金の節約になる。 | ビジネス
+Some people fear automation will take their jobs. | 自動化に仕事を奪われるのではと恐れる人もいる。 | 経済
+Test automation helps developers. | テストの自動化は開発者の助けになる。 | テクノロジー
+Automation in farming increases harvests. | 農業の自動化で収穫が増える。 | 環境
+Banks use automation to check payments. | 銀行は自動化で支払いを確認している。 | 金融
+Automation can make work safer. | 自動化で作業がより安全になることがある。 | 安全
+Not everything should be left to automation. | すべてを自動化に任せるべきではない。 | 人生の教訓
+
+@ blueprint
+The architect showed us the blueprint. | 建築家は設計図を見せてくれた。 | 不動産
+The plan is a blueprint for the future. | その計画は将来の青写真だ。 | ビジネス
+DNA is the blueprint for life. | DNAは生命の設計図だ。 | 科学
+They followed the blueprint carefully. | 彼らは設計図に忠実に従った。 | 安全
+The book is a blueprint for success. | その本は成功への手引きだ。 | 人生の教訓
+The government released a blueprint for reform. | 政府は改革の青写真を発表した。 | 政治
+We need a blueprint before we start building. | 建設を始める前に設計図が必要だ。 | 社会
+The company's blueprint for growth is clear. | その会社の成長計画は明確だ。 | ビジネス
+Her life became a blueprint for others. | 彼女の生き方はほかの人の手本になった。 | 励まし
+The school is a blueprint for modern education. | その学校は現代教育のモデルになっている。 | 教育
+
+@ breakthrough
+Scientists made a breakthrough in cancer research. | 科学者たちはがん研究で大きな進展を遂げた。 | 医療
+The talks ended without a breakthrough. | 交渉は進展のないまま終わった。 | 政治
+This movie was her breakthrough role. | この映画が彼女の出世作だった。 | 芸術
+The new battery is a technical breakthrough. | 新しい電池は技術上の大きな進歩だ。 | テクノロジー
+We finally had a breakthrough on the project. | ついにプロジェクトに突破口が開けた。 | ビジネス
+The team made a breakthrough in the second half. | チームは後半に攻め込んだ。 | スポーツ
+Learning that word was a breakthrough for me. | その言葉を覚えたことが私の転機になった。 | 教育
+The discovery was a major breakthrough. | その発見は大きな飛躍だった。 | 科学
+Therapy helped her make a personal breakthrough. | セラピーのおかげで彼女は殻を破ることができた。 | 健康
+Every breakthrough starts with a question. | あらゆる飛躍は一つの問いから始まる。 | 人生の教訓
+
+@ clarity
+The instructions lack clarity. | その説明はわかりにくい。 | 一般的な使い方
+We need clarity on the budget. | 予算についてはっきりさせる必要がある。 | ビジネス
+The water's clarity was amazing. | 水の透明度は驚くほどだった。 | 旅行
+A walk gives me mental clarity. | 散歩すると頭がすっきりする。 | 健康
+She spoke with great clarity. | 彼女はとても明快に話した。 | ビジネス
+The new screen has better clarity. | 新しい画面は映像がより鮮明だ。 | テクノロジー
+Writing gives clarity to your thoughts. | 書くことで考えがはっきりする。 | 人生の教訓
+Good teachers explain with clarity. | 良い先生は明快に説明する。 | 教育
+The law needs more clarity. | その法律にはもっと明確さが必要だ。 | 法律
+Clarity of purpose helps teams succeed. | 目的がはっきりしているとチームは成功しやすい。 | ビジネス
+
+@ coherence
+The essay lacks coherence. | その作文はまとまりがない。 | 教育
+The policy needs more coherence. | その政策にはもっと一貫性が必要だ。 | 政治
+The team plays with coherence. | そのチームは連携が取れている。 | スポーツ
+There is coherence between the design and the brand. | デザインとブランドに一貫性がある。 | マーケティング
+Good stories have coherence. | 良い物語には筋の通ったまとまりがある。 | 文化
+The plan has logic and coherence. | その計画は論理的で一貫している。 | ビジネス
+Coherence makes your speech easy to follow. | まとまりがあると話がわかりやすくなる。 | ビジネス
+The album has a strong sense of coherence. | そのアルバムには強い統一感がある。 | 芸術
+The rules lack coherence. | その規則には一貫性がない。 | 法律
+Coherence in your values brings peace. | 価値観に一貫性があると心が落ち着く。 | 人生の教訓
+
+@ compliance
+All staff must ensure compliance with the rules. | 全社員が規則を順守しなければならない。 | ビジネス
+The company has a compliance department. | その会社にはコンプライアンス部門がある。 | ビジネス
+The building is in compliance with safety codes. | その建物は安全基準に適合している。 | 安全
+Compliance with tax laws is required. | 税法を守ることが求められる。 | 金融
+The factory failed the compliance check. | その工場は法令順守の検査に不合格だった。 | 環境
+Patient compliance with medication is important. | 患者がきちんと薬を飲むことが大切だ。 | 医療
+The app is in compliance with privacy laws. | そのアプリはプライバシー法に準拠している。 | テクノロジー
+Compliance training is held every year. | コンプライアンス研修は毎年行われる。 | キャリア
+Schools must check compliance with the rules. | 学校は規則が守られているか確認しなければならない。 | 教育
+Compliance is not the same as doing the right thing. | 規則を守ることと正しいことをすることは同じではない。 | 人生の教訓
+
+@ compromise
+We reached a compromise. | 私たちは歩み寄った。 | ビジネス
+Marriage requires compromise. | 結婚生活には妥協が必要だ。 | 家族
+I won't compromise on quality. | 品質については妥協しない。 | ビジネス
+Both sides made compromises. | 双方が譲歩した。 | 政治
+Don't compromise your health for work. | 仕事のために健康を犠牲にしないで。 | 健康
+The data was compromised by hackers. | データはハッカーに漏えいした。 | テクノロジー
+A good compromise makes everyone a little happy. | 良い妥協案は皆を少しずつ満足させる。 | 人生の教訓
+We compromised on a cheaper hotel. | 妥協して安いホテルにした。 | 旅行
+The safety of the bridge was compromised. | その橋の安全性が損なわれた。 | 安全
+Kids learn to compromise when they play. | 子どもは遊びの中で譲り合うことを学ぶ。 | 家族
+
+@ consensus
+We reached a consensus. | 合意に達した。 | ビジネス
+There is no consensus on the issue. | その問題については意見がまとまっていない。 | 政治
+Scientific consensus supports the theory. | 科学者の大多数がその理論を支持している。 | 科学
+The decision was made by consensus. | その決定は全員一致で下された。 | ビジネス
+Building consensus takes time. | 合意形成には時間がかかる。 | ビジネス
+The family reached a consensus about the trip. | 家族は旅行について意見がまとまった。 | 家族
+There is broad consensus on the need for change. | 変化が必要だという点では幅広く意見が一致している。 | 社会
+The doctors reached a consensus on treatment. | 医師たちは治療方針で合意した。 | 医療
+The class reached a consensus on the rules. | クラスはルールについて合意した。 | 教育
+Consensus doesn't always mean the best idea. | 合意が必ずしも最良の案とは限らない。 | 人生の教訓
+
+@ constraint
+Time is our biggest constraint. | 時間が最大の制約だ。 | ビジネス
+We work under budget constraints. | 予算の制約の中で仕事をしている。 | 金融
+Space is a constraint in small apartments. | 狭いアパートでは広さが制約になる。 | 不動産
+Constraints can make you more creative. | 制約があるとかえって創造的になれる。 | 芸術
+The design has some technical constraints. | その設計には技術的な制約がいくつかある。 | テクノロジー
+Legal constraints limit what we can do. | 法的な制約でできることが限られている。 | 法律
+She felt free from social constraints. | 彼女は社会的な縛りから解放されたと感じた。 | 社会
+Travel constraints made the trip short. | 移動の制約で旅は短くなった。 | 旅行
+Schools face many constraints. | 学校は多くの制約に直面している。 | 教育
+Accept the constraints you can't change. | 変えられない制約は受け入れよう。 | 人生の教訓
+
+@ coordination
+The event required a lot of coordination. | そのイベントには多くの調整が必要だった。 | イベント
+Dancing improves your coordination. | ダンスをすると体の協調性が高まる。 | 健康
+Better coordination between teams is needed. | チーム間のもっと良い連携が必要だ。 | ビジネス
+The rescue needed coordination between agencies. | 救助には機関同士の連携が必要だった。 | 安全
+Good hand-eye coordination helps in sports. | 手と目の協調はスポーツに役立つ。 | スポーツ
+The countries improved coordination on trade. | 各国は貿易での協調を強めた。 | 政治
+Babies develop coordination over time. | 赤ちゃんは時間をかけて体の動きを調整できるようになる。 | 家族
+Coordination of care helps patients. | 治療の連携は患者のためになる。 | 医療
+The project failed due to poor coordination. | そのプロジェクトは連携不足で失敗した。 | ビジネス
+The color coordination of her outfit was perfect. | 彼女の服の色合わせは完璧だった。 | 買い物
+
+@ credibility
+The scandal hurt his credibility. | そのスキャンダルで彼の信用は傷ついた。 | 政治
+Credibility is important for a journalist. | 記者にとって信頼性は大切だ。 | 社会
+The study lacks credibility. | その研究は信頼性に欠ける。 | 科学
+She gained credibility through hard work. | 彼女は努力で信頼を得た。 | キャリア
+Data adds credibility to your argument. | データがあると主張の説得力が増す。 | ビジネス
+The brand has built credibility over decades. | そのブランドは何十年もかけて信頼を築いてきた。 | マーケティング
+The witness's credibility was questioned. | 証人の信頼性が疑われた。 | 法律
+Reviews give credibility to a shop. | レビューは店の信用を高める。 | 買い物
+Once lost, credibility is hard to win back. | 一度失った信用は取り戻しにくい。 | 人生の教訓
+The teacher's credibility comes from experience. | その先生の信頼は経験に裏打ちされている。 | 教育
+
+@ deployment
+The deployment went smoothly. | リリースは順調に進んだ。 | テクノロジー
+The deployment of troops was announced. | 部隊の派遣が発表された。 | 政治
+We scheduled the deployment for Friday. | 金曜日に本番環境への反映を予定した。 | テクノロジー
+The deployment of new buses helped traffic. | 新しいバスの導入で交通が改善した。 | 社会
+Rapid deployment of rescue teams saved lives. | 救助隊の迅速な派遣が命を救った。 | 安全
+The deployment of the new system took a month. | 新しいシステムの導入には一か月かかった。 | ビジネス
+Wind turbine deployment is growing. | 風力発電機の設置が増えている。 | 環境
+The deployment of nurses to rural areas is needed. | 地方への看護師の配置が必要だ。 | 医療
+Each deployment is tested first. | 毎回のリリースはまずテストされる。 | テクノロジー
+Careful deployment of resources saves money. | 資源を慎重に配分すればお金の節約になる。 | 金融
+
+@ diagnosis
+The doctor made a quick diagnosis. | 医師はすぐに診断を下した。 | 医療
+Early diagnosis is important. | 早期診断が大切だ。 | 医療
+The diagnosis was a relief. | その診断を聞いてほっとした。 | 健康
+A second opinion confirmed the diagnosis. | セカンドオピニオンでも同じ診断だった。 | 医療
+The mechanic's diagnosis was a broken part. | 整備士の見立てでは部品の故障だった。 | 日常会話
+The app gives a diagnosis of network problems. | そのアプリはネットワークの問題を診断する。 | テクノロジー
+The report gives a diagnosis of the economy. | その報告書は経済の現状を分析している。 | 経済
+He received his diagnosis last month. | 彼は先月診断を受けた。 | 医療
+AI helps doctors with diagnosis. | AIは医師の診断を助ける。 | テクノロジー
+A correct diagnosis leads to the right treatment. | 正しい診断が適切な治療につながる。 | 医療
+
+@ disruption
+The strike caused disruption to trains. | ストライキで列車の運行に乱れが生じた。 | 旅行
+We apologize for the disruption. | ご迷惑をおかけして申し訳ありません。 | ビジネス
+The storm caused major disruption. | 嵐で大きな混乱が起きた。 | 天気
+Digital disruption changed the music industry. | デジタル化による変革は音楽業界を一変させた。 | ビジネス
+Moving can cause disruption for children. | 引っ越しは子どもの生活を乱すことがある。 | 家族
+The disruption to supply raised prices. | 供給の混乱で価格が上がった。 | 経済
+Noise is a disruption in class. | 騒音は授業の妨げになる。 | 教育
+There was a disruption to the internet service. | インターネットサービスに障害が発生した。 | テクノロジー
+Sleep disruption can affect your health. | 睡眠の乱れは健康に影響することがある。 | 健康
+Some disruption is part of growth. | ある程度の混乱は成長の一部だ。 | 人生の教訓
+
+@ ecosystem
+The forest is a fragile ecosystem. | その森は壊れやすい生態系だ。 | 環境
+Pollution damages the ocean ecosystem. | 汚染は海の生態系に被害を与える。 | 環境
+The company built an ecosystem of apps. | その会社はアプリの生態系を作り上げた。 | テクノロジー
+The city has a strong startup ecosystem. | その都市はスタートアップを支える環境が整っている。 | ビジネス
+Bees are important to the ecosystem. | ミツバチは生態系にとって重要だ。 | 科学
+Every species plays a role in the ecosystem. | どの種も生態系の中で役割を担っている。 | 科学
+Protecting ecosystems protects us. | 生態系を守ることは私たち自身を守ることだ。 | 環境
+Coral reefs are rich ecosystems. | サンゴ礁は豊かな生態系だ。 | 旅行
+The school is part of a learning ecosystem. | その学校は学びを支えるネットワークの一部だ。 | 教育
+A healthy ecosystem supports farming. | 健全な生態系が農業を支える。 | 経済
+
+@ empathy
+She has a lot of empathy for others. | 彼女は人の気持ちに深く共感できる。 | 人生の教訓
+Empathy is important for doctors. | 医師にとって共感力は大切だ。 | 医療
+Teach children empathy. | 子どもに思いやりを教えよう。 | 家族
+Good leaders show empathy. | 良いリーダーは共感を示す。 | ビジネス
+Reading novels can build empathy. | 小説を読むと共感力が育つ。 | 文化
+He showed no empathy at all. | 彼は少しも思いやりを見せなかった。 | 一般的な使い方
+Empathy helps resolve conflicts. | 共感は対立の解消に役立つ。 | 人生の教訓
+Customer service needs empathy. | 顧客対応には共感力が必要だ。 | ビジネス
+Teachers with empathy understand their students. | 共感力のある教師は生徒を理解している。 | 教育
+Empathy makes a community stronger. | 思いやりが地域を強くする。 | 社会
+
+@ empowerment
+Education is the key to empowerment. | 教育は自立の鍵だ。 | 教育
+The program focuses on women's empowerment. | その事業は女性の地位向上に重点を置いている。 | 社会
+Employee empowerment improves morale. | 社員に裁量を与えると士気が上がる。 | ビジネス
+Financial empowerment starts with knowledge. | 経済的な自立は知識から始まる。 | 金融
+Empowerment means giving people a voice. | エンパワーメントとは人々に発言の場を与えることだ。 | 政治
+Patient empowerment improves care. | 患者が主体的に関わると医療の質が上がる。 | 医療
+Youth empowerment builds a better future. | 若者の力を育てることがより良い未来を作る。 | 社会
+Empowerment helps teams make decisions faster. | 権限を委ねるとチームの判断が速くなる。 | キャリア
+Learning to cook gave her a sense of empowerment. | 料理を覚えて彼女は自信を持てるようになった。 | 料理
+Empowerment begins with believing in yourself. | 力をつける第一歩は自分を信じることだ。 | 励まし
+
+@ engagement
+They announced their engagement. | 二人は婚約を発表した。 | 家族
+Customer engagement increased after the campaign. | キャンペーン後、顧客の反応が増えた。 | マーケティング
+Student engagement is key to learning. | 生徒が積極的に関わることが学びの鍵だ。 | 教育
+Employee engagement is low this year. | 今年は社員のやる気が低い。 | ビジネス
+I have a prior engagement. | 先約があります。 | ビジネス
+The post got a lot of engagement. | その投稿は多くの反応を集めた。 | テクノロジー
+Community engagement made the park possible. | 地域の協力でその公園ができた。 | 社会
+She wore her engagement ring. | 彼女は婚約指輪をはめていた。 | 家族
+Political engagement among youth is growing. | 若者の政治参加が増えている。 | 政治
+Engagement with nature improves well-being. | 自然と触れ合うと心身の健康が増す。 | 健康
+
+@ escalation
+The escalation of the conflict worried everyone. | 紛争の激化は皆を不安にさせた。 | 政治
+Contact your manager for escalation. | 上の判断が必要な場合は上司に連絡してください。 | ビジネス
+There was an escalation in prices. | 物価が上昇した。 | 経済
+The argument's escalation surprised me. | 口論がエスカレートしたことに驚いた。 | 日常会話
+Follow the escalation process for serious bugs. | 重大な不具合は上申の手順に従ってください。 | テクノロジー
+Police tried to prevent escalation. | 警察は事態の悪化を防ごうとした。 | 安全
+The escalation of costs ruined the project. | 費用の膨張がプロジェクトを台無しにした。 | ビジネス
+Calm words can stop escalation. | 落ち着いた言葉が事態の悪化を止めることがある。 | 人生の教訓
+The escalation of symptoms needs attention. | 症状が悪化したら注意が必要だ。 | 医療
+Escalation of fights between siblings is common. | きょうだい喧嘩が激しくなるのはよくあることだ。 | 家族
+
+@ estimation
+By my estimation, it will take two hours. | 私の見積もりでは二時間かかる。 | ビジネス
+Cost estimation is hard for new projects. | 新しいプロジェクトの費用見積もりは難しい。 | ビジネス
+She went up in my estimation. | 彼女を見直した。 | 一般的な使い方
+The estimation was too low. | 見積もりが低すぎた。 | 金融
+Time estimation is a useful skill. | 時間を見積もる力は役に立つ。 | キャリア
+The estimation of the crowd was ten thousand. | 群衆は一万人と推定された。 | イベント
+Students practice estimation in math class. | 生徒は算数の授業で概算の練習をする。 | 教育
+The scientist's estimation proved correct. | その科学者の推定は正しかった。 | 科学
+Estimation of travel time depends on traffic. | 移動時間の見積もりは交通量次第だ。 | 旅行
+Careful estimation prevents surprises. | 慎重に見積もっておけば想定外を防げる。 | 人生の教訓
+
+@ feasibility
+We did a feasibility study. | 実現可能性の調査を行った。 | ビジネス
+The feasibility of the plan is unclear. | その計画が実現できるかどうかははっきりしない。 | ビジネス
+Engineers checked the technical feasibility. | 技術者が技術的な実現可能性を確認した。 | テクノロジー
+The feasibility of the new railway is being studied. | 新しい鉄道の実現可能性が検討されている。 | 社会
+Financial feasibility is the main concern. | 資金面で成り立つかどうかが一番の懸念だ。 | 金融
+We discussed the feasibility of working from home. | 在宅勤務ができるかどうかを話し合った。 | キャリア
+Doctors looked at the feasibility of surgery. | 医師たちは手術ができるかどうかを検討した。 | 医療
+Check the feasibility before you commit. | 決める前に実現可能かどうか確かめよう。 | 人生の教訓
+The feasibility of solar power here is high. | ここでは太陽光発電の実用性が高い。 | 環境
+The school tested the feasibility of online classes. | 学校はオンライン授業が可能か試した。 | 教育
+
+@ framework
+We need a clear framework for decisions. | 判断のための明確な枠組みが必要だ。 | ビジネス
+The website is built on a popular framework. | そのウェブサイトは人気のフレームワークで作られている。 | テクノロジー
+The law provides a framework for trade. | その法律は貿易の枠組みを定めている。 | 法律
+The steel framework of the building is strong. | その建物の鉄骨構造は頑丈だ。 | 安全
+The theory gives us a framework to understand behavior. | その理論は行動を理解するための枠組みを与えてくれる。 | 科学
+The teacher used a framework for writing essays. | 先生は作文の型を教えた。 | 教育
+A legal framework protects workers. | 法的な枠組みが労働者を守る。 | 社会
+Countries agreed on a climate framework. | 各国は気候に関する枠組みで合意した。 | 環境
+A budget is a framework for spending. | 予算は支出の枠組みだ。 | 金融
+Values give you a framework for life. | 価値観は生き方の枠組みを与えてくれる。 | 人生の教訓
+
+@ functionality
+The app has limited functionality. | そのアプリは機能が限られている。 | テクノロジー
+We added new functionality. | 新しい機能を追加した。 | テクノロジー
+Design and functionality are both important. | デザインと機能性はどちらも大切だ。 | 芸術
+The kitchen was designed for functionality. | その台所は使いやすさを重視して設計された。 | 不動産
+Test the functionality before release. | 公開前に機能を確認しよう。 | テクノロジー
+The new phone has more functionality. | 新しい電話は機能が増えた。 | 買い物
+The furniture combines style and functionality. | その家具はおしゃれさと実用性を兼ね備えている。 | 買い物
+Some functionality is only in the paid version. | 一部の機能は有料版にしかない。 | テクノロジー
+The car's functionality impressed reviewers. | その車の機能性は評論家に好評だった。 | 安全
+Simple tools often have the best functionality. | シンプルな道具ほど使い勝手が良いことが多い。 | 人生の教訓
+
+@ governance
+Good governance builds public trust. | 良い統治は国民の信頼を築く。 | 政治
+The company improved its corporate governance. | その会社は企業統治を強化した。 | ビジネス
+Data governance protects customer information. | データガバナンスは顧客情報を守る。 | テクノロジー
+The school has strong governance. | その学校は運営体制がしっかりしている。 | 教育
+Local governance gives people more say. | 地方自治は住民の声を反映しやすくする。 | 社会
+Poor governance led to the crisis. | ずさんな統治が危機を招いた。 | 経済
+Environmental governance needs global action. | 環境の管理には世界的な取り組みが必要だ。 | 環境
+The hospital's governance was reviewed. | 病院の運営体制が見直された。 | 医療
+Governance rules apply to all members. | 運営規則はすべての会員に適用される。 | 法律
+Good governance starts with transparency. | 良い統治は透明性から始まる。 | 人生の教訓
+
+@ hypothesis
+The experiment tested the hypothesis. | その実験で仮説を検証した。 | 科学
+Our hypothesis was correct. | 私たちの仮説は正しかった。 | 科学
+Form a hypothesis before you start. | 始める前に仮説を立てよう。 | 教育
+It's only a hypothesis so far. | 今のところはただの仮説だ。 | 一般的な使い方
+The data does not support the hypothesis. | データはその仮説を裏付けていない。 | 科学
+We have a hypothesis about why sales fell. | 売上が落ちた理由について仮説がある。 | ビジネス
+Doctors tested a new hypothesis about the disease. | 医師たちはその病気について新しい仮説を検証した。 | 医療
+Marketers test a hypothesis with A/B tests. | マーケターはA/Bテストで仮説を検証する。 | マーケティング
+A good hypothesis can be tested. | 良い仮説は検証できるものだ。 | 科学
+Treat your first idea as a hypothesis. | 最初の考えは仮説として扱おう。 | 人生の教訓
+
+@ implication
+What are the implications of this decision? | この決定はどんな影響をもたらすのか？ | ビジネス
+The implication was clear. | 言わんとしていることは明らかだった。 | 一般的な使い方
+The study has important implications for health. | その研究は健康にとって重要な意味を持つ。 | 健康
+Consider the legal implications. | 法的な影響を考えなさい。 | 法律
+The new tax has implications for families. | 新しい税は家庭に影響を及ぼす。 | 金融
+The discovery has implications for science. | その発見は科学にとって大きな意味がある。 | 科学
+Climate change has serious implications. | 気候変動は深刻な影響をもたらす。 | 環境
+By implication, he was blaming me. | 遠回しに、彼は私を責めていた。 | 日常会話
+The policy has implications for education. | その政策は教育に影響を与える。 | 教育
+Think about the implications before you speak. | 話す前に、その言葉がどう受け取られるか考えよう。 | 人生の教訓
+
+@ incentive
+The bonus is an incentive to work harder. | ボーナスはもっと頑張る動機になる。 | ビジネス
+The government offers tax incentives. | 政府は税制上の優遇措置を設けている。 | 金融
+There is little incentive to change. | 変わろうとする動機がほとんどない。 | 社会
+Discounts are an incentive for customers. | 割引は客にとって魅力になる。 | 買い物
+Incentives for electric cars are increasing. | 電気自動車への補助が増えている。 | 環境
+Students need an incentive to study. | 生徒には勉強する動機が必要だ。 | 教育
+The incentive program motivated the team. | 報奨制度はチームのやる気を高めた。 | キャリア
+Health incentives encourage exercise. | 健康促進の特典は運動を後押しする。 | 健康
+Free gifts are an incentive to sign up. | 無料の特典は登録の動機になる。 | マーケティング
+Find your own incentive to keep going. | 続けるための自分なりの動機を見つけよう。 | 人生の教訓
+
+@ indicator
+Fever is an indicator of infection. | 発熱は感染症の兆候だ。 | 医療
+Sales are a key indicator of success. | 売上は成功の重要な指標だ。 | ビジネス
+The fuel indicator shows the tank is empty. | 燃料計がタンクが空だと示している。 | 安全
+Economic indicators are improving. | 経済指標は改善している。 | 経済
+Test scores are one indicator of learning. | テストの点数は学習の指標の一つだ。 | 教育
+The green indicator means it's charging. | 緑のランプは充電中を示している。 | テクノロジー
+Smiles are an indicator of happiness. | 笑顔は幸せのしるしだ。 | 人生の教訓
+Birds are indicators of a healthy environment. | 鳥は健全な環境の指標になる。 | 環境
+Use the turn indicator before changing lanes. | 車線を変える前にウインカーを出してください。 | 安全
+Sleep quality is an indicator of health. | 睡眠の質は健康のバロメーターだ。 | 健康
+
+@ infrastructure
+The city needs better infrastructure. | その都市にはより良いインフラが必要だ。 | 社会
+Roads and bridges are part of infrastructure. | 道路や橋はインフラの一部だ。 | 社会
+The government invested in infrastructure. | 政府はインフラに投資した。 | 政治
+The company upgraded its IT infrastructure. | その会社はIT基盤を刷新した。 | テクノロジー
+Old infrastructure can be dangerous. | 老朽化したインフラは危険なこともある。 | 安全
+Tourism depends on good infrastructure. | 観光は整ったインフラに支えられている。 | 旅行
+Rural areas lack internet infrastructure. | 農村部にはネット環境が整っていない。 | テクノロジー
+Green infrastructure includes parks and trees. | グリーンインフラには公園や木々も含まれる。 | 環境
+Hospitals are key public infrastructure. | 病院は重要な公共インフラだ。 | 医療
+Infrastructure projects create jobs. | インフラ事業は雇用を生む。 | 経済
+
+@ integrity
+She is a person of integrity. | 彼女は誠実な人だ。 | 人生の教訓
+The data's integrity must be protected. | データの完全性を守らなければならない。 | テクノロジー
+The building's structural integrity was checked. | 建物の構造の健全性が点検された。 | 安全
+Integrity is important in business. | ビジネスでは誠実さが大切だ。 | ビジネス
+He acted with integrity. | 彼は誠実に行動した。 | 一般的な使い方
+Academic integrity means no cheating. | 学業の誠実さとは不正をしないことだ。 | 教育
+The judge is known for her integrity. | その裁判官は高潔さで知られている。 | 法律
+Integrity in sports means playing fair. | スポーツにおける誠実さとは公正にプレーすることだ。 | スポーツ
+Politicians need integrity. | 政治家には誠実さが必要だ。 | 政治
+Integrity is doing right when no one is watching. | 誠実さとは誰も見ていないときにも正しく行動することだ。 | 人生の教訓
+
+@ interaction
+Social interaction is good for your health. | 人との交流は健康に良い。 | 健康
+The app tracks user interaction. | そのアプリは利用者の操作を記録する。 | テクノロジー
+Teachers encourage interaction in class. | 教師は授業での意見のやりとりを促す。 | 教育
+The interaction between the drugs is dangerous. | それらの薬の飲み合わせは危険だ。 | 医療
+Every customer interaction matters. | お客様とのやりとり一つひとつが大切だ。 | ビジネス
+Children learn through interaction with others. | 子どもは人との関わりを通して学ぶ。 | 家族
+The museum has interactive displays. | その博物館には体験型の展示がある。 | 文化
+Interaction between species keeps nature balanced. | 種同士の相互作用が自然の均衡を保つ。 | 環境
+Online interaction can't replace meeting in person. | オンラインでのやりとりは直接会うことの代わりにはならない。 | 社会
+Our interaction was brief but friendly. | 私たちのやりとりは短かったが和やかだった。 | 日常会話
+
+@ inventory
+We check the inventory every month. | 毎月在庫を確認している。 | ビジネス
+The store is low on inventory. | その店は在庫が少ない。 | 買い物
+Take inventory of your skills. | 自分のスキルを棚卸ししてみよう。 | キャリア
+The inventory system is online. | 在庫管理システムはオンラインだ。 | テクノロジー
+Too much inventory costs money. | 在庫が多すぎるとお金がかかる。 | 経済
+We did an inventory of the kitchen. | 台所の在庫を確認した。 | 料理
+The museum keeps an inventory of its collection. | その美術館は収蔵品の目録を作っている。 | 芸術
+The hospital tracks its medical inventory. | 病院は医療品の在庫を管理している。 | 医療
+Inventory sales help clear old stock. | 在庫一掃セールで古い在庫を処分できる。 | 買い物
+Make an inventory of your belongings before moving. | 引っ越し前に持ち物の一覧を作ろう。 | 不動産
+
+@ iteration
+This is the third iteration of the design. | これはデザインの第三版だ。 | 芸術
+Each iteration improves the product. | 改良を重ねるたびに製品が良くなる。 | ビジネス
+We work in two-week iterations. | 二週間単位で開発を回している。 | テクノロジー
+The loop ran for one thousand iterations. | そのループは千回繰り返し実行された。 | テクノロジー
+The first iteration was too simple. | 最初の版は単純すぎた。 | ビジネス
+The recipe went through many iterations. | そのレシピは何度も改良された。 | 料理
+Learning involves many iterations. | 学びには何度も繰り返しが必要だ。 | 教育
+After each iteration, we ask for feedback. | 毎回の改良の後に意見を求めている。 | マーケティング
+The new iteration of the phone is lighter. | その電話の新しいモデルはより軽い。 | 買い物
+Life improves through small iterations. | 人生は小さな改善の繰り返しで良くなる。 | 人生の教訓
+
+@ justification
+There is no justification for violence. | 暴力を正当化する理由はない。 | 社会
+What's the justification for the price increase? | 値上げの根拠は何ですか？ | 買い物
+He gave a long justification for his decision. | 彼は自分の決定について長々と説明した。 | ビジネス
+The project needs a clear justification. | そのプロジェクトには明確な根拠が必要だ。 | ビジネス
+The court found no justification for the delay. | 裁判所は遅延に正当な理由はないと判断した。 | 法律
+Scientific justification is required. | 科学的な根拠が求められる。 | 科学
+You don't need justification to rest. | 休むのに理由は要らない。 | 健康
+The teacher asked for justification of the answer. | 先生は答えの根拠を尋ねた。 | 教育
+Budget requests need justification. | 予算要求には根拠が必要だ。 | 金融
+Text justification makes the page look neat. | 文字の両端揃えでページがすっきり見える。 | テクノロジー
+
+@ latency
+High latency makes video calls difficult. | 遅延が大きいとビデオ通話がしにくい。 | テクノロジー
+We reduced the latency of the app. | アプリの応答遅延を減らした。 | テクノロジー
+Low latency is important for online games. | オンラインゲームでは遅延の少なさが重要だ。 | テクノロジー
+Network latency caused the delay. | ネットワークの遅延が遅れの原因だった。 | テクノロジー
+The latency between the two cities is about fifty milliseconds. | 二都市間の遅延はおよそ五十ミリ秒だ。 | テクノロジー
+Musicians need low latency when recording. | 音楽家は録音時に遅延の少ない環境が必要だ。 | 芸術
+The latency period of the disease is long. | その病気の潜伏期間は長い。 | 医療
+Traders care about latency. | トレーダーは取引の遅延を気にする。 | 金融
+Latency problems annoy users. | 遅延の問題は利用者をいらだたせる。 | ビジネス
+Measure latency before and after the change. | 変更の前後で遅延を測定しよう。 | 科学
+
+@ liability | 法的責任、負債
+The company accepted liability for the accident. | 会社は事故の責任を認めた。 | 法律
+Car insurance covers liability. | 自動車保険は賠償責任を補償する。 | 金融
+His bad attitude became a liability for the team. | 彼の態度の悪さはチームのお荷物になった。 | スポーツ
+Assets and liabilities are listed in the report. | 報告書には資産と負債が記載されている。 | 金融
+The hotel has no liability for lost items. | ホテルは紛失物について責任を負わない。 | 旅行
+Limited liability protects business owners. | 有限責任は事業主を守る。 | ビジネス
+Doctors need liability insurance. | 医師には賠償責任保険が必要だ。 | 医療
+Without training, staff could be a liability. | 研修がなければスタッフはかえって足手まといになりかねない。 | キャリア
+The landlord has liability for repairs. | 修繕の責任は大家にある。 | 不動産
+Debt is a liability you should manage carefully. | 借金は慎重に管理すべき負債だ。 | 人生の教訓

@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event'
 import { MemoryRouter, Route, Routes } from 'react-router'
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 import SentenceListPage from '@/pages/SentenceListPage'
-import { SAMPLE_WORDS } from '@/data/sampleWords'
+import { SAMPLE_WORDS } from '@/test/fixtures/sampleWords'
 import * as AudioService from '@/services/AudioService'
 
 vi.mock('@/services/AudioService', () => ({

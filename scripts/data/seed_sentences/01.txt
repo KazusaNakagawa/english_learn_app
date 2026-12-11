@@ -1,0 +1,599 @@
+@ restructure
+The company plans to restructure its sales department. | 会社は営業部を再編する予定だ。 | ビジネス
+We need to restructure the report so it is easier to read. | 読みやすくするために報告書の構成を見直す必要がある。 | ビジネス
+She restructured her schedule to make time for exercise. | 彼女は運動の時間を作るためにスケジュールを組み直した。 | 健康
+The government restructured the tax system last year. | 政府は昨年、税制を再構築した。 | 政治
+Let's restructure this essay into three clear parts. | この作文を三つの明確な部分に組み立て直そう。 | 教育
+The bank agreed to restructure his loan. | 銀行は彼のローンの返済条件を見直すことに同意した。 | 金融
+Developers restructured the code without changing its behavior. | 開発者は動作を変えずにコードを再構成した。 | テクノロジー
+After the merger, the two teams were restructured into one. | 合併後、二つのチームは一つに再編された。 | ビジネス
+Sometimes you have to restructure your life after a big change. | 大きな変化の後は、生活を立て直さなければならないこともある。 | 人生の教訓
+The school restructured its classes to reduce their size. | 学校は少人数にするためにクラス編成を見直した。 | 教育
+
+@ separate | 分ける、別々の
+Please separate the paper from the plastic. | 紙とプラスチックを分けてください。 | 環境
+We sleep in separate rooms when one of us has a cold. | どちらかが風邪をひいたときは別々の部屋で寝る。 | 家族
+Separate the eggs and beat the whites until stiff. | 卵を卵黄と卵白に分け、卵白を角が立つまで泡立てる。 | 料理
+The two issues should be discussed separately. | その二つの問題は別々に議論すべきだ。 | ビジネス
+Could we have separate checks, please? | 会計を別々にしてもらえますか？ | レストラン
+A river separates the two towns. | 川がその二つの町を隔てている。 | 旅行
+It is hard to separate facts from opinions online. | ネット上では事実と意見を区別するのが難しい。 | 社会
+Keep your work account separate from your personal one. | 仕事用のアカウントは個人用とは別にしておこう。 | テクノロジー
+The twins were separated at birth. | その双子は生まれてすぐに引き離された。 | 家族
+Her talent separates her from the other players. | 彼女の才能は他の選手との違いを際立たせている。 | スポーツ
+
+@ workflow
+Our new workflow saves about an hour a day. | 新しい作業の流れのおかげで一日約一時間節約できる。 | ビジネス
+Let me explain the workflow for approving expenses. | 経費承認の手順を説明させてください。 | ビジネス
+The tool fits easily into your existing workflow. | そのツールは今の作業の流れに簡単に組み込める。 | テクノロジー
+A clear workflow helps new members get started quickly. | 明確な作業手順があると新メンバーがすぐに仕事を始められる。 | ビジネス
+We drew the workflow on the whiteboard. | 私たちはホワイトボードに作業の流れを図で描いた。 | ビジネス
+Too many meetings break up my workflow. | 会議が多すぎて仕事の流れが途切れてしまう。 | 日常会話
+The hospital improved its workflow for emergency patients. | 病院は救急患者の受け入れ手順を改善した。 | 医療
+Automating this step will simplify the whole workflow. | この工程を自動化すれば、全体の流れが単純になる。 | テクノロジー
+Every designer has a slightly different workflow. | デザイナーごとに作業の進め方は少しずつ違う。 | 芸術
+Does this workflow work for remote teams too? | この作業手順はリモートのチームでも機能しますか？ | ビジネス
+
+@ evaluation
+The teacher's evaluation was fair and detailed. | 先生の評価は公平で詳しかった。 | 教育
+We will do a full evaluation of the project next month. | 来月、そのプロジェクトを全面的に評価する。 | ビジネス
+Each employee receives an evaluation once a year. | 社員は全員、年に一度評価を受ける。 | キャリア
+The patient needs a medical evaluation before surgery. | その患者は手術前に診察を受ける必要がある。 | 医療
+Your self-evaluation is as important as your manager's. | 自己評価は上司の評価と同じくらい大切だ。 | キャリア
+The evaluation showed that the program was working. | 評価の結果、その施策が効果を上げていることがわかった。 | 社会
+We based our evaluation on customer feedback. | 顧客の声をもとに評価を行った。 | ビジネス
+An honest evaluation of your weaknesses helps you grow. | 自分の弱点を正直に見つめることが成長につながる。 | 人生の教訓
+The evaluation of the new drug took three years. | その新薬の評価には三年かかった。 | 科学
+Please fill out the course evaluation form. | 講座の評価アンケートに記入してください。 | 教育
+
+@ criteria | 基準（criterion の複数形）
+What criteria do you use to choose a hotel? | ホテルを選ぶとき、どんな基準で決めますか？ | 旅行
+The applicants were judged on three criteria. | 応募者は三つの基準で審査された。 | キャリア
+This product meets all of our safety criteria. | この製品は当社の安全基準をすべて満たしている。 | 安全
+The criteria for the scholarship are very strict. | その奨学金の選考基準はとても厳しい。 | 教育
+Let's agree on the criteria before we compare the options. | 選択肢を比べる前に判断基準を決めておこう。 | ビジネス
+Price is not the only criterion when buying a car. | 車を買うときの基準は値段だけではない。 | 買い物
+The criteria for success should be clear from the start. | 何をもって成功とするかは最初から明確にすべきだ。 | ビジネス
+Scientists set strict criteria for the experiment. | 科学者たちは実験に厳しい条件を設けた。 | 科学
+The judges explained their criteria to the audience. | 審査員は観客に審査基準を説明した。 | 芸術
+His criteria for a good friend are honesty and kindness. | 彼にとって良い友人の条件は正直さと優しさだ。 | 一般的な使い方
+
+@ classification
+The classification of animals can be complicated. | 動物の分類は複雑なことがある。 | 科学
+Books in the library follow a standard classification. | 図書館の本は標準的な分類に従って並んでいる。 | 教育
+This hurricane has the highest classification. | このハリケーンは最も高い等級に分類されている。 | 天気
+The system uses AI for image classification. | そのシステムは画像の分類にAIを使っている。 | テクノロジー
+Job classification affects the salary range. | 職種の区分によって給与の幅が変わる。 | キャリア
+We changed the classification of these documents to confidential. | これらの書類の区分を機密に変更した。 | ビジネス
+Wine classification differs from country to country. | ワインの格付けは国によって異なる。 | 文化
+The classification of the disease took years to agree on. | その病気の分類が合意されるまでに何年もかかった。 | 医療
+Correct classification of waste makes recycling easier. | ごみを正しく分別するとリサイクルがしやすくなる。 | 環境
+Is there a simple classification of learning styles? | 学習スタイルの簡単な分類はありますか？ | 教育
+
+@ explicit | 明確な、はっきりした
+The instructions were explicit about what to bring. | 持ち物については説明にはっきり書いてあった。 | 一般的な使い方
+She gave explicit permission to use her photo. | 彼女は写真の使用をはっきりと許可した。 | 法律
+Please be explicit about your expectations. | 何を期待しているのか明確に伝えてください。 | ビジネス
+The contract makes the deadline explicit. | 契約書には締め切りが明記されている。 | 法律
+This movie contains explicit violence. | この映画にはあからさまな暴力描写が含まれている。 | 文化
+He was explicit that he did not want a party. | 彼はパーティーは要らないとはっきり言った。 | 日常会話
+Explicit rules help children know what is allowed. | ルールがはっきりしていると、子どもは何が許されるのかがわかる。 | 家族
+The teacher made the goals of the lesson explicit. | 先生は授業の目標を明確に示した。 | 教育
+In code, it's better to be explicit than clever. | コードでは、気の利いた書き方より明快な書き方のほうがよい。 | テクノロジー
+The warning on the label is very explicit. | ラベルの警告はとてもはっきりしている。 | 安全
+
+@ completion
+The completion of the bridge is expected next year. | その橋は来年完成する見込みだ。 | 社会
+You will receive a certificate upon completion of the course. | 講座を修了すると修了証がもらえる。 | 教育
+The project is nearing completion. | プロジェクトは完了間近だ。 | ビジネス
+Payment is due on completion of the work. | 支払いは作業完了時に行う。 | ビジネス
+The completion rate for the online class was low. | そのオンライン講座の修了率は低かった。 | 教育
+I felt a great sense of completion after the marathon. | マラソンを走りきって大きな達成感を覚えた。 | スポーツ
+The app shows a progress bar until completion. | アプリは完了するまで進捗バーを表示する。 | テクノロジー
+Check the completion date before you book the apartment. | そのマンションを予約する前に完成予定日を確認しよう。 | 不動産
+Completion of the form takes about five minutes. | その用紙の記入には五分ほどかかる。 | 一般的な使い方
+The team celebrated the completion of the first phase. | チームは第一段階の完了を祝った。 | ビジネス
+
+@ reference
+Keep this guide for future reference. | 今後の参考のために、このガイドを保管しておいてください。 | 一般的な使い方
+Can I list you as a reference on my application? | 応募書類にあなたを推薦者として書いてもいいですか？ | キャリア
+The book is full of references to Greek myths. | その本にはギリシャ神話への言及がたくさんある。 | 文化
+Please include references at the end of your paper. | 論文の最後に参考文献を載せてください。 | 教育
+For reference, the meeting starts at nine. | 念のため伝えておくと、会議は九時に始まる。 | ビジネス
+The dictionary is a useful reference for learners. | 辞書は学習者にとって便利な参考書だ。 | 教育
+He made no reference to the accident. | 彼は事故については一言も触れなかった。 | 一般的な使い方
+Use the photo as a reference when you draw. | 絵を描くときはその写真を参考にしてね。 | 芸術
+Please quote the reference number when you call. | お電話の際は照会番号をお伝えください。 | 買い物
+Her previous manager gave her a strong reference. | 前の上司が彼女に強い推薦状を書いてくれた。 | キャリア
+
+@ external
+The report was checked by an external auditor. | 報告書は外部の監査人によって確認された。 | ビジネス
+This cream is for external use only. | このクリームは外用専用です。 | 医療
+Connect the external hard drive to your laptop. | 外付けハードディスクをノートパソコンにつないでください。 | テクノロジー
+External factors like the weather affected sales. | 天候などの外部要因が売上に影響した。 | ビジネス
+We hired an external expert to review the plan. | 計画を見直してもらうために外部の専門家を雇った。 | ビジネス
+Don't let external pressure decide your future. | 周りからのプレッシャーで将来を決めてはいけない。 | 人生の教訓
+The external walls of the house need painting. | その家の外壁は塗り直しが必要だ。 | 不動産
+The website links to many external resources. | そのウェブサイトは多くの外部資料にリンクしている。 | テクノロジー
+The country depends on external trade. | その国は対外貿易に依存している。 | 経済
+External noise made it hard to concentrate. | 外の騒音で集中しにくかった。 | 日常会話
+
+@ strategy
+We need a clear strategy to win new customers. | 新しい顧客を獲得するには明確な戦略が必要だ。 | ビジネス
+What is your strategy for learning vocabulary? | 単語を覚えるためのあなたの作戦は何ですか？ | 教育
+The coach changed his strategy in the second half. | 監督は後半に戦略を変えた。 | スポーツ
+Saving a little every month is a good strategy. | 毎月少しずつ貯金するのは良い方法だ。 | 金融
+The government announced a new energy strategy. | 政府は新しいエネルギー戦略を発表した。 | 政治
+Our marketing strategy focuses on young people. | 当社のマーケティング戦略は若者に焦点を当てている。 | マーケティング
+Chess is a game of strategy. | チェスは戦略のゲームだ。 | 一般的な使い方
+Taking short breaks is a useful strategy for staying focused. | こまめに休憩を取るのは集中を保つための有効な方法だ。 | 健康
+The strategy failed because nobody followed it. | 誰も従わなかったので、その戦略は失敗した。 | ビジネス
+Let's review our strategy at the end of the quarter. | 四半期の終わりに戦略を見直そう。 | ビジネス
+
+@ response
+Thank you for your quick response. | 早速のご返信ありがとうございます。 | ビジネス
+The response to the new product was very positive. | 新製品への反応はとても好意的だった。 | マーケティング
+I asked her a question, but there was no response. | 彼女に質問したが、返事はなかった。 | 日常会話
+The emergency response team arrived within minutes. | 緊急対応チームは数分で到着した。 | 安全
+The body's response to stress can be harmful. | ストレスに対する体の反応は害になることがある。 | 健康
+In response to complaints, the shop changed its hours. | 苦情を受けて、その店は営業時間を変えた。 | 買い物
+The website's response time has improved. | ウェブサイトの応答時間が改善した。 | テクノロジー
+Her response showed that she understood the problem. | 彼女の答えから、問題を理解していることがわかった。 | 教育
+The government's response to the flood was criticized. | 洪水への政府の対応は批判された。 | 政治
+We are still waiting for a response from the client. | まだ取引先からの返答を待っている。 | ビジネス
+
+@ clarification
+Could I ask for some clarification on this point? | この点について少し説明していただけますか？ | ビジネス
+The rule needs clarification. | その規則には明確化が必要だ。 | 法律
+She called the airline for clarification about the baggage limit. | 彼女は手荷物の制限を確認するために航空会社に電話した。 | 旅行
+Thanks for the clarification; that makes sense now. | 説明してくれてありがとう、これでよくわかった。 | 日常会話
+The students asked for clarification of the homework. | 生徒たちは宿題について詳しい説明を求めた。 | 教育
+The company issued a clarification after the news report. | 報道を受けて、会社は補足説明を出した。 | ビジネス
+I sent an email seeking clarification on the price. | 価格について確認するためにメールを送った。 | 買い物
+Without clarification, people will make wrong guesses. | はっきり説明しないと、人々は誤った推測をしてしまう。 | 一般的な使い方
+The doctor gave a clarification of the test results. | 医師は検査結果をわかりやすく説明してくれた。 | 医療
+Just a quick clarification: is the meeting today or tomorrow? | ちょっと確認ですが、会議は今日ですか、明日ですか？ | ビジネス
+
+@ automatic
+The doors are automatic. | ドアは自動で開く。 | 一般的な使い方
+I drive a car with an automatic transmission. | 私はオートマ車を運転している。 | 日常会話
+Your subscription has automatic renewal. | ご契約は自動更新になっています。 | 買い物
+Saying "thank you" has become automatic for her. | 彼女にとって「ありがとう」と言うのは自然な習慣になっている。 | 人生の教訓
+The app makes automatic backups every night. | そのアプリは毎晩自動でバックアップを取る。 | テクノロジー
+Membership is not automatic; you must apply. | 会員資格は自動では得られないので、申し込む必要がある。 | 一般的な使い方
+The heating has an automatic timer. | 暖房には自動タイマーが付いている。 | 日常会話
+Breathing is an automatic process. | 呼吸は無意識に行われる働きだ。 | 健康
+Any violation leads to automatic disqualification. | 違反をすると即座に失格になる。 | スポーツ
+Automatic translation is getting better every year. | 自動翻訳は年々良くなっている。 | テクノロジー
+
+@ detection
+Early detection of cancer saves lives. | がんの早期発見は命を救う。 | 医療
+The software provides virus detection. | そのソフトはウイルス検出機能を備えている。 | テクノロジー
+Smoke detection systems are required in every building. | 煙感知システムはすべての建物に義務付けられている。 | 安全
+The thief managed to avoid detection for years. | その泥棒は何年も見つからずにいた。 | 社会
+The camera uses face detection to focus. | そのカメラは顔認識を使ってピントを合わせる。 | テクノロジー
+Detection of the problem came too late. | 問題の発見は遅すぎた。 | ビジネス
+New tools improve the detection of fake news. | 新しいツールで偽ニュースを見抜きやすくなっている。 | 社会
+Scientists reported the detection of water on the planet. | 科学者たちはその惑星で水を検出したと報告した。 | 科学
+Fraud detection is a key part of online banking. | 不正検知はネットバンキングの重要な部分だ。 | 金融
+Regular checkups allow early detection of health problems. | 定期健診で健康上の問題を早く見つけられる。 | 健康
+
+@ prevent
+Washing your hands helps prevent colds. | 手を洗うと風邪の予防になる。 | 健康
+The rain prevented us from going out. | 雨のせいで外出できなかった。 | 天気
+We must prevent this mistake from happening again. | この間違いが二度と起こらないようにしなければならない。 | ビジネス
+Seat belts prevent many serious injuries. | シートベルトは多くの重傷を防いでいる。 | 安全
+Nothing could prevent her from following her dream. | 何も彼女が夢を追うのを止められなかった。 | 励まし
+This setting prevents others from seeing your posts. | この設定にすると他の人があなたの投稿を見られなくなる。 | テクノロジー
+Brushing twice a day prevents tooth decay. | 一日二回歯を磨くと虫歯を防げる。 | 健康
+The new law aims to prevent illegal fishing. | 新しい法律は違法な漁を防ぐことを目的としている。 | 法律
+Planting trees can prevent soil erosion. | 木を植えると土壌の流出を防げる。 | 環境
+Good communication prevents misunderstandings. | よいコミュニケーションは誤解を防ぐ。 | 人生の教訓
+
+@ ignore
+Don't ignore the warning lights in your car. | 車の警告灯を無視してはいけない。 | 安全
+He ignored my advice and regretted it later. | 彼は私の忠告を無視して、後で後悔した。 | 一般的な使い方
+Just ignore him; he's trying to make you angry. | 放っておきなよ、あなたを怒らせようとしているだけだから。 | 日常会話
+We cannot ignore the problem any longer. | もはやその問題を無視することはできない。 | 社会
+She ignored the pain and finished the race. | 彼女は痛みをこらえてレースを走りきった。 | スポーツ
+You can safely ignore this error message. | このエラーメッセージは無視して問題ない。 | テクノロジー
+Many people ignore the terms and conditions. | 多くの人は利用規約を読み飛ばしている。 | 法律
+It's rude to ignore someone who is talking to you. | 話しかけてくる人を無視するのは失礼だ。 | 日常会話
+Ignoring your health now will cost you later. | 今健康をおろそかにすると、後でつけが回ってくる。 | 健康
+The company ignored customer complaints for months. | その会社は何か月も顧客の苦情を放置した。 | ビジネス
+
+@ instruction
+Read the instructions before you start. | 始める前に説明書を読んでください。 | 一般的な使い方
+The teacher gave clear instructions for the test. | 先生はテストについて明確な指示を出した。 | 教育
+Follow the doctor's instructions carefully. | 医師の指示をきちんと守ってください。 | 医療
+The instructions for the furniture were hard to follow. | その家具の組み立て説明書はわかりにくかった。 | 買い物
+She received instruction in Japanese from a private tutor. | 彼女は家庭教師から日本語の指導を受けた。 | 教育
+We are waiting for further instructions from headquarters. | 本社からのさらなる指示を待っている。 | ビジネス
+The recipe's instructions say to bake for twenty minutes. | レシピには二十分焼くように書いてある。 | 料理
+The pilot gave safety instructions before takeoff. | 離陸前にパイロットが安全上の説明をした。 | 旅行
+Each instruction in the program runs in order. | プログラムの各命令は順番に実行される。 | テクノロジー
+Did you leave any instructions for the babysitter? | ベビーシッターに何か指示を残した？ | 家族
+
+@ swap
+Can we swap seats so I can sit by the window? | 窓側に座りたいので、席を替わってもらえますか？ | 旅行
+They swapped phone numbers at the party. | 彼らはパーティーで電話番号を交換した。 | 日常会話
+Swap the butter for olive oil to make it healthier. | バターをオリーブオイルに替えるとより健康的になる。 | 料理
+I swapped shifts with a coworker. | 同僚とシフトを交換した。 | キャリア
+The kids swapped toys for the afternoon. | 子どもたちは午後のあいだおもちゃを交換して遊んだ。 | 家族
+Let's swap roles and see how it feels. | 役割を入れ替えて、どんな感じか試してみよう。 | 教育
+You can swap the battery in a few seconds. | 数秒で電池を交換できる。 | テクノロジー
+We organized a clothing swap with our neighbors. | 近所の人たちと服の交換会を開いた。 | 環境
+The two players were swapped in a trade. | その二人の選手はトレードで入れ替わった。 | スポーツ
+I wouldn't swap my job for anything. | 何があっても今の仕事を手放すつもりはない。 | キャリア
+
+@ separation
+The separation from her family was difficult. | 家族と離れて暮らすのは彼女にとってつらかった。 | 家族
+There should be a clear separation between work and home. | 仕事と家庭ははっきり分けるべきだ。 | 人生の教訓
+The separation of powers protects democracy. | 三権分立は民主主義を守る。 | 政治
+The couple announced their separation last week. | その夫婦は先週、別居を発表した。 | 家族
+Waste separation is required in this city. | この市ではごみの分別が義務付けられている。 | 環境
+Puppies may feel anxious during separation from their owners. | 子犬は飼い主と離れると不安になることがある。 | 日常会話
+The design keeps a clear separation between data and display. | その設計ではデータと表示がはっきり分けられている。 | テクノロジー
+The separation of oil and water happens naturally. | 油と水は自然に分離する。 | 科学
+He received a separation payment when he left the company. | 彼は退職時に退職金を受け取った。 | キャリア
+Long separation can make friendships stronger or weaker. | 長く離れていると、友情が深まることもあれば薄れることもある。 | 一般的な使い方
+
+@ concern
+Safety is our main concern. | 安全が私たちの最大の関心事だ。 | 安全
+Thank you for your concern, but I'm fine. | ご心配ありがとう、でも大丈夫です。 | 日常会話
+There is growing concern about climate change. | 気候変動への懸念が高まっている。 | 環境
+Please let us know if you have any concerns. | 何か気になる点があればお知らせください。 | ビジネス
+The doctor said there was no cause for concern. | 医師は心配する必要はないと言った。 | 医療
+This matter doesn't concern you. | この件はあなたには関係ない。 | 一般的な使い方
+Parents expressed concern about the new school rules. | 保護者たちは新しい校則に懸念を示した。 | 教育
+The rising price of food is a concern for many families. | 食料品の値上がりは多くの家庭にとって悩みの種だ。 | 経済
+Privacy is a major concern for social media users. | プライバシーはSNS利用者にとって大きな関心事だ。 | テクノロジー
+His health became a serious concern. | 彼の健康状態は深刻な心配事になった。 | 健康
+
+@ verify
+Please verify your email address. | メールアドレスの確認をお願いします。 | テクノロジー
+We need to verify the information before we publish it. | 公開する前に情報を確認する必要がある。 | ビジネス
+The bank called to verify a large payment. | 銀行から高額の支払いを確認する電話があった。 | 金融
+Scientists repeated the test to verify the results. | 科学者たちは結果を検証するために実験を繰り返した。 | 科学
+Could you verify the spelling of your name? | お名前のつづりを確認していただけますか？ | ビジネス
+You can verify the order status online. | 注文状況はオンラインで確認できる。 | 買い物
+The guard verified our tickets at the gate. | 入り口で係員がチケットを確認した。 | イベント
+It's hard to verify what you read on social media. | SNSで読んだことの真偽を確かめるのは難しい。 | 社会
+Always verify the source of a news story. | ニュースの出どころは必ず確かめよう。 | 人生の教訓
+The hotel asked me to verify my identity. | ホテルで本人確認を求められた。 | 旅行
+
+@ correct | 正しい、訂正する
+That's the correct answer. | それが正解だ。 | 教育
+Please correct me if I'm wrong. | 間違っていたら訂正してください。 | 日常会話
+The teacher corrected my mistakes in red. | 先生は私の間違いを赤ペンで直してくれた。 | 教育
+Is this the correct way to the station? | 駅へはこの道で合っていますか？ | 旅行
+Glasses can correct poor eyesight. | 眼鏡で視力を矯正できる。 | 医療
+The newspaper corrected the error the next day. | 新聞は翌日その誤りを訂正した。 | 社会
+Make sure you have the correct address. | 正しい住所かどうか確かめておいて。 | 一般的な使い方
+It's important to correct problems early. | 問題は早めに正すことが大切だ。 | ビジネス
+She politely corrected his pronunciation. | 彼女は彼の発音を丁寧に直した。 | 教育
+You were correct about the weather; it rained. | 天気についてはあなたの言う通りで、雨が降った。 | 天気
+
+@ confirm
+I'd like to confirm my reservation. | 予約の確認をしたいのですが。 | 旅行
+Please confirm your attendance by Friday. | 金曜日までに出欠をお知らせください。 | ビジネス
+The test confirmed that she had the flu. | 検査で彼女がインフルエンザだと確認された。 | 医療
+The company confirmed the rumors about the merger. | 会社は合併のうわさを認めた。 | ビジネス
+Can you confirm the time of the meeting? | 会議の時間を確認してもらえますか？ | ビジネス
+The results confirmed our theory. | その結果は私たちの理論を裏付けた。 | 科学
+You will receive an email to confirm your order. | ご注文を確認するメールが届きます。 | 買い物
+His behavior confirmed my first impression of him. | 彼の振る舞いを見て、第一印象が正しかったと確信した。 | 一般的な使い方
+Tap the button to confirm the payment. | ボタンをタップして支払いを確定してください。 | テクノロジー
+The police have not confirmed the cause of the fire. | 警察は火事の原因をまだ確認していない。 | 安全
+
+@ phase
+The project is now in its final phase. | プロジェクトは今、最終段階にある。 | ビジネス
+Every child goes through a difficult phase. | どの子も扱いにくい時期を経験する。 | 家族
+The first phase of construction is complete. | 工事の第一段階が完了した。 | 社会
+Don't worry; it's just a phase. | 心配しないで、一時的なものだから。 | 日常会話
+The new system will be introduced in three phases. | 新しいシステムは三段階で導入される。 | テクノロジー
+The moon goes through phases every month. | 月は毎月満ち欠けを繰り返す。 | 科学
+The drug is in the last phase of clinical trials. | その薬は臨床試験の最終段階にある。 | 医療
+This is an exciting phase of my career. | 今はキャリアの中でもわくわくする時期だ。 | キャリア
+The old buses are being phased out. | 古いバスは段階的に廃止されつつある。 | 社会
+Each phase has its own goals and deadline. | 各段階にはそれぞれの目標と締め切りがある。 | ビジネス
+
+@ execute
+The plan was well designed but poorly executed. | その計画はよく練られていたが、実行がまずかった。 | ビジネス
+Click here to execute the program. | プログラムを実行するにはここをクリックしてください。 | テクノロジー
+The gymnast executed a perfect jump. | その体操選手は完璧なジャンプを決めた。 | スポーツ
+We need people who can execute ideas, not just talk about them. | 話すだけでなく、アイデアを実行に移せる人が必要だ。 | キャリア
+The team executed the strategy step by step. | チームは戦略を一歩ずつ実行した。 | ビジネス
+The contract was executed by both parties yesterday. | 契約は昨日、双方によって締結された。 | 法律
+The dancers executed the routine without a mistake. | ダンサーたちは一つのミスもなく演技をやり遂げた。 | 芸術
+The command will execute every hour. | そのコマンドは一時間ごとに実行される。 | テクノロジー
+Executing a good idea is harder than having one. | 良いアイデアを思いつくより、それを実行するほうが難しい。 | 人生の教訓
+The chef executed each dish with great care. | シェフは一皿一皿を丁寧に仕上げた。 | 料理
+
+@ summary
+Here is a short summary of the meeting. | 会議の簡単なまとめはこちらです。 | ビジネス
+Write a summary of the story in one paragraph. | 物語の要約を一段落で書きなさい。 | 教育
+In summary, the project was a success. | まとめると、プロジェクトは成功だった。 | ビジネス
+The news app gives a summary of the day's events. | そのニュースアプリは一日の出来事を要約して伝えてくれる。 | テクノロジー
+Please read the summary before the full report. | 報告書本文の前に要約を読んでください。 | ビジネス
+The doctor gave me a summary of my test results. | 医師は検査結果の概要を説明してくれた。 | 医療
+Her summary was clear and to the point. | 彼女のまとめは明快で要点を押さえていた。 | 一般的な使い方
+A summary of your order is shown below. | ご注文内容の概要は以下のとおりです。 | 買い物
+The book ends with a summary of each chapter. | その本は各章の要約で締めくくられている。 | 教育
+Can you give me a quick summary of what happened? | 何があったのか手短に教えてくれる？ | 日常会話
+
+@ pattern
+Do you see a pattern in these numbers? | これらの数字に規則性があるのがわかりますか？ | 教育
+She likes dresses with a flower pattern. | 彼女は花柄のワンピースが好きだ。 | 買い物
+His sleep pattern changed after he started working nights. | 夜勤を始めてから彼の睡眠リズムが変わった。 | 健康
+Weather patterns are becoming harder to predict. | 天候の傾向は予測しにくくなっている。 | 天気
+History often repeats the same patterns. | 歴史は同じパターンを繰り返すことが多い。 | 社会
+She used a pattern to make her own clothes. | 彼女は型紙を使って自分の服を作った。 | 芸術
+The data shows a clear pattern of growth. | データにははっきりした成長傾向が見られる。 | ビジネス
+Children learn language by noticing patterns. | 子どもは規則性に気づくことで言葉を覚える。 | 教育
+Spending patterns change during the holidays. | 休暇シーズンには消費の傾向が変わる。 | 経済
+Breaking old patterns takes time and effort. | 古い習慣を断ち切るには時間と努力がいる。 | 人生の教訓
+
+@ recommend | 勧める、推薦する
+Can you recommend a good restaurant nearby? | 近くでおすすめのレストランはありますか？ | レストラン
+I highly recommend this book. | この本を強くおすすめします。 | 一般的な使い方
+The doctor recommended more rest. | 医師はもっと休むように勧めた。 | 医療
+We recommend booking at least a week in advance. | 少なくとも一週間前までの予約をおすすめします。 | 旅行
+Her teacher recommended her for the scholarship. | 先生が彼女を奨学金に推薦した。 | 教育
+What would you recommend for a first-time visitor? | 初めて訪れる人には何がおすすめですか？ | 旅行
+Experts recommend drinking plenty of water. | 専門家は水を十分に飲むことを勧めている。 | 健康
+The app recommends songs based on what you like. | そのアプリは好みに合わせて曲を勧めてくれる。 | テクノロジー
+I wouldn't recommend that hotel to anyone. | あのホテルは誰にもおすすめしない。 | 旅行
+The committee recommended changes to the policy. | 委員会は方針の変更を提言した。 | ビジネス
+
+@ extract
+The dentist extracted two of my teeth. | 歯医者で歯を二本抜いてもらった。 | 医療
+The tool extracts text from images. | そのツールは画像から文字を抽出する。 | テクノロジー
+Oil is extracted from olives. | 油はオリーブから搾り取られる。 | 料理
+She read an extract from her new novel. | 彼女は新作小説の一節を朗読した。 | 芸術
+We extracted the key points from the report. | 報告書から要点を抜き出した。 | ビジネス
+Vanilla extract gives the cake a sweet smell. | バニラエッセンスでケーキに甘い香りがつく。 | 料理
+Mining companies extract minerals from the ground. | 鉱山会社は地中から鉱物を採掘する。 | 環境
+Please extract the files from the zip folder. | zipフォルダからファイルを展開してください。 | テクノロジー
+It was hard to extract any information from him. | 彼から何かしらの情報を聞き出すのは難しかった。 | 日常会話
+Researchers extracted DNA from the old bones. | 研究者たちは古い骨からDNAを抽出した。 | 科学
+
+@ judgment
+Use your own judgment. | 自分で判断してください。 | 一般的な使い方
+I trust her judgment completely. | 私は彼女の判断を全面的に信頼している。 | ビジネス
+Lack of sleep can affect your judgment. | 睡眠不足は判断力に影響することがある。 | 健康
+The court will give its judgment next week. | 裁判所は来週判決を言い渡す。 | 法律
+Try not to make judgments about people too quickly. | 人をすぐに決めつけないようにしよう。 | 人生の教訓
+It was a poor judgment to drive in the snow. | 雪の中を運転したのは判断の誤りだった。 | 安全
+In my judgment, we should wait. | 私の判断では、待つべきだ。 | ビジネス
+Good judgment comes from experience. | 確かな判断力は経験から生まれる。 | 人生の教訓
+The referee's judgment was final. | 審判の判定は最終的なものだった。 | スポーツ
+He showed good judgment in choosing his team. | 彼はチームの人選で優れた判断力を示した。 | キャリア
+
+@ maintainability
+Clean code improves maintainability. | きれいなコードは保守性を高める。 | テクノロジー
+We chose this design for its maintainability. | 保守しやすいという理由でこの設計を選んだ。 | テクノロジー
+Maintainability is as important as speed. | 保守性は速度と同じくらい重要だ。 | テクノロジー
+The old system has poor maintainability. | 古いシステムは保守性が低い。 | テクノロジー
+Good documentation increases the maintainability of a project. | 良いドキュメントはプロジェクトの保守性を高める。 | ビジネス
+The engineers discussed the maintainability of the new building. | 技術者たちは新しい建物の維持管理のしやすさについて話し合った。 | 社会
+Short functions help with maintainability. | 短い関数は保守のしやすさにつながる。 | テクノロジー
+Maintainability reduces long-term costs. | 保守性が高いと長期的なコストが下がる。 | ビジネス
+The review focused on readability and maintainability. | レビューでは読みやすさと保守性が重視された。 | テクノロジー
+Choosing simple parts improved the machine's maintainability. | 単純な部品を選んだことで機械の整備がしやすくなった。 | 科学
+
+@ customization
+The software allows a lot of customization. | そのソフトは細かくカスタマイズできる。 | テクノロジー
+Customization of the car costs extra. | 車のカスタマイズには追加料金がかかる。 | 買い物
+Customers love the customization options. | 顧客はカスタマイズの選択肢を気に入っている。 | マーケティング
+The app's customization menu is in the settings. | アプリのカスタマイズメニューは設定の中にある。 | テクノロジー
+Too much customization can make updates difficult. | カスタマイズしすぎるとアップデートが難しくなることがある。 | テクノロジー
+The shop offers customization of T-shirts with your name. | その店では名前入りのTシャツを作ってくれる。 | 買い物
+Customization helps each student learn at their own pace. | 個別に調整することで、生徒は自分のペースで学べる。 | 教育
+We charge a small fee for customization. | カスタマイズには少額の料金をいただいている。 | ビジネス
+Customization is a key selling point of the product. | カスタマイズできることがその製品の大きな売りだ。 | マーケティング
+The bike shop specializes in customization. | その自転車店はカスタマイズを専門にしている。 | スポーツ
+
+@ frequently
+I frequently travel for work. | 仕事でよく出張する。 | ビジネス
+This word is frequently used in conversation. | この単語は会話でよく使われる。 | 教育
+Buses run frequently during rush hour. | ラッシュアワーにはバスが頻繁に走っている。 | 旅行
+She frequently forgets her keys. | 彼女はよく鍵を忘れる。 | 日常会話
+Check the frequently asked questions first. | まずはよくある質問を確認してください。 | テクノロジー
+Wash your hands frequently during flu season. | インフルエンザの季節はこまめに手を洗おう。 | 健康
+The website is updated frequently. | そのウェブサイトは頻繁に更新されている。 | テクノロジー
+It rains frequently here in June. | ここでは六月によく雨が降る。 | 天気
+He frequently visits his grandparents. | 彼はよく祖父母のところへ行く。 | 家族
+Frequently changing jobs is more common now. | 頻繁に転職することは今では珍しくない。 | キャリア
+
+@ apply | 応用する、適用する、申し込む
+I applied for a job at a bank. | 銀行の仕事に応募した。 | キャリア
+Apply the cream twice a day. | クリームを一日二回塗ってください。 | 医療
+These rules apply to everyone. | これらの規則は全員に適用される。 | 法律
+You can apply what you learn in class to real life. | 授業で学んだことは実生活に応用できる。 | 教育
+She applied for a visa to study abroad. | 彼女は留学のためにビザを申請した。 | 旅行
+Discounts do not apply to sale items. | 割引はセール品には適用されない。 | 買い物
+Apply gentle pressure to the wound. | 傷口を軽く押さえてください。 | 医療
+He applied himself to his studies. | 彼は勉強に打ち込んだ。 | 教育
+Apply a thin layer of paint first. | 最初はペンキを薄く塗ってください。 | 芸術
+The same idea applies to saving money. | 同じ考え方はお金を貯めることにも当てはまる。 | 金融
+
+@ eligibility
+Check your eligibility before you apply. | 申し込む前に応募資格を確認してください。 | 一般的な使い方
+Eligibility for the program depends on age. | その制度の対象になるかどうかは年齢で決まる。 | 社会
+The rules for loan eligibility have changed. | ローンを受けられる条件が変わった。 | 金融
+He lost his eligibility to play after the injury. | 彼はけがのため出場資格を失った。 | スポーツ
+Students must prove their eligibility for the discount. | 学生は割引を受けるために資格を証明しなければならない。 | 教育
+Eligibility for the vote starts at eighteen. | 選挙権は十八歳から与えられる。 | 政治
+The website has a quick eligibility check. | そのウェブサイトでは資格を簡単に確認できる。 | テクノロジー
+Eligibility criteria are listed on the form. | 対象となる条件は申込書に記載されている。 | 一般的な使い方
+Her eligibility for the scholarship was confirmed. | 彼女の奨学金の受給資格が確認された。 | 教育
+Your eligibility for benefits may be reviewed each year. | 給付を受ける資格は毎年見直されることがある。 | 社会
+
+@ accept
+Do you accept credit cards? | クレジットカードは使えますか？ | 買い物
+She accepted the job offer. | 彼女はその仕事のオファーを受け入れた。 | キャリア
+I can't accept such an expensive gift. | こんなに高価な贈り物は受け取れません。 | 日常会話
+Please accept my apologies. | どうかお詫びを受け入れてください。 | ビジネス
+He finally accepted that he was wrong. | 彼はついに自分が間違っていたと認めた。 | 人生の教訓
+The university accepted her application. | 大学は彼女の出願を受理した。 | 教育
+Learning to accept yourself takes time. | ありのままの自分を受け入れられるようになるには時間がかかる。 | 人生の教訓
+Click "Accept" to agree to the terms. | 規約に同意するには「同意する」をクリックしてください。 | テクノロジー
+The community accepted the new family warmly. | 地域の人たちは新しい家族を温かく迎え入れた。 | 社会
+We accept returns within thirty days. | 三十日以内の返品を受け付けています。 | 買い物
+
+@ act
+We need to act quickly. | 素早く行動する必要がある。 | 一般的な使い方
+She acts in a local theater group. | 彼女は地元の劇団で演技をしている。 | 芸術
+Stop acting like a child. | 子どもみたいなまねはやめなさい。 | 家族
+It was an act of kindness. | それは親切な行為だった。 | 人生の教訓
+The medicine acts quickly on the pain. | その薬は痛みにすぐ効く。 | 医療
+He acted as our guide during the trip. | 旅行中、彼が私たちのガイド役を務めてくれた。 | 旅行
+The government must act on climate change. | 政府は気候変動に対して行動を起こさなければならない。 | 環境
+She's not really angry; it's just an act. | 彼女は本当は怒っていない、ただのふりだ。 | 日常会話
+Think before you act. | 行動する前によく考えなさい。 | 人生の教訓
+Parliament passed a new act on data protection. | 議会はデータ保護に関する新しい法律を可決した。 | 法律
+
+@ add
+Add a little salt to the soup. | スープに塩を少し加えてください。 | 料理
+Can you add me to the group chat? | グループチャットに追加してもらえる？ | テクノロジー
+Add these numbers together. | これらの数を足し合わせなさい。 | 教育
+I'd like to add something to what she said. | 彼女の話に少し付け加えたいことがある。 | ビジネス
+The new park adds beauty to the city. | 新しい公園が街に彩りを添えている。 | 社会
+Add the item to your cart. | 商品をカートに追加してください。 | 買い物
+His jokes added fun to the trip. | 彼の冗談で旅がいっそう楽しくなった。 | 旅行
+Small savings add up over time. | 小さな節約も時間がたてば大きな額になる。 | 金融
+We added two new members to the team. | チームに新しいメンバーを二人加えた。 | ビジネス
+"And bring an umbrella," she added. | 「それと、傘を持っていってね」と彼女は付け加えた。 | 日常会話
+
+@ admit
+He admitted that he made a mistake. | 彼は間違いを犯したことを認めた。 | 一般的な使い方
+I have to admit, the movie was better than I expected. | 正直に言うと、その映画は思っていたよりよかった。 | 日常会話
+She was admitted to the hospital last night. | 彼女は昨夜入院した。 | 医療
+Children under six are admitted free. | 六歳未満の子どもは入場無料だ。 | イベント
+He was admitted to a top university. | 彼は一流大学に入学を認められた。 | 教育
+It takes courage to admit you were wrong. | 自分の誤りを認めるには勇気がいる。 | 人生の教訓
+The company admitted responsibility for the accident. | 会社は事故の責任を認めた。 | ビジネス
+The suspect admitted to the crime. | 容疑者は犯行を認めた。 | 法律
+Only members are admitted to the club. | そのクラブには会員しか入れない。 | 一般的な使い方
+I'll admit I was nervous before the speech. | スピーチの前は緊張していたと認めるよ。 | 日常会話
+
+@ advise
+The doctor advised me to rest. | 医師は私に安静にするよう助言した。 | 医療
+I advise you to read the contract carefully. | 契約書をよく読むことをおすすめします。 | 法律
+Passengers are advised to arrive early. | 乗客の皆さまはお早めにお越しください。 | 旅行
+She advises companies on marketing. | 彼女は企業にマーケティングの助言をしている。 | ビジネス
+What would you advise me to do? | 私はどうするのがよいと思いますか？ | 日常会話
+My teacher advised me to apply to that school. | 先生はその学校に出願するよう勧めてくれた。 | 教育
+We were advised not to drink the tap water. | 水道水は飲まないようにと注意された。 | 旅行
+Please advise us of any changes. | 変更があればお知らせください。 | ビジネス
+My father advised me to save money early. | 父は早いうちから貯金するよう助言してくれた。 | 金融
+Experts advise against swimming after a big meal. | 専門家は食後すぐの水泳を控えるよう勧めている。 | 健康
+
+@ affect | 影響を与える
+The weather can affect your mood. | 天気は気分に影響することがある。 | 天気
+How will this change affect our team? | この変更は私たちのチームにどう影響しますか？ | ビジネス
+Smoking affects your health. | 喫煙は健康に影響を与える。 | 健康
+The flood affected thousands of homes. | その洪水は何千もの家に被害を与えた。 | 環境
+Her words deeply affected me. | 彼女の言葉に深く心を動かされた。 | 一般的な使い方
+Rising prices affect everyone. | 物価の上昇は誰にでも影響する。 | 経済
+Lack of sleep affects your memory. | 睡眠不足は記憶力に影響する。 | 健康
+The new law affects small businesses most. | 新しい法律は特に中小企業に影響する。 | 法律
+Don't let one bad day affect your whole week. | 一日の嫌なことで一週間を台無しにしないように。 | 人生の教訓
+The strike affected train services. | ストライキで列車の運行に影響が出た。 | 旅行
+
+@ agree
+I agree with you. | あなたに賛成です。 | 日常会話
+We agreed to meet at six. | 六時に会うことにした。 | 日常会話
+Both sides agreed on the price. | 双方が価格で合意した。 | ビジネス
+Spicy food doesn't agree with me. | 辛い食べ物は私の体に合わない。 | 健康
+Do you agree to the terms and conditions? | 利用規約に同意しますか？ | 法律
+My parents finally agreed to let me travel alone. | 両親はようやく私の一人旅を許してくれた。 | 家族
+Most scientists agree that the climate is changing. | ほとんどの科学者は気候が変化していることで意見が一致している。 | 科学
+We don't always agree, but we respect each other. | いつも意見が合うわけではないが、お互いを尊重している。 | 人生の教訓
+She agreed to help with the event. | 彼女はイベントを手伝うことを引き受けた。 | イベント
+Let's agree to disagree. | 意見が違うということで、この話は終わりにしよう。 | 日常会話
+
+@ allow
+Smoking is not allowed here. | ここは禁煙です。 | 一般的な使い方
+My parents didn't allow me to stay out late. | 両親は私が夜遅くまで出歩くのを許さなかった。 | 家族
+Please allow two weeks for delivery. | お届けまで二週間ほどかかります。 | 買い物
+The app allows you to share files easily. | そのアプリを使えばファイルを簡単に共有できる。 | テクノロジー
+Allow yourself time to rest. | 休む時間を自分に与えてあげよう。 | 健康
+Pets are allowed in this hotel. | このホテルはペット同伴可だ。 | 旅行
+The new rules allow more flexible working hours. | 新しい規則でより柔軟な勤務時間が認められる。 | ビジネス
+Allow the cake to cool before cutting it. | ケーキは切る前に冷ましてください。 | 料理
+Each passenger is allowed one carry-on bag. | 乗客一人につき機内持ち込み手荷物は一つまでだ。 | 旅行
+His salary allows him to live comfortably. | 彼は給料のおかげで快適に暮らせている。 | 金融
+
+@ announce
+The company announced a new product today. | 会社は今日、新製品を発表した。 | ビジネス
+They announced their engagement at dinner. | 彼らは夕食の席で婚約を発表した。 | 家族
+The flight delay was announced over the speakers. | 便の遅れがスピーカーでアナウンスされた。 | 旅行
+The winner will be announced tomorrow. | 優勝者は明日発表される。 | イベント
+The government announced new safety measures. | 政府は新しい安全対策を発表した。 | 政治
+She announced that she was leaving the band. | 彼女はバンドを脱退すると発表した。 | 芸術
+The school announced that classes were canceled. | 学校は休校を知らせた。 | 教育
+He announced his retirement after twenty years. | 彼は二十年の現役生活を経て引退を表明した。 | スポーツ
+We will announce the results by email. | 結果はメールでお知らせします。 | ビジネス
+The weather service announced a storm warning. | 気象機関は暴風警報を出した。 | 天気
+
+@ argue
+My brother and I often argue about small things. | 兄と私はよく小さなことで言い合いをする。 | 家族
+She argued that the plan was too expensive. | 彼女はその計画は費用がかかりすぎると主張した。 | ビジネス
+There's no point arguing with him. | 彼と議論しても無駄だ。 | 日常会話
+The lawyer argued the case well. | 弁護士はその訴訟でうまく弁論した。 | 法律
+Some scientists argue that the data is incomplete. | データが不十分だと主張する科学者もいる。 | 科学
+They argued over who should pay the bill. | 彼らは誰が支払うかで言い争った。 | レストラン
+The author argues for simpler living. | 著者はもっと簡素な暮らしを提唱している。 | 文化
+Students learn to argue their opinions clearly. | 生徒は自分の意見を筋道立てて述べる練習をする。 | 教育
+Couples who argue fairly can grow closer. | 公平に言い合える夫婦はより仲良くなれる。 | 人生の教訓
+I'm not arguing; I'm just explaining. | 反論しているわけではなく、説明しているだけだ。 | 日常会話
+
+@ arrange
+I arranged a meeting with the client. | 取引先との会議を手配した。 | ビジネス
+She arranged the flowers in a vase. | 彼女は花瓶に花を生けた。 | 芸術
+Can you arrange a taxi to the airport? | 空港までのタクシーを手配してもらえますか？ | 旅行
+The books are arranged by author. | 本は著者別に並べられている。 | 教育
+We arranged to meet at the station. | 駅で会う約束をした。 | 日常会話
+The hotel arranged a tour for us. | ホテルが私たちのためにツアーを手配してくれた。 | 旅行
+He arranged the song for piano. | 彼はその曲をピアノ用に編曲した。 | 芸術
+Let's arrange the chairs in a circle. | 椅子を円形に並べよう。 | 教育
+My parents arranged a surprise party for me. | 両親が私のためにサプライズパーティーを用意してくれた。 | 家族
+The bank can arrange a payment plan. | 銀行は分割払いの計画を組んでくれる。 | 金融
+
+@ ask
+Can I ask you a question? | 質問してもいいですか？ | 日常会話
+She asked me to help her move. | 彼女は引っ越しを手伝ってほしいと頼んできた。 | 日常会話
+Don't be afraid to ask for help. | 助けを求めることを恐れないで。 | 励まし
+Let's ask the waiter for the bill. | ウェイターに会計をお願いしよう。 | レストラン
+He asked his boss for a raise. | 彼は上司に昇給を求めた。 | キャリア
+I'll ask for directions at the station. | 駅で道を尋ねてみるよ。 | 旅行
+The teacher asked us to be quiet. | 先生は私たちに静かにするよう言った。 | 教育
+They asked a lot of questions after the presentation. | 発表のあと、たくさんの質問が出た。 | ビジネス
+My grandmother always asks about my job. | 祖母はいつも私の仕事のことを尋ねる。 | 家族
+If you don't ask, the answer is always no. | 頼まなければ、答えはいつまでもノーのままだ。 | 人生の教訓
+
+@ assist
+The nurse assisted the doctor during surgery. | 看護師は手術中に医師を補助した。 | 医療
+How may I assist you today? | 本日はどのようなご用件でしょうか？ | ビジネス
+Volunteers assisted with the cleanup. | ボランティアが清掃を手伝った。 | 社会
+He assisted on the winning goal. | 彼は決勝ゴールのアシストをした。 | スポーツ
+This tool assists writers in checking grammar. | このツールは書き手の文法チェックを助ける。 | テクノロジー
+Staff will assist passengers with heavy bags. | 重い荷物のある乗客はスタッフがお手伝いします。 | 旅行
+She assisted her professor with his research. | 彼女は教授の研究を手伝った。 | 教育
+The government will assist families affected by the storm. | 政府は嵐の被害を受けた家庭を支援する。 | 政治
+Could you assist me with this form? | この用紙の記入を手伝っていただけますか？ | 一般的な使い方
+Guide dogs assist people who cannot see. | 盲導犬は目の見えない人を手助けする。 | 社会
+
+@ attend
+I can't attend the meeting tomorrow. | 明日の会議には出席できない。 | ビジネス
+More than five hundred people attended the concert. | 五百人以上がコンサートに来た。 | イベント
+She attends a school near her house. | 彼女は家の近くの学校に通っている。 | 教育
+We attended our friend's wedding last month. | 先月、友人の結婚式に出席した。 | 家族
+Please attend to the customer at the counter. | カウンターのお客様の対応をお願いします。 | 買い物
+He attended a training course on safety. | 彼は安全に関する研修を受けた。 | 安全
+Attending class regularly helps you learn. | 授業に欠かさず出ることが学びにつながる。 | 教育
+A doctor attended to the injured player. | 医師が負傷した選手の手当てをした。 | スポーツ
+I have some business to attend to. | 片付けなければならない用事がある。 | ビジネス
+Many world leaders attended the summit. | 多くの世界の指導者が首脳会議に出席した。 | 政治

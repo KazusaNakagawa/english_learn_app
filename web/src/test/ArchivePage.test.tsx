@@ -4,7 +4,7 @@ import { MemoryRouter } from 'react-router'
 import { IDBFactory } from 'fake-indexeddb'
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import ArchivePage from '@/pages/ArchivePage'
-import { SAMPLE_WORDS } from '@/data/sampleWords'
+import { SAMPLE_WORDS } from '@/test/fixtures/sampleWords'
 import { archiveWord, getArchivedWords, getTrashedWords, getWords } from '@/services/WordRepository'
 
 const [archived, active] = SAMPLE_WORDS
