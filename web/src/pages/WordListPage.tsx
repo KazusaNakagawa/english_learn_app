@@ -268,7 +268,7 @@ export default function WordListPage() {
 
       {/* Fixed above the tab bar, so undo stays visible after trashing a word far down the list */}
       {toast && (
-        <div className={cn('fixed inset-x-0 z-40 px-4 pointer-events-none', nowPlaying ? 'bottom-[9.5rem]' : 'bottom-20')}>
+        <div className="fixed inset-x-0 bottom-[calc(5rem+var(--now-playing-h,0px))] z-40 px-4 pointer-events-none">
           <div
             role="status"
             className="max-w-2xl mx-auto bg-neutral-800 text-white rounded-2xl pl-4 pr-2 py-1.5 flex items-center justify-between gap-2 shadow-lg pointer-events-auto"

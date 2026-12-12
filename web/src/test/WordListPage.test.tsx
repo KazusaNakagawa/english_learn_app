@@ -191,6 +191,18 @@ describe('WordListPage', () => {
         expect(screen.getByRole('button', { name: '全例文を再生' })).toBeInTheDocument()
       })
 
+      it('publishes its height while shown, so the notices above the tab bar clear it', async () => {
+        const height = () => document.documentElement.style.getPropertyValue('--now-playing-h')
+        await renderPage()
+        expect(height()).toBe('')
+
+        await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+        expect(height()).toMatch(/^\d+px$/)
+
+        await userEvent.click(within(bar()!).getByRole('button', { name: '停止' }))
+        expect(height()).toBe('')
+      })
+
       it('scrolls back to the word being read when tapped', async () => {
         const word = [...SAMPLE_WORDS].filter((w) => w.sentences.length > 0).sort(byWord)[0]
         await renderPage()

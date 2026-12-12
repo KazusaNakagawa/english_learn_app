@@ -1,6 +1,10 @@
+import { useLayoutEffect, useRef } from 'react'
 import { Square } from 'lucide-react'
 import { coverGradient } from '@/lib/coverArt'
 import type { Sentence, Word } from '@/types/word'
+
+/** The bar's height while it is shown; unset otherwise. Class names spell it out, as Tailwind needs literal strings. */
+export const NOW_PLAYING_HEIGHT_VAR = '--now-playing-h'
 
 export interface NowPlaying {
   word: Word
@@ -20,11 +24,32 @@ interface Props {
  * What play-all is reading, above the tab bar: the web counterpart of the iOS
  * MiniPlayerView. It follows each sentence as it starts. There is no pause:
  * a speech clip cannot resume where it stopped, so stop is the only control.
+ *
+ * While shown, it publishes its height as --now-playing-h on <html>. The other
+ * things fixed above the tab bar (the app notices, the zundamon avatar, the
+ * undo toast) add it to their offset, so none of them covers the stop button.
  */
 export function NowPlayingBar({ playing: { word, sentence, position }, onStop, onSelect }: Props) {
   const total = word.sentences.length
+  const ref = useRef<HTMLElement>(null)
+
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const root = document.documentElement
+    const publish = () => root.style.setProperty(NOW_PLAYING_HEIGHT_VAR, `${el.offsetHeight}px`)
+    publish()
+    // The height only changes with the text size, but a stale offset would put a notice back over the bar.
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(publish)
+    observer?.observe(el)
+    return () => {
+      observer?.disconnect()
+      root.style.removeProperty(NOW_PLAYING_HEIGHT_VAR)
+    }
+  }, [])
+
   return (
-    <section aria-label="再生中" className="fixed inset-x-0 bottom-16 z-30 px-2 pb-1.5">
+    <section ref={ref} aria-label="再生中" className="fixed inset-x-0 bottom-16 z-30 px-2 pb-1.5">
       <div
         className="relative max-w-2xl mx-auto rounded-lg overflow-hidden shadow-lg text-white"
         style={{ backgroundImage: `linear-gradient(rgb(0 0 0 / 0.18), rgb(0 0 0 / 0.18)), ${coverGradient(word.word)}` }}

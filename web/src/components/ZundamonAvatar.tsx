@@ -86,7 +86,7 @@ export function ZundamonAvatar() {
       data-testid="zundamon-avatar"
       data-speaking={speaking}
       data-mouth={open ? 'open' : 'closed'}
-      className="pointer-events-none fixed right-3 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-30 h-40 w-32 animate-in fade-in slide-in-from-bottom-4 duration-300 sm:h-52 sm:w-40"
+      className="pointer-events-none fixed right-3 bottom-[calc(4.5rem+env(safe-area-inset-bottom)+var(--now-playing-h,0px))] z-30 h-40 w-32 animate-in fade-in slide-in-from-bottom-4 duration-300 sm:h-52 sm:w-40"
     >
       <div className={speaking ? 'h-full w-full motion-safe:animate-[zunda-bob_0.6s_ease-in-out_infinite]' : 'h-full w-full'}>
         {/* Both images stay mounted, so switching the mouth never waits on a load. */}
