@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useParams, useNavigate } from 'react-router'
-import { ChevronLeft, Volume2, Loader2, Play, Square } from 'lucide-react'
+import { ChevronLeft, Volume2, Play, Square } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { cn } from '@/lib/utils'
@@ -158,9 +158,8 @@ export default function SentenceListPage() {
                   )}
                 >
                   {isPlaying
-                    ? <Loader2 size={14} className="animate-spin mr-1" />
-                    : <Volume2 size={14} className="mr-1" />}
-                  {lang === 'en' ? '英語' : '日本語'}
+                    ? <><Square size={14} className="mr-1" fill="currentColor" />停止</>
+                    : <><Volume2 size={14} className="mr-1" />{lang === 'en' ? '英語' : '日本語'}</>}
                 </Button>
               )
             })}
