@@ -1035,3 +1035,43 @@ describe('playTTS with stopTTS', () => {
   })
 })
 
+
+describe('fetchClip (#347)', () => {
+  const zundamon = { voice: 'zundamon' as const, speakerId: '3', endpoint: 'http://127.0.0.1:50021', apiKey: '', lang: 'ja' as const }
+  let fetchMock: ReturnType<typeof vi.fn>
+
+  beforeEach(() => {
+    fetchMock = vi.fn(async (url: string) => (url.includes('audio_query')
+      ? new Response('{}', { status: 200 })
+      : new Response(new Blob(['wav']), { status: 200 })))
+    vi.stubGlobal('fetch', fetchMock)
+  })
+
+  afterEach(() => vi.unstubAllGlobals())
+
+  it('returns the cached clip without asking the engine', async () => {
+    const cached = new Blob(['cached'])
+    cache.getCache.mockResolvedValue({ audio_data: cached })
+    const { fetchClip } = await import('@/services/AudioService')
+    await expect(fetchClip('こんにちは', zundamon)).resolves.toBe(cached)
+    expect(cache.makeCacheKey).toHaveBeenCalledWith('こんにちは', '3', 'http://127.0.0.1:50021')
+    expect(fetchMock).not.toHaveBeenCalled()
+  })
+
+  it('fetches a missing clip from VOICEVOX and caches it', async () => {
+    const { fetchClip } = await import('@/services/AudioService')
+    const blob = await fetchClip('こんにちは', zundamon)
+    expect(fetchMock).toHaveBeenCalledTimes(2)
+    await vi.waitFor(() => expect(cache.putCache).toHaveBeenCalledWith('key', 'こんにちは', '3', blob))
+  })
+
+  it('rejects for a voice that has no audio file, and says which voices have one', async () => {
+    const { fetchClip, producesClips } = await import('@/services/AudioService')
+    const browser = { voice: 'default' as const, lang: 'en' as const }
+    await expect(fetchClip('hello', browser)).rejects.toThrow()
+    expect(producesClips(browser)).toBe(false)
+    expect(producesClips(zundamon)).toBe(true)
+    // A remote engine needs its key.
+    expect(producesClips({ ...zundamon, endpoint: 'https://voicevox.example' })).toBe(false)
+  })
+})

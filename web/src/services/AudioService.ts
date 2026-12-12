@@ -8,7 +8,7 @@
  */
 
 import { getCache, putCache, makeCacheKey, evictCache } from './AudioCacheService'
-import { defaultEndpoint, isLocalEndpoint, normalizeEndpoint, voicevoxHeaders } from '@/lib/voicevox'
+import { defaultEndpoint, isLocalEndpoint, normalizeEndpoint, voicevoxHeaders, voicevoxUsable } from '@/lib/voicevox'
 import { reportMissingVoicevoxKey } from '@/lib/voicevoxNotice'
 import { pickEnVoice } from '@/lib/enVoice'
 import { wavEnvelope, type Envelope } from '@/lib/wavEnvelope'
@@ -270,6 +270,51 @@ export function stopTTS(): void {
 }
 
 // ---- Public API ----
+
+/**
+ * Whether this voice reads lang from an audio file (VOICEVOX or the local
+ * voice) rather than the browser's speech engine: only a file can be joined
+ * for play-all with the screen locked (#347).
+ */
+export function producesClips(options: PlayOptions): boolean {
+  const lang = options.lang ?? 'en'
+  if (isLocalVoiceChoice(options.voice, lang)) return isLocalVoiceAvailable()
+  const endpoint = options.endpoint === undefined ? defaultEndpoint() : normalizeEndpoint(options.endpoint)
+  return options.voice === 'zundamon' && voicevoxUsable({ endpoint, apiKey: options.apiKey ?? '' })
+}
+
+/**
+ * The clip playTTS would play, as a WAV blob, without playing it: from the
+ * cache, or else from the engine, then cached. It does not fall back to the
+ * browser voice, which has no file; a voice that does not producesClips, or an
+ * engine that fails, rejects.
+ */
+export async function fetchClip(text: string, options: PlayOptions, signal?: AbortSignal): Promise<Blob> {
+  const { voice, speakerId = '3', apiKey, lang = 'en' } = options
+  const base = options.endpoint === undefined ? defaultEndpoint() : normalizeEndpoint(options.endpoint)
+  let speaker: string
+  let cacheEndpoint: string
+  let fetchFromEngine: () => Promise<Blob>
+  if (isLocalVoiceChoice(voice, lang)) {
+    speaker = `kokoro:${KOKORO_VOICES[lang]}`
+    cacheEndpoint = KOKORO_CACHE_ENDPOINT
+    fetchFromEngine = () => fetchLocalVoice(text, lang, signal)
+  } else if (voice === 'zundamon' && voicevoxUsable({ endpoint: base, apiKey: apiKey ?? '' })) {
+    speaker = speakerId
+    cacheEndpoint = base
+    fetchFromEngine = () => fetchVoicevoxWav(base, text, speakerId, apiKey, signal ?? new AbortController().signal)
+  } else {
+    throw new Error(`fetchClip: the ${voice} voice has no audio file for ${lang}`)
+  }
+  const cacheKey = await makeCacheKey(text, speaker, cacheEndpoint).catch(() => null)
+  if (cacheKey) {
+    const hit = await getCache(cacheKey).catch(() => null)
+    if (hit) return hit.audio_data
+  }
+  const blob = await fetchFromEngine()
+  if (cacheKey) void storeInCache(cacheKey, text, speaker, blob)
+  return blob
+}
 
 /**
  * Play TTS audio. Tries cache → Kokoro or VOICEVOX → Web Speech API in order.
