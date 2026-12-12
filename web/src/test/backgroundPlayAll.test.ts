@@ -101,6 +101,7 @@ beforeEach(async () => {
   vi.stubGlobal('MediaMetadata', class { constructor(init: object) { Object.assign(this, init) } })
   Object.defineProperty(navigator, 'mediaSession', { value: mediaSession, configurable: true })
   handlers.clear()
+  vi.mocked(AudioService.playTTS).mockClear()
   vi.mocked(AudioService.fetchClip).mockReset().mockImplementation(async () => clip())
   const actual = await vi.importActual<typeof import('@/services/SettingsService')>('@/services/SettingsService')
   vi.mocked(SettingsService.loadSettings).mockReturnValue({
@@ -239,15 +240,39 @@ describe('play-all with the screen locked (#347)', () => {
     act(() => result.current.stop())
   })
 
-  it('ends the session when sentence after sentence cannot be fetched', async () => {
+  it('ends the session, and stops fetching ahead, when sentence after sentence cannot be fetched', async () => {
     vi.spyOn(console, 'warn').mockImplementation(() => {})
     vi.spyOn(console, 'error').mockImplementation(() => {})
-    vi.mocked(AudioService.fetchClip).mockRejectedValue(new Error('401'))
-    const many = [{ ...words[0], sentences: [1, 2, 3, 4].map((n) => ({ ...words[0].sentences[0], id: `x${n}`, english: `S${n}.` })) }]
+    const many = [{ ...words[0], sentences: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({ ...words[0].sentences[0], id: `x${n}`, english: `S${n}.` })) }]
+    // The first sentence plays; every later one fails, as a key revoked mid-session would.
+    vi.mocked(AudioService.fetchClip).mockImplementation(async (text) => {
+      if (text === 'S1.' || text === many[0].sentences[0].japanese) return clip()
+      throw new Error('401')
+    })
     const { result } = renderHook(() => usePlayAll(() => true))
     act(() => result.current.start(many))
+    await playingSentence()
+    act(() => el().finish())
     await waitFor(() => expect(result.current.session).toBeNull())
     expect(console.error).toHaveBeenCalled()
+    expect(AudioService.playTTS).not.toHaveBeenCalled()
+    const calls = vi.mocked(AudioService.fetchClip).mock.calls.length
+    await new Promise((r) => setTimeout(r, 20))
+    expect(vi.mocked(AudioService.fetchClip).mock.calls.length).toBe(calls)
+    expect(vi.mocked(AudioService.fetchClip).mock.calls.at(-1)?.[2]?.aborted).toBe(true)
+  })
+
+  it('plays the foreground way when the voice produces no file before any sentence plays', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => {})
+    // A local voice not running, or a 127.0.0.1 engine seen from a phone: every fetch fails.
+    vi.mocked(AudioService.fetchClip).mockRejectedValue(new Error('no-server'))
+    const { result } = renderHook(() => usePlayAll(() => true))
+    act(() => result.current.start(words))
+    await waitFor(() => expect(AudioService.playTTS).toHaveBeenCalled())
+    expect(vi.mocked(AudioService.playTTS).mock.calls[0][0]).toBe('I eat an apple.')
+    expect(result.current.current?.sentence.id).toBe('s1')
+    expect(mediaSession.metadata).toBeNull()
+    act(() => result.current.stop())
   })
 
   it('prepares again when the API key changes', async () => {

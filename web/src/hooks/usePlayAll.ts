@@ -105,13 +105,23 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
 
   async function run(queue: QueueItem[], start: number) {
     const runId = ++runRef.current
-    const isCancelled = () => runRef.current !== runId
     stopTTS()
     const settings = loadSettings()
     if (backgroundPlaybackUsable(settings)) { await runBackground(queue, start, runId, settings); return }
+    endBackground()
+    await runForeground(queue, start, runId, settings)
+  }
+
+  /** Ends the background path's state: its element, its preparer and the clips it is still fetching. */
+  function endBackground() {
     stopBackgroundAudio()
     disposePreparer()
     setBackground(false)
+  }
+
+  /** The run for the foreground path: a clip per reading, the interval waited on a timer. */
+  async function runForeground(queue: QueueItem[], start: number, runId: number, settings: AppSettings) {
+    const isCancelled = () => runRef.current !== runId
     let first = true
     for (let i = start; i < queue.length; i++) {
       if (isCancelled()) return
@@ -154,9 +164,11 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
     setBackground(true)
     let first = true
     let failedInARow = 0
+    // Whether this run has played a sentence: until then, failures may mean the voice is not reachable at all.
+    let played = false
     const fail = (err: unknown) => {
       console.error('[usePlayAll] background play-all failed:', err)
-      stopBackgroundAudio()
+      endBackground()
       update(null)
     }
     for (let i = start; i < queue.length; i++) {
@@ -180,11 +192,21 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
           console.warn(`[usePlayAll] skipping sentence ${i + 1}, which could not be prepared:`, err)
           continue
         }
+        // Nothing has played: the voice looked usable but is not (a local voice not running or still
+        // starting, a 127.0.0.1 engine seen from a phone). Read the session the foreground way
+        // instead, which falls back to the browser voice, rather than end it having read nothing.
+        if (!played) {
+          console.warn('[usePlayAll] the voice produced no audio file; playing in the foreground instead:', err)
+          endBackground()
+          await runForeground(queue, start, runId, settings)
+          return
+        }
         fail(err)
         return
       }
       if (isCancelled()) return
       if (isGone(item)) continue
+      played = true
       preparer.forgetBefore(i)
       playingRef.current = { runId, index: i, speechEndSec: joined.speechEndSec }
       // Ready before this one ends, so `ended` can switch to it at once.
@@ -200,7 +222,7 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
       }
     }
     if (!isCancelled()) {
-      stopBackgroundAudio()
+      endBackground()
       update(null)
     }
   }
@@ -231,9 +253,7 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
   function stop() {
     runRef.current += 1
     stopTTS()
-    stopBackgroundAudio()
-    disposePreparer()
-    setBackground(false)
+    endBackground()
     update(null)
   }
 
