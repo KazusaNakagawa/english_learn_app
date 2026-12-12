@@ -160,6 +160,18 @@ describe('SentenceListPage', () => {
       expect(screen.getByLabelText(`「${sentence.english}」の再生を停止`)).toBeInTheDocument()
     })
 
+    it('shows a stop label on the playing word button, inside its accessible name', async () => {
+      await renderPage()
+      holdNextPlay()
+
+      await userEvent.click(screen.getByRole('button', { name: '英語を聞く' }))
+
+      const stop = screen.getByRole('button', { name: `「${word.word}」の再生を停止` })
+      expect(stop).toHaveTextContent('停止')
+      expect(stop).not.toHaveTextContent('英語')
+      expect(stop.getAttribute('aria-label')).toContain(stop.textContent!.trim())
+    })
+
     it('keeps the new word playback active when the stopped call resolves late', async () => {
       await renderPage()
       const stale = holdNextPlay()
