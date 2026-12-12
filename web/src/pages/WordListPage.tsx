@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -8,10 +8,11 @@ import { Archive, Volume2, Loader2, Play, Square } from 'lucide-react'
 import { playTTS, stopTTS, type VoiceType } from '@/services/AudioService'
 import { resolveVoicevox } from '@/lib/voicevox'
 import { loadSettings } from '@/services/SettingsService'
-import { pauseBetweenSentences, playSentence, sentencesInListOrder } from '@/services/sentencePlayback'
+import { usePlayAll } from '@/hooks/usePlayAll'
 import { useWords } from '@/hooks/useWords'
 import { SwipeToDelete } from '@/components/SwipeToDelete'
-import { NowPlayingBar, type NowPlaying } from '@/components/NowPlayingBar'
+import { NowPlayingBar } from '@/components/NowPlayingBar'
+import { NowPlayingPlayer } from '@/components/NowPlayingPlayer'
 import { UNDO_TOAST_MS } from '@/lib/ui'
 import { archiveWord, returnToList, trashWord } from '@/services/WordRepository'
 import type { Word } from '@/types/word'
@@ -42,11 +43,6 @@ export default function WordListPage() {
   const [search, setSearch] = useState('')
   const [activeLetter, setActiveLetter] = useState('ALL')
   const [playingId, setPlayingId] = useState<string | null>(null) // `${id}-en` | `${id}-ja`
-  // Play-all (#326): the sentence being read and its word (#333), or null. Each run
-  // checks its own id, since a stopped playTTS can settle after the next run starts.
-  const [nowPlaying, setNowPlaying] = useState<NowPlaying | null>(null)
-  const playingAllWordId = nowPlaying?.word.id ?? null
-  const playAllRunRef = useRef(0)
   const cardRefs = useRef<Record<string, HTMLDivElement | null>>({})
 
   const wordsState = useWords()
@@ -67,74 +63,32 @@ export default function WordListPage() {
       activeLetter === 'ALL' || w.word.toUpperCase().startsWith(activeLetter)
     return matchesSearch && matchesLetter
   })
-  // What a play-all run checks before each sentence, so it follows the list as it is now.
+  // What play-all checks before each sentence, so it follows the list as it is now.
   const listedIdsRef = useRef<ReadonlySet<string>>(new Set())
   listedIdsRef.current = new Set(filtered.map((w) => w.id))
-  // Words removed during the current run, known before the list re-renders without them.
-  const skippedIdsRef = useRef<Set<string>>(new Set())
 
-  // Stop audio on unmount, and end a play-all run so it starts no next clip.
-  useEffect(() => {
-    return () => {
-      playAllRunRef.current += 1
-      stopTTS()
-    }
-  }, [])
+  // Play-all (#326): its queue and position (#335), and the sentence being read (#333).
+  const player = usePlayAll((id) => listedIdsRef.current.has(id))
+  const nowPlaying = player.current
+  const playingAllWordId = nowPlaying?.word.id ?? null
+  const [playerOpen, setPlayerOpen] = useState(false)
+  const closePlayer = useCallback(() => setPlayerOpen(false), [])
+  // The player closes with the session, so the next run starts with the bar only.
+  if (playerOpen && !player.session) setPlayerOpen(false)
+
+  // Stop audio on unmount; usePlayAll ends its run itself.
+  useEffect(() => () => stopTTS(), [])
 
   // Keep the word being read in view.
   useEffect(() => {
     if (playingAllWordId) cardRefs.current[playingAllWordId]?.scrollIntoView?.({ behavior: 'smooth', block: 'center' })
   }, [playingAllWordId])
 
-  function stopPlayAll() {
-    playAllRunRef.current += 1
-    stopTTS()
-    setNowPlaying(null)
-  }
-
-  function showPlayingWord() {
-    if (playingAllWordId) cardRefs.current[playingAllWordId]?.scrollIntoView?.({ behavior: 'smooth', block: 'center' })
-  }
-
   /** Reads every sentence of the listed words, in list order. The list is taken as it is now. */
-  async function playAll() {
-    if (playingAllWordId) { stopPlayAll(); return }
+  function playAll() {
+    if (player.session) { player.stop(); return }
     if (playingId) return
-    const runId = ++playAllRunRef.current
-    const isCancelled = () => playAllRunRef.current !== runId
-    skippedIdsRef.current = new Set()
-    const settings = loadSettings()
-    let first = true
-    for (const word of filtered) {
-      // A word that has left the list since the run began (removed, or hidden by
-      // the search or letter filter) is skipped, mid-sentence if it is being read.
-      const wordGone = () => skippedIdsRef.current.has(word.id) || !listedIdsRef.current.has(word.id)
-      const stopWord = () => isCancelled() || wordGone()
-      for (const [i, sentence] of sentencesInListOrder(word.sentences).entries()) {
-        if (isCancelled()) return
-        if (wordGone()) break
-        // Every sentence after the first waits the interval. A pause cut short by a
-        // removal ends at once, so the next word still waits one interval, not two.
-        if (!first) {
-          await pauseBetweenSentences(settings, stopWord)
-          if (isCancelled()) return
-          if (wordGone()) break
-        }
-        first = false
-        setNowPlaying({ word, sentence, position: i + 1 })
-        try {
-          await playSentence(sentence, settings, stopWord)
-        } catch (err) {
-          if (isCancelled()) return
-          if (wordGone()) break
-          console.error('[WordListPage] play-all failed:', err)
-          setNowPlaying(null)
-          return
-        }
-        if (wordGone()) break
-      }
-    }
-    if (!isCancelled()) setNowPlaying(null)
+    player.start(filtered)
   }
 
   async function play(id: string, text: string, lang: 'en' | 'ja', e: React.MouseEvent) {
@@ -171,8 +125,7 @@ export default function WordListPage() {
     }
     // Play-all moves on to the next listed word. Marked before the list re-renders,
     // so the stopped clip settling cannot start this word's next sentence.
-    skippedIdsRef.current.add(word.id)
-    if (playingAllWordId === word.id) stopTTS()
+    player.removeWord(word.id)
     const { act, done, failed } = REMOVALS[removal]
     try {
       await act(word.id)
@@ -252,7 +205,7 @@ export default function WordListPage() {
             size="sm"
             variant="ghost"
             disabled={!playingAllWordId && (!!playingId || !filtered.some((w) => w.sentences.length > 0))}
-            onClick={() => void playAll()}
+            onClick={playAll}
             aria-label={playingAllWordId ? '再生を停止' : '全例文を再生'}
             className={cn(
               'h-7 px-2 rounded-lg text-xs',
@@ -285,7 +238,32 @@ export default function WordListPage() {
         </div>
       )}
 
-      {nowPlaying && <NowPlayingBar playing={nowPlaying} onStop={stopPlayAll} onSelect={showPlayingWord} />}
+      {player.session && nowPlaying && (
+        <NowPlayingBar
+          playing={nowPlaying}
+          paused={player.session.paused}
+          onPause={player.pause}
+          onResume={player.resume}
+          onNext={player.next}
+          hasNext={player.hasNext}
+          onStop={player.stop}
+          onOpen={() => setPlayerOpen(true)}
+        />
+      )}
+      {playerOpen && player.session && (
+        <NowPlayingPlayer
+          session={player.session}
+          onPause={player.pause}
+          onResume={player.resume}
+          onNext={player.next}
+          onPrevious={player.previous}
+          hasNext={player.hasNext}
+          hasPrevious={player.hasPrevious}
+          onMoveTo={player.moveTo}
+          isGone={player.isGone}
+          onClose={closePlayer}
+        />
+      )}
 
       {/* Word list */}
       <main

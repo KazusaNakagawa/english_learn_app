@@ -15,10 +15,12 @@ vi.mock('@/services/AudioService', () => ({
 }))
 
 // No pause between clips (loadSettings clamps the stored interval), and each
-// sentence read as English twice, so play-all runs through quickly.
+// sentence read as English twice, so play-all runs through quickly. A test that
+// needs the pause sets interval.sec and puts it back.
+const interval = vi.hoisted(() => ({ sec: 0 }))
 vi.mock('@/services/SettingsService', async (importOriginal) => {
   const actual = await importOriginal<typeof import('@/services/SettingsService')>()
-  return { ...actual, loadSettings: () => ({ ...actual.loadSettings(), intervalSec: 0, playPattern: 'en-only' as const }) }
+  return { ...actual, loadSettings: () => ({ ...actual.loadSettings(), intervalSec: interval.sec, playPattern: 'en-only' as const }) }
 })
 
 // Short enough for waitFor, long enough to act on the notice before it goes.
@@ -203,17 +205,188 @@ describe('WordListPage', () => {
         expect(height()).toBe('')
       })
 
-      it('scrolls back to the word being read when tapped', async () => {
+      it('opens the full-screen player when tapped, without leaving the list', async () => {
         const word = [...SAMPLE_WORDS].filter((w) => w.sentences.length > 0).sort(byWord)[0]
         await renderPage()
         await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
-        const card = screen.getByRole('button', { name: `${word.word} — 例文一覧へ` })
-        const scroll = vi.spyOn(card, 'scrollIntoView')
 
-        await userEvent.click(within(bar()!).getByRole('button', { name: `再生中の「${word.word}」へ移動` }))
+        await userEvent.click(within(bar()!).getByRole('button', { name: 'プレイヤーを開く' }))
 
-        expect(scroll).toHaveBeenCalled()
+        const dialog = screen.getByRole('dialog', { name: 'プレイヤー' })
+        expect(dialog).toHaveTextContent(word.word)
+        expect(dialog).toHaveTextContent(sentencesInListOrder(word.sentences)[0].english)
         expect(mockNavigate).not.toHaveBeenCalled()
+      })
+    })
+
+    describe('moving through the queue (#335)', () => {
+      // Clips stay pending until settled; stopTTS settles them, as the real one does.
+      let pending: (() => void)[] = []
+      const withSentences = () => SAMPLE_WORDS.filter((w) => w.sentences.length > 0).sort(byWord)
+      const spoken = () => vi.mocked(AudioService.playTTS).mock.calls.map(([text]) => text)
+      const bar = () => screen.getByRole('region', { name: '再生中' })
+      const dialog = () => screen.queryByRole('dialog', { name: 'プレイヤー' })
+
+      beforeEach(() => {
+        vi.stubGlobal('indexedDB', new IDBFactory())
+        pending = []
+        vi.mocked(AudioService.playTTS).mockImplementation(() => new Promise((r) => { pending.push(() => r('webspeech')) }))
+        vi.mocked(AudioService.stopTTS).mockImplementation(() => { pending.splice(0).forEach((settle) => settle()) })
+      })
+
+      afterEach(() => {
+        vi.mocked(AudioService.stopTTS).mockReset()
+        vi.unstubAllGlobals()
+      })
+
+      async function startPlayAll() {
+        await renderPage()
+        await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+      }
+
+      async function openPlayer() {
+        await userEvent.click(within(bar()).getByRole('button', { name: 'プレイヤーを開く' }))
+        return dialog()!
+      }
+
+      it('pauses, and resumes by reading the sentence again from its start', async () => {
+        const [first] = sentencesInListOrder(withSentences()[0].sentences)
+        await startPlayAll()
+
+        await userEvent.click(within(bar()).getByRole('button', { name: '一時停止' }))
+        await new Promise((r) => setTimeout(r, 20))
+        expect(spoken()).toEqual([first.english]) // nothing more while paused
+        expect(bar()).toHaveTextContent(first.english)
+
+        await userEvent.click(within(bar()).getByRole('button', { name: '再開' }))
+        expect(spoken()).toEqual([first.english, first.english])
+        expect(within(bar()).getByRole('button', { name: '一時停止' })).toBeInTheDocument()
+      })
+
+      it('resumes on the next sentence when paused between two', async () => {
+        const word = withSentences()[0]
+        const [first, second] = sentencesInListOrder(word.sentences)
+        interval.sec = 0.3
+        try {
+          await startPlayAll()
+          pending.shift()!() // first.english, then the interval between its clips
+          await vi.waitFor(() => expect(pending).toHaveLength(1))
+          pending.shift()!() // its second clip ends: now waiting the interval before `second`
+
+          await userEvent.click(within(bar()).getByRole('button', { name: '一時停止' }))
+          await new Promise((r) => setTimeout(r, 350))
+          expect(spoken()).toEqual([first.english, first.english]) // nothing more while paused
+
+          await userEvent.click(within(bar()).getByRole('button', { name: '再開' }))
+          expect(spoken().at(-1)).toBe(second.english)
+          expect(bar()).toHaveTextContent(`2 / ${word.sentences.length}`)
+        } finally {
+          interval.sec = 0
+        }
+      })
+
+      it('keeps counting the current sentence while paused on a word a search has hidden', async () => {
+        const [a, b] = withSentences()
+        await startPlayAll()
+        await userEvent.click(within(bar()).getByRole('button', { name: '一時停止' }))
+
+        await userEvent.type(screen.getByPlaceholderText('単語・日本語訳・発音記号を検索…'), b.word)
+        const player = await openPlayer()
+
+        expect(player).toHaveTextContent(/全体 1 \/ \d+/)
+        await userEvent.click(within(player).getByRole('button', { name: 'キューを表示' }))
+        expect(within(player).getByRole('list', { name: `「${a.word}」の例文` })).toBeInTheDocument()
+      })
+
+      it('skips to the next sentence from the bar', async () => {
+        const word = withSentences().find((w) => w.sentences.length > 1)!
+        const [, second] = sentencesInListOrder(word.sentences)
+        await renderPage()
+        await userEvent.type(screen.getByPlaceholderText('単語・日本語訳・発音記号を検索…'), word.word)
+        await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+
+        await userEvent.click(within(bar()).getByRole('button', { name: '次の例文' }))
+
+        expect(spoken().at(-1)).toBe(second.english)
+        expect(bar()).toHaveTextContent(`2 / ${word.sentences.length}`)
+      })
+
+      it('goes back with previous, which is disabled at the start of the queue', async () => {
+        const [first] = sentencesInListOrder(withSentences()[0].sentences)
+        await startPlayAll()
+        const player = await openPlayer()
+        expect(within(player).getByRole('button', { name: '前の例文' })).toBeDisabled()
+
+        await userEvent.click(within(player).getByRole('button', { name: '次の例文' }))
+        await userEvent.click(within(player).getByRole('button', { name: '前の例文' }))
+
+        expect(spoken().at(-1)).toBe(first.english)
+        expect(within(player).getByRole('button', { name: '前の例文' })).toBeDisabled()
+      })
+
+      it('starts from the word picked in the queue', async () => {
+        const target = withSentences()[2]
+        await startPlayAll()
+        const player = await openPlayer()
+
+        await userEvent.click(within(player).getByRole('button', { name: 'キューを表示' }))
+        const queue = within(player).getByRole('list', { name: 'キュー' })
+        await userEvent.click(within(queue).getByRole('button', { name: new RegExp(`^${target.word}`) }))
+
+        expect(spoken().at(-1)).toBe(sentencesInListOrder(target.sentences)[0].english)
+        expect(bar()).toHaveTextContent(target.word)
+        expect(screen.getByRole('button', { name: `${target.word} — 例文一覧へ` })).toHaveAttribute('aria-current', 'true')
+      })
+
+      it('starts from the sentence picked among the current word\'s', async () => {
+        const word = withSentences()[0]
+        const third = sentencesInListOrder(word.sentences)[2]
+        expect(third).toBeDefined()
+        await startPlayAll()
+        const player = await openPlayer()
+
+        await userEvent.click(within(player).getByRole('button', { name: 'キューを表示' }))
+        const sentences = within(player).getByRole('list', { name: `「${word.word}」の例文` })
+        await userEvent.click(within(sentences).getByRole('button', { name: new RegExp(third.english.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')) }))
+
+        expect(spoken().at(-1)).toBe(third.english)
+        expect(bar()).toHaveTextContent(`3 / ${word.sentences.length}`)
+      })
+
+      it('closes with Escape and keeps playing', async () => {
+        await startPlayAll()
+        await openPlayer()
+        vi.mocked(AudioService.stopTTS).mockClear() // a run stops any clip before it starts
+
+        await userEvent.keyboard('{Escape}')
+
+        expect(dialog()).toBeNull()
+        expect(within(bar()).getByRole('button', { name: '一時停止' })).toBeInTheDocument()
+        expect(AudioService.stopTTS).not.toHaveBeenCalled()
+      })
+
+      it('closes when play-all reaches the end', async () => {
+        await startPlayAll()
+        await openPlayer()
+
+        vi.mocked(AudioService.playTTS).mockResolvedValue('webspeech')
+        pending.splice(0).forEach((settle) => settle())
+
+        await vi.waitFor(() => expect(dialog()).toBeNull())
+        expect(screen.queryByRole('region', { name: '再生中' })).toBeNull()
+      })
+
+      it('moves past a word removed while paused, and resumes on the next one', async () => {
+        const [a, b] = withSentences()
+        await startPlayAll()
+        await userEvent.click(within(bar()).getByRole('button', { name: '一時停止' }))
+
+        screen.getByLabelText(`${a.word} — 例文一覧へ`).focus()
+        await userEvent.keyboard('{Delete}')
+
+        await vi.waitFor(() => expect(bar()).toHaveTextContent(b.word))
+        await userEvent.click(within(bar()).getByRole('button', { name: '再開' }))
+        expect(spoken().at(-1)).toBe(sentencesInListOrder(b.sentences)[0].english)
       })
     })
 

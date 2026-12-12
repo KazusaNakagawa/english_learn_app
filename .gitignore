@@ -1,3 +1,7 @@
+# Editor swap files
+*.swp
+*.swo
+
 # macOS
 .aws
 .DS_Store

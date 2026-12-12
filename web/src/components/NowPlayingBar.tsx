@@ -1,35 +1,36 @@
 import { useLayoutEffect, useRef } from 'react'
-import { Square } from 'lucide-react'
+import { Pause, Play, SkipForward, Square } from 'lucide-react'
+import { CoverTile } from '@/components/CoverTile'
 import { coverGradient } from '@/lib/coverArt'
-import type { Sentence, Word } from '@/types/word'
+import type { QueueItem } from '@/hooks/usePlayAll'
 
 /** The bar's height while it is shown; unset otherwise. Class names spell it out, as Tailwind needs literal strings. */
 export const NOW_PLAYING_HEIGHT_VAR = '--now-playing-h'
 
-export interface NowPlaying {
-  word: Word
-  sentence: Sentence
-  /** 1-based position of the sentence among the word's, in the order they are read. */
-  position: number
-}
-
 interface Props {
-  playing: NowPlaying
+  playing: QueueItem
+  paused: boolean
+  onPause: () => void
+  onResume: () => void
+  onNext: () => void
+  hasNext: boolean
   onStop: () => void
-  /** Tapping the bar, outside the stop button. */
-  onSelect: () => void
+  /** Tapping the bar, outside its buttons: opens the full-screen player. */
+  onOpen: () => void
 }
 
 /**
  * What play-all is reading, above the tab bar: the web counterpart of the iOS
- * MiniPlayerView. It follows each sentence as it starts. There is no pause:
- * a speech clip cannot resume where it stopped, so stop is the only control.
+ * MiniPlayerView. It follows each sentence as it starts. Resume reads the
+ * sentence again from its start: a speech clip cannot resume where it stopped.
  *
  * While shown, it publishes its height as --now-playing-h on <html>. The other
  * things fixed above the tab bar (the app notices, the zundamon avatar, the
  * undo toast) add it to their offset, so none of them covers the stop button.
  */
-export function NowPlayingBar({ playing: { word, sentence, position }, onStop, onSelect }: Props) {
+const BUTTON = 'shrink-0 size-9 rounded-full flex items-center justify-center hover:bg-white/15 active:bg-white/25 disabled:opacity-40 disabled:pointer-events-none'
+
+export function NowPlayingBar({ playing: { word, sentence, position }, paused, onPause, onResume, onNext, hasNext, onStop, onOpen }: Props) {
   const total = word.sentences.length
   const ref = useRef<HTMLElement>(null)
 
@@ -57,17 +58,12 @@ export function NowPlayingBar({ playing: { word, sentence, position }, onStop, o
         <div className="flex items-center gap-2.5 pl-2 pr-1.5 py-2">
           <button
             type="button"
-            onClick={onSelect}
-            aria-label={`再生中の「${word.word}」へ移動`}
+            onClick={onOpen}
+            aria-label="プレイヤーを開く"
+            aria-haspopup="dialog"
             className="flex flex-1 min-w-0 items-center gap-2.5 text-left"
           >
-            <span
-              aria-hidden
-              className="shrink-0 size-[42px] rounded flex items-center justify-center text-lg font-bold ring-1 ring-white/25"
-              style={{ backgroundImage: coverGradient(word.word) }}
-            >
-              {(word.word[0] ?? '?').toUpperCase()}
-            </span>
+            <CoverTile word={word.word} className="size-[42px] rounded text-lg" />
             <span className="flex-1 min-w-0">
               <span className="flex items-baseline gap-2">
                 <span className="text-[13px] font-bold truncate">{word.word}</span>
@@ -79,11 +75,17 @@ export function NowPlayingBar({ playing: { word, sentence, position }, onStop, o
           </button>
           <button
             type="button"
-            onClick={onStop}
-            aria-label="停止"
-            className="shrink-0 size-10 rounded-full flex items-center justify-center hover:bg-white/15 active:bg-white/25"
+            onClick={paused ? onResume : onPause}
+            aria-label={paused ? '再開' : '一時停止'}
+            className={BUTTON}
           >
-            <Square size={18} fill="currentColor" />
+            {paused ? <Play size={20} fill="currentColor" /> : <Pause size={20} fill="currentColor" />}
+          </button>
+          <button type="button" onClick={onNext} disabled={!hasNext} aria-label="次の例文" className={BUTTON}>
+            <SkipForward size={20} fill="currentColor" />
+          </button>
+          <button type="button" onClick={onStop} aria-label="停止" className={BUTTON}>
+            <Square size={16} fill="currentColor" />
           </button>
         </div>
         {/* How far through the word's sentences play-all is, as the iOS progress line shows. */}
