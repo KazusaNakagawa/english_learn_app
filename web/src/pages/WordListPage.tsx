@@ -176,9 +176,10 @@ export default function WordListPage() {
           className="bg-white h-9 text-sm rounded-xl"
         />
 
-        {/* Letter filter */}
-        <div className="mt-2 -mx-4 overflow-x-auto scrollbar-hide">
-          <div className="flex gap-1.5 px-4 pb-1">
+        {/* Letter filter: a swipeable row on touch screens. A mouse cannot scroll
+            a row whose scrollbar is hidden, so with a fine pointer it wraps instead (#337). */}
+        <div className="mt-2 -mx-4 overflow-x-auto scrollbar-hide pointer-fine:overflow-visible">
+          <div className="flex gap-1.5 px-4 pb-1 pointer-fine:flex-wrap">
             {LETTERS.map((l) => (
               <button
                 key={l}
