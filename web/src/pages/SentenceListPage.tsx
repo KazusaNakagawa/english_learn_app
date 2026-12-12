@@ -8,6 +8,7 @@ import { playTTS, stopTTS, type VoiceType } from '@/services/AudioService'
 import { resolveVoicevox } from '@/lib/voicevox'
 import { loadSettings } from '@/services/SettingsService'
 import { useWord } from '@/hooks/useWords'
+import { useWakeLock } from '@/hooks/useWakeLock'
 import { groupByCategory, pauseBetweenSentences, playSentence } from '@/services/sentencePlayback'
 
 // ---- Page ----
@@ -35,6 +36,9 @@ export default function SentenceListPage() {
       stopTTS()
     }
   }, [])
+
+  // Keep the screen on through the sentence run, not for a single word (#346).
+  useWakeLock(playingId !== null && !playingId.startsWith('word-'))
 
   if (wordState.status === 'loading') return null
 

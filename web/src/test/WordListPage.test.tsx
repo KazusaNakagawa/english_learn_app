@@ -8,11 +8,16 @@ import { SAMPLE_WORDS } from '@/test/fixtures/sampleWords'
 import * as AudioService from '@/services/AudioService'
 import { getArchivedWords, getWords } from '@/services/WordRepository'
 import { sentencesInListOrder } from '@/services/sentencePlayback'
+import { useWakeLock } from '@/hooks/useWakeLock'
 
 vi.mock('@/services/AudioService', () => ({
   playTTS: vi.fn().mockResolvedValue('webspeech'),
   stopTTS: vi.fn(),
 }))
+
+vi.mock('@/hooks/useWakeLock', () => ({ useWakeLock: vi.fn() }))
+/** Whether the page currently asks to keep the screen on. */
+const screenKeptOn = () => vi.mocked(useWakeLock).mock.lastCall?.[0]
 
 // No pause between clips (loadSettings clamps the stored interval), and each
 // sentence read as English twice, so play-all runs through quickly. A test that
@@ -191,6 +196,23 @@ describe('WordListPage', () => {
         expect(AudioService.stopTTS).toHaveBeenCalled()
         expect(bar()).toBeNull()
         expect(screen.getByRole('button', { name: '全例文を再生' })).toBeInTheDocument()
+      })
+
+      it('keeps the screen on while playing, not while paused or stopped (#346)', async () => {
+        await renderPage()
+        expect(screenKeptOn()).toBe(false)
+
+        await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+        expect(screenKeptOn()).toBe(true)
+
+        await userEvent.click(within(bar()!).getByRole('button', { name: '一時停止' }))
+        expect(screenKeptOn()).toBe(false)
+
+        await userEvent.click(within(bar()!).getByRole('button', { name: '再開' }))
+        expect(screenKeptOn()).toBe(true)
+
+        await userEvent.click(within(bar()!).getByRole('button', { name: '停止' }))
+        expect(screenKeptOn()).toBe(false)
       })
 
       it('publishes its height while shown, so the notices above the tab bar clear it', async () => {
