@@ -108,6 +108,8 @@ brew install espeak-ng                              # 任意（macOS）。辞書
 
 `web/.env` で `VITE_ZUNDAMON_AVATAR=true` にすると、ずんだもんの声で読んでいる間、画面右下に立ち絵が出ます。初期状態では出ません。画像の置き方は [docs/web/zundamon-avatar.md](../docs/web/zundamon-avatar.md) を参照してください。
 
+`web/.env` で `VITE_DEV_TOOLS=true` にすると、設定画面に「Developer Tools」が出て、Phase 0 の検証ページ（`/poc`）を開けます。初期状態では出ません。この値を設定しないでビルドすると、検証ページはバンドルに含まれないので、デプロイ先には `VITE_DEV_TOOLS` を設定しないでください。
+
 ## テスト・ビルド
 
 ```bash

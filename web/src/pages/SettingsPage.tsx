@@ -706,19 +706,21 @@ export default function SettingsPage() {
           </GroupCard>
         </div>
 
-        {/* Developer Tools */}
-        <div>
-          <SectionLabel label="Developer Tools" />
-          <GroupCard>
-            <ListRow
-              icon={FlaskConical}
-              label="Phase 0 Validation"
-              sublabel="Web Speech API · IndexedDB · VOICEVOX CORS"
-              chevron
-              onClick={() => navigate('/poc')}
-            />
-          </GroupCard>
-        </div>
+        {/* Developer Tools: only when web/.env sets VITE_DEV_TOOLS=true (see App.tsx) */}
+        {import.meta.env.VITE_DEV_TOOLS === 'true' && (
+          <div>
+            <SectionLabel label="Developer Tools" />
+            <GroupCard>
+              <ListRow
+                icon={FlaskConical}
+                label="Phase 0 Validation"
+                sublabel="Web Speech API · IndexedDB · VOICEVOX CORS"
+                chevron
+                onClick={() => navigate('/poc')}
+              />
+            </GroupCard>
+          </div>
+        )}
 
         {/* 説明 */}
         <div>

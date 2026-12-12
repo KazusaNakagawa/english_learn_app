@@ -1,5 +1,5 @@
 import { act, render, screen } from '@testing-library/react'
-import { HashRouter } from 'react-router'
+import { HashRouter, MemoryRouter } from 'react-router'
 import { afterEach, describe, it, expect, vi } from 'vitest'
 import App from '@/App'
 import { setZundamonSpeech } from '@/lib/zundamonSpeech'
@@ -38,6 +38,34 @@ describe('App', () => {
       renderApp()
       act(() => setZundamonSpeech({ audio: null, envelope: null }))
       expect(screen.getByTestId('zundamon-avatar')).toBeInTheDocument()
+    })
+  })
+
+  // App reads VITE_DEV_TOOLS once at import, so each case imports a fresh copy.
+  describe('/poc route', () => {
+    afterEach(() => {
+      vi.unstubAllEnvs()
+      vi.doUnmock('@/pages/PocPage')
+      vi.resetModules()
+    })
+    const renderAt = async (flag: string) => {
+      vi.stubEnv('VITE_DEV_TOOLS', flag)
+      vi.resetModules()
+      // The real page probes Web Speech, which jsdom lacks; only the route is under test.
+      vi.doMock('@/pages/PocPage', () => ({ default: () => <h1>PoC page</h1> }))
+      const { default: FreshApp } = await import('@/App')
+      render(<MemoryRouter initialEntries={['/poc']}><FreshApp /></MemoryRouter>)
+    }
+
+    it('does not exist unless VITE_DEV_TOOLS is true', async () => {
+      await renderAt('')
+      await act(async () => {})
+      expect(screen.queryByText('PoC page')).toBeNull()
+    })
+
+    it('shows the PoC page when VITE_DEV_TOOLS is true', async () => {
+      await renderAt('true')
+      expect(await screen.findByText('PoC page')).toBeInTheDocument()
     })
   })
 })

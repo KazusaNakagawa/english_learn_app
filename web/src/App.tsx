@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react'
 import { Routes, Route } from 'react-router'
 import AppLayout from '@/components/layout/AppLayout'
 import WordListPage from '@/pages/WordListPage'
@@ -8,10 +9,17 @@ import EditPage from '@/pages/EditPage'
 import TrashPage from '@/pages/TrashPage'
 import SettingsPage from '@/pages/SettingsPage'
 import PronunciationPage from '@/pages/PronunciationPage'
-import PocPage from '@/pages/PocPage'
 import PromptPresetsPage from '@/pages/presets/PromptPresetsPage'
 import PresetEditPage from '@/pages/presets/PresetEditPage'
 import { PrivacyPolicyPage, TermsOfServicePage } from '@/pages/legal/LegalPage'
+
+// Developer Tools (/poc) are built only when web/.env sets VITE_DEV_TOOLS=true.
+// The comparison must stay written out here: Vite replaces the variable at build
+// time, so with the flag off the branch is dead code and Rollup drops the
+// import, and the deployed bundle has no PoC chunk at all.
+const PocPage = import.meta.env.VITE_DEV_TOOLS === 'true'
+  ? lazy(() => import('@/pages/PocPage'))
+  : null
 
 function App() {
   return (
@@ -31,7 +39,9 @@ function App() {
         <Route path="/settings/privacy" element={<PrivacyPolicyPage />} />
         <Route path="/settings/terms" element={<TermsOfServicePage />} />
       </Route>
-      <Route path="/poc" element={<PocPage />} />
+      {PocPage && (
+        <Route path="/poc" element={<Suspense fallback={null}><PocPage /></Suspense>} />
+      )}
     </Routes>
   )
 }
