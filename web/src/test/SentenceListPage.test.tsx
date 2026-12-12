@@ -5,11 +5,16 @@ import { describe, it, expect, vi, beforeEach } from 'vitest'
 import SentenceListPage from '@/pages/SentenceListPage'
 import { SAMPLE_WORDS } from '@/test/fixtures/sampleWords'
 import * as AudioService from '@/services/AudioService'
+import { useWakeLock } from '@/hooks/useWakeLock'
 
 vi.mock('@/services/AudioService', () => ({
   playTTS: vi.fn().mockResolvedValue('webspeech'),
   stopTTS: vi.fn(),
 }))
+
+vi.mock('@/hooks/useWakeLock', () => ({ useWakeLock: vi.fn() }))
+/** Whether the page currently asks to keep the screen on. */
+const screenKeptOn = () => vi.mocked(useWakeLock).mock.lastCall?.[0]
 
 vi.mock('@/services/SettingsService', () => ({
   loadSettings: () => ({
@@ -158,6 +163,29 @@ describe('SentenceListPage', () => {
 
       expect(AudioService.playTTS).toHaveBeenCalledTimes(2)
       expect(screen.getByLabelText(`「${sentence.english}」の再生を停止`)).toBeInTheDocument()
+    })
+
+    it('keeps the screen on through a sentence run, until it is stopped (#346)', async () => {
+      await renderPage()
+      holdNextPlay()
+      const sentence = word.sentences[0]
+      expect(screenKeptOn()).toBe(false)
+
+      await userEvent.click(screen.getByLabelText(`「${sentence.english}」を再生`))
+      expect(screenKeptOn()).toBe(true)
+
+      await userEvent.click(screen.getByLabelText(`「${sentence.english}」の再生を停止`))
+      expect(screenKeptOn()).toBe(false)
+    })
+
+    it('does not keep the screen on for a single word', async () => {
+      await renderPage()
+      holdNextPlay()
+
+      await userEvent.click(screen.getByRole('button', { name: '英語を聞く' }))
+
+      expect(screen.getByRole('button', { name: `「${word.word}」の再生を停止` })).toBeInTheDocument()
+      expect(screenKeptOn()).toBe(false)
     })
 
     it('shows a stop label on the playing word button, inside its accessible name', async () => {

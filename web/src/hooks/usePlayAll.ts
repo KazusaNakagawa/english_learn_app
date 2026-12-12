@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useWakeLock } from '@/hooks/useWakeLock'
 import { stopTTS } from '@/services/AudioService'
 import { loadSettings } from '@/services/SettingsService'
 import { pauseBetweenSentences, playSentence, sentencesInListOrder } from '@/services/sentencePlayback'
@@ -47,6 +48,9 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
 
   // End a run when the page goes, so it starts no next clip. The page stops the audio itself.
   useEffect(() => () => { runRef.current += 1 }, [])
+
+  // Hands-free listening: the screen must not auto-lock mid-session (#346). A pause lets it lock.
+  useWakeLock(session !== null && !session.paused)
 
   function update(next: PlayAllSession | null) {
     sessionRef.current = next
