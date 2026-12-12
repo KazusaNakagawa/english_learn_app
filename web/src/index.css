@@ -127,6 +127,14 @@
   --ios-grouped-bg: oklch(0.95 0 0);
 }
 
+/* iOS Safari zooms in on a focused field under 16px and never zooms back out,
+   leaving the page cut off (#342). Unlayered, so it beats text-sm and friends
+   in Tailwind's utilities layer; touch screens only, so desktop keeps its sizes.
+   Not maximum-scale on the viewport: that would also take pinch-zoom away. */
+@media (pointer: coarse) {
+  input, textarea, select { font-size: 16px; }
+}
+
 .scrollbar-hide { scrollbar-width: none; }
 .scrollbar-hide::-webkit-scrollbar { display: none; }
 
