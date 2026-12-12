@@ -25,6 +25,11 @@ export interface AppSettings {
   playPattern: 'bilingual' | 'en-only'
   intervalSec: number
   /**
+   * Play-all with the screen locked, on an iPhone home-screen install (#347).
+   * Experimental, and only with voices that produce audio files.
+   */
+  backgroundPlayback: boolean
+  /**
    * 2 once the voice defaults moved to the local voice. Settings saved before
    * that still hold the old defaults, which loadSettings moves over once.
    */
@@ -48,6 +53,7 @@ const DEFAULTS: AppSettings = {
   claudeModel: 'sonnet',
   playPattern: 'bilingual',
   intervalSec: 1.5,
+  backgroundPlayback: false,
   voiceDefaultsVersion: 2,
 }
 
@@ -117,7 +123,8 @@ export function loadSettings(): AppSettings {
       ? parsed.aiProvider
       : apiKeys.openAIKey ? 'openai' : 'claude-code'
     const claudeModel = parsed.claudeModel === 'haiku' || parsed.claudeModel === 'opus' ? parsed.claudeModel : 'sonnet'
-    return { ...DEFAULTS, ...parsed, intervalSec, voicevoxEndpoint, aiProvider, claudeModel, ...apiKeys }
+    const backgroundPlayback = parsed.backgroundPlayback === true
+    return { ...DEFAULTS, ...parsed, intervalSec, voicevoxEndpoint, aiProvider, claudeModel, backgroundPlayback, ...apiKeys }
   } catch {
     return { ...DEFAULTS, ...loadApiKeys() }
   }

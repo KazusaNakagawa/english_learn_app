@@ -6,6 +6,7 @@ import { getWordsForExport, mergeWords, replaceWords } from '@/services/WordRepo
 import { exportFileName, parseWordFile, serializeWords, WordFileError } from '@/services/WordTransfer'
 import type { Word } from '@/types/word'
 import { loadSettings, saveSettings, type AppSettings } from '@/services/SettingsService'
+import { backgroundPlaybackUsable } from '@/services/backgroundPlayback'
 import { activePreset, loadPresetState } from '@/services/PromptPresetService'
 import {
   ChevronRight, FlaskConical, Volume2,
@@ -183,8 +184,11 @@ function initFromSettings() {
     aiModel:   s.openAIModel,
     aiProvider: (s.aiProvider === 'openai' ? 'OpenAI' : 'Claude Code') as AiProvider,
     claudeModel: s.claudeModel as ClaudeModel,
+    background: s.backgroundPlayback,
   }
 }
+
+const BACKGROUND_OPTIONS = ['オフ', 'オン'] as const
 
 // Safari starts the download after click() returns, so the URL must outlive it.
 const DOWNLOAD_URL_LIFETIME_MS = 1000
@@ -308,6 +312,7 @@ export default function SettingsPage() {
   const localVoice = useLocalVoiceStatus(usesLocalVoice)
   const [pattern,   setPatternRaw]   = useState<Pattern>(init.pattern)
   const [interval,  setIntervalSRaw] = useState(init.interval)
+  const [background, setBackgroundRaw] = useState(init.background)
   const [vvStyle,   setVvStyleRaw]   = useState(init.vvStyle)
   const [vvKey,     setVvKeyRaw]     = useState(init.vvKey)
   const [vvEndpoint, setVvEndpointRaw] = useState(init.vvEndpoint)
@@ -330,6 +335,7 @@ export default function SettingsPage() {
   const setJaVoice   = (v: JaVoice) => { setJaVoiceRaw(v);   saveSettings({ jaVoice: JA_VOICE_RMAP[v] as AppSettings['jaVoice'] }) }
   const setPattern   = (v: Pattern) => { setPatternRaw(v);   saveSettings({ playPattern: PATTERN_RMAP[v] as AppSettings['playPattern'] }) }
   const setIntervalS = (v: number)  => { setIntervalSRaw(v); saveSettings({ intervalSec: v }) }
+  const setBackground = (v: boolean) => { setBackgroundRaw(v); saveSettings({ backgroundPlayback: v }) }
   const setVvStyle   = (v: string)  => { setVvStyleRaw(v);   saveSettings({ voicevoxStyle: v }) }
   // A result for the old endpoint or key must not show under the new one.
   const resetEndpointCheck = () => {
@@ -496,6 +502,28 @@ export default function SettingsPage() {
             <Row>
               <p className="text-xs text-muted-foreground">連続再生時の音声パターンを選択できます</p>
               <p className="text-xs text-muted-foreground mt-1">{patternDesc}</p>
+            </Row>
+            <Row>
+              <div className="flex items-center justify-between gap-3">
+                <span className="text-sm">画面ロック中も再生（試験的）</span>
+                <div className="w-28 shrink-0">
+                  <SegmentedControl
+                    options={BACKGROUND_OPTIONS} value={background ? 'オン' : 'オフ'}
+                    onChange={(v) => setBackground(v === 'オン')}
+                  />
+                </div>
+              </div>
+              <p className="text-xs text-muted-foreground mt-1">
+                iPhone のホーム画面から開いたとき、画面をロックしても単語一覧の連続再生を続け、ロック画面に例文と操作ボタンを出します。
+                読み上げる言語すべてがずんだもん（VOICEVOX）かローカル音声のときだけ働きます。
+              </p>
+              {background && !backgroundPlaybackUsable({ ...loadSettings(), backgroundPlayback: true }) && (
+                <InlineAlert
+                  type="warning"
+                  message={`いまの音声ではロック中に再生できません。${pattern === 'バイリンガル (EN+JA)' ? '英語と日本語' : '英語'}の音声をずんだもんかローカル音声にしてください`}
+                  className="mt-1.5"
+                />
+              )}
             </Row>
           </GroupCard>
         </div>
