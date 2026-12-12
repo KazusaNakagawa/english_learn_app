@@ -38,10 +38,20 @@ const REMOVALS = {
 
 type Removal = keyof typeof REMOVALS
 
+/** The categories of the words' sentences, most sentences first (#340). */
+function categoriesByCount(words: Word[]): { name: string; count: number }[] {
+  const counts = new Map<string, number>()
+  for (const w of words) for (const s of w.sentences) if (s.category) counts.set(s.category, (counts.get(s.category) ?? 0) + 1)
+  return [...counts]
+    .map(([name, count]) => ({ name, count }))
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'ja'))
+}
+
 export default function WordListPage() {
   const navigate = useNavigate()
   const [search, setSearch] = useState('')
   const [activeLetter, setActiveLetter] = useState('ALL')
+  const [activeCategory, setActiveCategory] = useState('') // '' = every category
   const [playingId, setPlayingId] = useState<string | null>(null) // `${id}-en` | `${id}-ja`
   const cardRefs = useRef<Record<string, HTMLDivElement | null>>({})
 
@@ -53,6 +63,13 @@ export default function WordListPage() {
   const [openSwipeId, setOpenSwipeId] = useState<string | null>(null)
   const words = (wordsState.status === 'ready' ? wordsState.data : []).filter((w) => !removedIds.has(w.id))
 
+  const categories = categoriesByCount(words)
+  // A category whose last word just left the list stays chosen, so the select keeps showing it.
+  if (activeCategory && !categories.some((c) => c.name === activeCategory)) categories.push({ name: activeCategory, count: 0 })
+  /** The sentences of a word that the list counts and play-all reads. */
+  const listedSentences = (w: Word) =>
+    activeCategory === '' ? w.sentences : w.sentences.filter((s) => s.category === activeCategory)
+
   const filtered = words.filter((w) => {
     const matchesSearch =
       search === '' ||
@@ -61,7 +78,8 @@ export default function WordListPage() {
       w.phonetic.includes(search)
     const matchesLetter =
       activeLetter === 'ALL' || w.word.toUpperCase().startsWith(activeLetter)
-    return matchesSearch && matchesLetter
+    const matchesCategory = activeCategory === '' || listedSentences(w).length > 0
+    return matchesSearch && matchesLetter && matchesCategory
   })
   // What play-all checks before each sentence, so it follows the list as it is now.
   const listedIdsRef = useRef<ReadonlySet<string>>(new Set())
@@ -88,7 +106,8 @@ export default function WordListPage() {
   function playAll() {
     if (player.session) { player.stop(); return }
     if (playingId) return
-    player.start(filtered)
+    // Within a category, only its sentences are read; the sentence list of a word still shows them all.
+    player.start(activeCategory === '' ? filtered : filtered.map((w) => ({ ...w, sentences: listedSentences(w) })))
   }
 
   async function play(id: string, text: string, lang: 'en' | 'ja', e: React.MouseEvent) {
@@ -168,13 +187,30 @@ export default function WordListPage() {
           </span>
         </div>
 
-        {/* Search */}
-        <Input
-          value={search}
-          onChange={(e) => setSearch(e.target.value)}
-          placeholder="単語・日本語訳・発音記号を検索…"
-          className="bg-white h-9 text-sm rounded-xl"
-        />
+        {/* Search, and the sentence category (#340). A native select: categories are
+            free text with a long tail, too many for a row of chips. */}
+        <div className="flex gap-2">
+          <Input
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder="単語・日本語訳・発音記号を検索…"
+            className="flex-1 min-w-0 bg-white h-9 text-sm rounded-xl"
+          />
+          <select
+            aria-label="カテゴリで絞り込む"
+            value={activeCategory}
+            onChange={(e) => setActiveCategory(e.target.value)}
+            className={cn(
+              'shrink-0 max-w-[40%] h-9 px-3 rounded-xl bg-white text-sm outline-none cursor-pointer truncate focus-visible:ring-2 focus-visible:ring-[var(--ios-blue)]',
+              activeCategory ? 'text-[var(--ios-blue)] font-medium' : 'text-muted-foreground',
+            )}
+          >
+            <option value="">すべてのカテゴリ</option>
+            {categories.map((c) => (
+              <option key={c.name} value={c.name}>{c.name}（{c.count}）</option>
+            ))}
+          </select>
+        </div>
 
         {/* Letter filter: a swipeable row on touch screens. A mouse cannot scroll
             a row whose scrollbar is hidden, so with a fine pointer it wraps instead (#337). */}
@@ -200,12 +236,12 @@ export default function WordListPage() {
         {/* Stats row, with play-all for the listed words */}
         <div className="flex items-center justify-between mt-2">
           <p className="text-xs text-muted-foreground">
-            {filtered.length} 単語 · {filtered.reduce((s, w) => s + w.sentences.length, 0)} 例文
+            {filtered.length} 単語 · {filtered.reduce((s, w) => s + listedSentences(w).length, 0)} 例文
           </p>
           <Button
             size="sm"
             variant="ghost"
-            disabled={!playingAllWordId && (!!playingId || !filtered.some((w) => w.sentences.length > 0))}
+            disabled={!playingAllWordId && (!!playingId || !filtered.some((w) => listedSentences(w).length > 0))}
             onClick={playAll}
             aria-label={playingAllWordId ? '再生を停止' : '全例文を再生'}
             className={cn(

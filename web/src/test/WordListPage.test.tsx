@@ -2,7 +2,7 @@ import { fireEvent, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router'
 import { IDBFactory } from 'fake-indexeddb'
-import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
+import { describe, it, expect, vi, beforeEach, afterEach, onTestFinished } from 'vitest'
 import WordListPage from '@/pages/WordListPage'
 import { SAMPLE_WORDS } from '@/test/fixtures/sampleWords'
 import * as AudioService from '@/services/AudioService'
@@ -437,6 +437,92 @@ describe('WordListPage', () => {
         const listed = withSentences().filter((w) => w.word.toLowerCase().includes(q) || w.meaning.includes(a.word) || w.phonetic.includes(a.word))
         expect(spoken()).toEqual(listed.flatMap((w) => sentencesInListOrder(w.sentences)).flatMap((s) => [s.english, s.english]))
       })
+    })
+  })
+
+  describe('filtering by sentence category (#340)', () => {
+    const categorySelect = () => screen.getByRole('combobox', { name: 'カテゴリで絞り込む' })
+    const listedWords = () =>
+      screen.queryAllByRole('button', { name: / — 例文一覧へ$/ }).map((el) => el.getAttribute('aria-label')!.replace(' — 例文一覧へ', ''))
+    const withCategory = (category: string) =>
+      SAMPLE_WORDS.filter((w) => w.sentences.some((s) => s.category === category)).map((w) => w.word).sort()
+
+    beforeEach(() => {
+      vi.mocked(AudioService.playTTS).mockReset().mockResolvedValue('webspeech')
+    })
+
+    it('offers every category in the data, most sentences first, after "all"', async () => {
+      await renderPage()
+      const options = within(categorySelect()).getAllByRole('option').map((o) => o.getAttribute('value'))
+      const categories = new Set(SAMPLE_WORDS.flatMap((w) => w.sentences.map((s) => s.category)))
+      expect(options[0]).toBe('')
+      expect(new Set(options.slice(1))).toEqual(categories)
+      expect(options[1]).toBe('一般的な使い方') // 3 sentences, the most in the sample
+      expect(categorySelect()).toHaveValue('')
+    })
+
+    it('lists only words with a sentence in the chosen category, and "all" brings the rest back', async () => {
+      await renderPage()
+      await userEvent.selectOptions(categorySelect(), 'アドバイス')
+      expect(listedWords().sort()).toEqual(withCategory('アドバイス'))
+      expect(listedWords().length).toBeLessThan(SAMPLE_WORDS.length)
+
+      await userEvent.selectOptions(categorySelect(), '')
+      expect(listedWords()).toHaveLength(SAMPLE_WORDS.length)
+    })
+
+    it('counts only the sentences in the chosen category', async () => {
+      await renderPage()
+      await userEvent.selectOptions(categorySelect(), '目標・達成') // two sentences of one word
+      expect(screen.getByText('1 単語 · 2 例文')).toBeInTheDocument()
+    })
+
+    it('combines with the letter filter and the search box', async () => {
+      await renderPage()
+      await userEvent.selectOptions(categorySelect(), 'アドバイス') // perspective, opportunity
+      await userEvent.click(screen.getByRole('button', { name: 'P' }))
+      expect(listedWords()).toEqual(['perspective'])
+
+      await userEvent.click(screen.getByRole('button', { name: 'ALL' }))
+      await userEvent.type(screen.getByPlaceholderText(/検索/), 'opp')
+      expect(listedWords()).toEqual(['opportunity'])
+
+      await userEvent.click(screen.getByRole('button', { name: 'P' }))
+      expect(listedWords()).toEqual([])
+      expect(screen.getByText('該当する単語がありません')).toBeInTheDocument()
+    })
+
+    it('plays only the sentences in the chosen category', async () => {
+      await renderPage()
+      await userEvent.selectOptions(categorySelect(), 'アドバイス')
+      const expected = SAMPLE_WORDS
+        .filter((w) => withCategory('アドバイス').includes(w.word))
+        .sort((a, b) => a.word.localeCompare(b.word))
+        .flatMap((w) => sentencesInListOrder(w.sentences).filter((s) => s.category === 'アドバイス'))
+        .flatMap((s) => [s.english, s.english])
+      expect(expected).toHaveLength(4)
+
+      await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+
+      await vi.waitFor(() => expect(screen.getByRole('button', { name: '全例文を再生' })).toBeInTheDocument())
+      expect(vi.mocked(AudioService.playTTS).mock.calls.map(([text]) => text)).toEqual(expected)
+    })
+
+    it('keeps the chosen category selectable after its last word leaves the list', async () => {
+      // A database of its own, so the trashed word does not leak into later tests.
+      vi.stubGlobal('indexedDB', new IDBFactory())
+      onTestFinished(() => { vi.unstubAllGlobals() })
+      await renderPage()
+      await userEvent.selectOptions(categorySelect(), 'スポーツ') // rarity only
+      expect(listedWords()).toEqual(['rarity'])
+
+      screen.getByRole('button', { name: 'rarity — 例文一覧へ' }).focus()
+      await userEvent.keyboard('{Delete}')
+
+      await screen.findByText('該当する単語がありません')
+      expect(categorySelect()).toHaveValue('スポーツ')
+      await userEvent.selectOptions(categorySelect(), '')
+      expect(listedWords()).toHaveLength(SAMPLE_WORDS.length - 1)
     })
   })
 
