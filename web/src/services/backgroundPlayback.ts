@@ -49,8 +49,9 @@ export function backgroundPlaybackUsable(settings: AppSettings): boolean {
 
 /** The settings a prepared sentence depends on; a change means preparing again. */
 export function preparationKey(settings: AppSettings): string {
-  const { endpoint } = resolveVoicevox(settings)
-  return JSON.stringify([settings.enVoice, settings.jaVoice, settings.voicevoxStyle, endpoint, settings.playPattern, settings.intervalSec])
+  // The key too: a resume after fixing a wrong key must fetch with the new one.
+  const { endpoint, apiKey } = resolveVoicevox(settings)
+  return JSON.stringify([settings.enVoice, settings.jaVoice, settings.voicevoxStyle, endpoint, apiKey, settings.playPattern, settings.intervalSec])
 }
 
 /**
@@ -145,7 +146,11 @@ let silenceUrl: string | null = null
 let clipUrl: string | null = null
 /** Settles the clip playing now, as if it ended. */
 let settleCurrent: (() => void) | null = null
-/** Set while this module pauses the element itself, so that pause is not taken for an interruption. */
+/**
+ * Set while this module pauses the element itself, so that pause is not taken
+ * for an interruption. It is cleared by the next play, which can come before
+ * the `pause` event of the stop: the event is dispatched as a task.
+ */
 let pausingOnPurpose = false
 let onInterrupted: (() => void) | null = null
 
@@ -154,8 +159,11 @@ function audio(): HTMLAudioElement {
   const el = new Audio()
   el.preload = 'auto'
   // A phone call, Siri or headphones coming out pause the element without us.
+  // The event arrives as a task, after anything this module did in between:
+  // an element playing again by then (a play after a stop, or a play after a
+  // src change, which WebKit reports as a pause) was not interrupted.
   el.addEventListener('pause', () => {
-    if (!pausingOnPurpose && !el.ended) onInterrupted?.()
+    if (!pausingOnPurpose && el.paused && !el.ended) onInterrupted?.()
   })
   element = el
   return el

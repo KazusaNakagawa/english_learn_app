@@ -19,10 +19,18 @@ import * as AudioService from '@/services/AudioService'
 import * as SettingsService from '@/services/SettingsService'
 import { usePlayAll } from '@/hooks/usePlayAll'
 
-/** The one element the background path plays on. */
+/**
+ * The one element the background path plays on. As in a browser, `pause` is
+ * dispatched as a task, and a src change on a playing element pauses it first.
+ */
 class FakeAudio extends EventTarget {
   static instances: FakeAudio[] = []
-  src = ''
+  private source = ''
+  get src() { return this.source }
+  set src(value: string) {
+    this.source = value
+    if (!this.paused) { this.paused = true; this.queuePause() }
+  }
   loop = false
   preload = ''
   currentTime = 0
@@ -40,8 +48,11 @@ class FakeAudio extends EventTarget {
   pause = vi.fn(() => {
     if (this.paused) return
     this.paused = true
-    this.dispatchEvent(new Event('pause'))
+    this.queuePause()
   })
+  private queuePause() {
+    setTimeout(() => this.dispatchEvent(new Event('pause')))
+  }
   /** The clip reaching its end, as the element reports it. */
   finish() {
     this.ended = true
@@ -102,6 +113,7 @@ beforeEach(async () => {
 
 afterEach(() => {
   vi.unstubAllGlobals()
+  vi.restoreAllMocks()
 })
 
 /** The element's current clip, once it is a sentence rather than the silence it holds with. */
@@ -165,9 +177,83 @@ describe('play-all with the screen locked (#347)', () => {
     await playingSentence()
     el().currentTime = 0.5
     act(() => el().pause()) // a phone call
-    expect(result.current.session?.paused).toBe(true)
+    await waitFor(() => expect(result.current.session?.paused).toBe(true))
     expect(result.current.current?.sentence.id).toBe('s1')
     act(() => result.current.stop())
+  })
+
+  it('moves on to the next word when the word being read is deleted', async () => {
+    const { result } = renderHook(() => usePlayAll(() => true))
+    act(() => result.current.start(words))
+    await playingSentence()
+    el().currentTime = 0.5
+    act(() => result.current.removeWord('w1'))
+    await waitFor(() => expect(result.current.current?.sentence.id).toBe('s3'))
+    await playingSentence()
+    // The stop's pause event, dispatched after the next sentence started, is not an interruption.
+    await new Promise((r) => setTimeout(r, 10))
+    expect(result.current.session?.paused).toBe(false)
+    act(() => result.current.stop())
+  })
+
+  it('skips on the lock screen without pausing, though the src change reports a pause', async () => {
+    const { result } = renderHook(() => usePlayAll(() => true))
+    act(() => result.current.start(words))
+    await playingSentence()
+    act(() => handlers.get('nexttrack')!())
+    await waitFor(() => expect(result.current.current?.sentence.id).toBe('s2'))
+    await playingSentence()
+    await new Promise((r) => setTimeout(r, 10))
+    expect(result.current.session?.paused).toBe(false)
+    act(() => result.current.stop())
+  })
+
+  it('cuts a word hidden by the filter mid-sentence', async () => {
+    const { result, rerender } = renderHook(({ hidden }) => usePlayAll((id) => id !== hidden), {
+      initialProps: { hidden: '' },
+    })
+    act(() => result.current.start(words))
+    await playingSentence()
+    el().currentTime = 0.5
+    rerender({ hidden: 'w1' })
+    // Without the sentence finishing.
+    await waitFor(() => expect(result.current.current?.sentence.id).toBe('s3'))
+    expect(result.current.session?.paused).toBe(false)
+    act(() => result.current.stop())
+  })
+
+  it('skips a sentence whose clip cannot be fetched', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => {})
+    vi.mocked(AudioService.fetchClip).mockImplementation(async (text) => {
+      if (text === 'Apples are red.') throw new Error('unsupported-text')
+      return clip()
+    })
+    const { result } = renderHook(() => usePlayAll(() => true))
+    act(() => result.current.start(words))
+    await playingSentence()
+    expect(result.current.current?.sentence.id).toBe('s1')
+    act(() => el().finish())
+    el().loop = true
+    await playingSentence()
+    expect(result.current.current?.sentence.id).toBe('s3')
+    act(() => result.current.stop())
+  })
+
+  it('ends the session when sentence after sentence cannot be fetched', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => {})
+    vi.spyOn(console, 'error').mockImplementation(() => {})
+    vi.mocked(AudioService.fetchClip).mockRejectedValue(new Error('401'))
+    const many = [{ ...words[0], sentences: [1, 2, 3, 4].map((n) => ({ ...words[0].sentences[0], id: `x${n}`, english: `S${n}.` })) }]
+    const { result } = renderHook(() => usePlayAll(() => true))
+    act(() => result.current.start(many))
+    await waitFor(() => expect(result.current.session).toBeNull())
+    expect(console.error).toHaveBeenCalled()
+  })
+
+  it('prepares again when the API key changes', async () => {
+    const { preparationKey } = await import('@/services/backgroundPlayback')
+    const settings = { ...SettingsService.loadSettings(), voicevoxApiKeyOrigin: 'http://127.0.0.1:50021' }
+    expect(preparationKey({ ...settings, voicevoxApiKey: 'old' })).not.toBe(preparationKey({ ...settings, voicevoxApiKey: 'new' }))
   })
 
   it('plays the foreground way when the setting is off', async () => {

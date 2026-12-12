@@ -9,6 +9,9 @@ import { loadSettings, type AppSettings } from '@/services/SettingsService'
 import { pauseBetweenSentences, playSentence, sentencesInListOrder } from '@/services/sentencePlayback'
 import type { Sentence, Word } from '@/types/word'
 
+/** Sentences in a row the background path may skip for failing to prepare, before it ends the session. */
+const MAX_FAILED_IN_A_ROW = 3
+
 /** One sentence of the play-all queue. */
 export interface QueueItem {
   word: Word
@@ -57,6 +60,8 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
   const preparerRef = useRef<{ queue: QueueItem[]; preparer: SentencePreparer } | null>(null)
   const playingRef = useRef<{ runId: number; index: number; speechEndSec: number } | null>(null)
   const [background, setBackground] = useState(false)
+  // The item whose background audio was cut for leaving the list, so it is cut once.
+  const cutRef = useRef<QueueItem | null>(null)
 
   // End a run when the page goes, so it starts no next clip. The page stops TTS itself;
   // the background element is this hook's.
@@ -148,6 +153,7 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
     const preparer = preparerFor(queue, settings, start)
     setBackground(true)
     let first = true
+    let failedInARow = 0
     const fail = (err: unknown) => {
       console.error('[usePlayAll] background play-all failed:', err)
       stopBackgroundAudio()
@@ -163,9 +169,17 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
       let joined
       try {
         joined = await preparer.prepare(i)
+        failedInARow = 0
       } catch (err) {
         if (isCancelled()) return
         if (isGone(item)) continue
+        // A sentence that cannot be fetched is skipped, so one bad clip does not end the session
+        // (the foreground path reads it with the browser voice, which cannot play here).
+        // Several in a row mean the voice itself is failing.
+        if (++failedInARow < MAX_FAILED_IN_A_ROW) {
+          console.warn(`[usePlayAll] skipping sentence ${i + 1}, which could not be prepared:`, err)
+          continue
+        }
         fail(err)
         return
       }
@@ -190,6 +204,19 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
       update(null)
     }
   }
+
+  // A word hidden by the search or letter filter while it is read: cut its audio, as
+  // removeWord does for a deletion, so the run moves on rather than reading it to the end.
+  // The foreground path checks isGone between clips itself. The latest session is read,
+  // as the run may have moved past the word before this render.
+  useEffect(() => {
+    const s = sessionRef.current
+    if (!background || !s || s.paused) return
+    const item = s.queue[s.index]
+    if (cutRef.current === item || !isGone(item)) return
+    cutRef.current = item
+    stopBackgroundAudio()
+  })
 
   /** Reads every sentence of the given words, in order. The words are taken as they are now. */
   function start(words: Word[]) {
@@ -242,7 +269,7 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
     removedRef.current.add(wordId)
     const s = sessionRef.current
     if (!s || s.queue[s.index].word.id !== wordId) return
-    if (!s.paused) { stopTTS(); stopBackgroundAudio(); return }
+    if (!s.paused) { cutRef.current = s.queue[s.index]; stopTTS(); stopBackgroundAudio(); return }
     // Paused on the word: point at the next listed sentence, so the bar does not show a word that is gone.
     const next = findListed(s.queue, s.index + 1, 1)
     update(next < 0 ? null : { ...s, index: next })
