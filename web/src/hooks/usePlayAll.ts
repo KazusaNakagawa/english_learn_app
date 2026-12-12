@@ -37,6 +37,9 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
   const [session, setSession] = useState<PlayAllSession | null>(null)
   const sessionRef = useRef<PlayAllSession | null>(null)
   const runRef = useRef(0)
+  // The sentence a run is waiting the interval for, before it becomes the session's index.
+  // A pause in that wait resumes there, not on the sentence already read.
+  const waitingRef = useRef<{ runId: number; index: number } | null>(null)
   // Words removed during the session, known before the list re-renders without them.
   const removedRef = useRef<Set<string>>(new Set())
   const isListedRef = useRef(isListed)
@@ -72,8 +75,10 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
       // Every sentence after the first waits the interval. A pause cut short by a
       // removal ends at once, so the next word still waits one interval, not two.
       if (!first) {
+        waitingRef.current = { runId, index: i }
         await pauseBetweenSentences(settings, stopItem)
         if (isCancelled()) return
+        waitingRef.current = null
         if (isGone(item)) continue
       }
       first = false
@@ -110,9 +115,11 @@ export function usePlayAll(isListed: (wordId: string) => boolean) {
   function pause() {
     const s = sessionRef.current
     if (!s || s.paused) return
+    // Paused between two sentences: resume reads the next one, as the one shown has been read.
+    const waiting = waitingRef.current?.runId === runRef.current ? findListed(s.queue, waitingRef.current.index, 1) : -1
     runRef.current += 1
     stopTTS()
-    update({ ...s, paused: true })
+    update({ ...s, index: waiting >= 0 ? waiting : s.index, paused: true })
   }
 
   function resume() {

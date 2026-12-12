@@ -54,7 +54,8 @@ export function NowPlayingPlayer({ session, onPause, onResume, onNext, onPreviou
   onCloseRef.current = onClose
   const currentRowRef = useRef<HTMLLIElement>(null)
   const groups = useMemo(() => wordsInQueue(queue), [queue])
-  const listed = queue.filter((item) => !isGone(item))
+  // The current item counts while paused on a word a search has since hidden, so the count never reads 0.
+  const listed = queue.filter((item, i) => i === index || !isGone(item))
   const overall = listed.indexOf(queue[index]) + 1
 
   // A modal: focus moves in, the page behind stops scrolling, and focus goes back where it was.
@@ -130,8 +131,8 @@ export function NowPlayingPlayer({ session, onPause, onResume, onNext, onPreviou
           <ol aria-label="キュー" className="flex-1 min-h-0 overflow-y-auto -mx-2 my-3 space-y-0.5">
             {groups.map(({ first, items }) => {
               const w = items[0].word
-              if (isGone(items[0])) return null
               const isCurrent = w.id === word.id
+              if (!isCurrent && isGone(items[0])) return null
               return (
                 <li key={w.id} ref={isCurrent ? currentRowRef : undefined}>
                   {isCurrent ? (

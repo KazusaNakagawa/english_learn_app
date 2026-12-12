@@ -15,10 +15,12 @@ vi.mock('@/services/AudioService', () => ({
 }))
 
 // No pause between clips (loadSettings clamps the stored interval), and each
-// sentence read as English twice, so play-all runs through quickly.
+// sentence read as English twice, so play-all runs through quickly. A test that
+// needs the pause sets interval.sec and puts it back.
+const interval = vi.hoisted(() => ({ sec: 0 }))
 vi.mock('@/services/SettingsService', async (importOriginal) => {
   const actual = await importOriginal<typeof import('@/services/SettingsService')>()
-  return { ...actual, loadSettings: () => ({ ...actual.loadSettings(), intervalSec: 0, playPattern: 'en-only' as const }) }
+  return { ...actual, loadSettings: () => ({ ...actual.loadSettings(), intervalSec: interval.sec, playPattern: 'en-only' as const }) }
 })
 
 // Short enough for waitFor, long enough to act on the notice before it goes.
@@ -259,6 +261,41 @@ describe('WordListPage', () => {
         await userEvent.click(within(bar()).getByRole('button', { name: '再開' }))
         expect(spoken()).toEqual([first.english, first.english])
         expect(within(bar()).getByRole('button', { name: '一時停止' })).toBeInTheDocument()
+      })
+
+      it('resumes on the next sentence when paused between two', async () => {
+        const word = withSentences()[0]
+        const [first, second] = sentencesInListOrder(word.sentences)
+        interval.sec = 0.3
+        try {
+          await startPlayAll()
+          pending.shift()!() // first.english, then the interval between its clips
+          await vi.waitFor(() => expect(pending).toHaveLength(1))
+          pending.shift()!() // its second clip ends: now waiting the interval before `second`
+
+          await userEvent.click(within(bar()).getByRole('button', { name: '一時停止' }))
+          await new Promise((r) => setTimeout(r, 350))
+          expect(spoken()).toEqual([first.english, first.english]) // nothing more while paused
+
+          await userEvent.click(within(bar()).getByRole('button', { name: '再開' }))
+          expect(spoken().at(-1)).toBe(second.english)
+          expect(bar()).toHaveTextContent(`2 / ${word.sentences.length}`)
+        } finally {
+          interval.sec = 0
+        }
+      })
+
+      it('keeps counting the current sentence while paused on a word a search has hidden', async () => {
+        const [a, b] = withSentences()
+        await startPlayAll()
+        await userEvent.click(within(bar()).getByRole('button', { name: '一時停止' }))
+
+        await userEvent.type(screen.getByPlaceholderText('単語・日本語訳・発音記号を検索…'), b.word)
+        const player = await openPlayer()
+
+        expect(player).toHaveTextContent(/全体 1 \/ \d+/)
+        await userEvent.click(within(player).getByRole('button', { name: 'キューを表示' }))
+        expect(within(player).getByRole('list', { name: `「${a.word}」の例文` })).toBeInTheDocument()
       })
 
       it('skips to the next sentence from the bar', async () => {
