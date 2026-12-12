@@ -46,6 +46,8 @@ interface ImportMetaEnv {
   readonly VITE_VOICEVOX_API_KEY_POC: string
   /** 'true' shows the zundamon avatar; anything else, or unset, keeps it off. */
   readonly VITE_ZUNDAMON_AVATAR?: string
+  /** 'true' builds Settings > Developer Tools and /poc; anything else leaves them out. */
+  readonly VITE_DEV_TOOLS?: string
 }
 
 interface ImportMeta {

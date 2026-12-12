@@ -471,4 +471,20 @@ describe('SettingsPage', () => {
       expect(screen.getByRole('button', { name: '男性' })).toBeEnabled()
     })
   })
+
+  describe('Developer Tools', () => {
+    afterEach(() => { vi.unstubAllEnvs() })
+
+    it('is hidden unless VITE_DEV_TOOLS is true', async () => {
+      vi.stubEnv('VITE_DEV_TOOLS', '')
+      await renderPage()
+      expect(screen.queryByText('Developer Tools')).toBeNull()
+    })
+
+    it('is shown when VITE_DEV_TOOLS is true', async () => {
+      vi.stubEnv('VITE_DEV_TOOLS', 'true')
+      await renderPage()
+      expect(screen.getByText('Phase 0 Validation')).toBeInTheDocument()
+    })
+  })
 })
