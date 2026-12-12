@@ -11,6 +11,7 @@ import { loadSettings } from '@/services/SettingsService'
 import { pauseBetweenSentences, playSentence, sentencesInListOrder } from '@/services/sentencePlayback'
 import { useWords } from '@/hooks/useWords'
 import { SwipeToDelete } from '@/components/SwipeToDelete'
+import { NowPlayingBar, type NowPlaying } from '@/components/NowPlayingBar'
 import { UNDO_TOAST_MS } from '@/lib/ui'
 import { archiveWord, returnToList, trashWord } from '@/services/WordRepository'
 import type { Word } from '@/types/word'
@@ -41,9 +42,10 @@ export default function WordListPage() {
   const [search, setSearch] = useState('')
   const [activeLetter, setActiveLetter] = useState('ALL')
   const [playingId, setPlayingId] = useState<string | null>(null) // `${id}-en` | `${id}-ja`
-  // Play-all (#326): the word whose sentences are being read, or null. Each run
+  // Play-all (#326): the sentence being read and its word (#333), or null. Each run
   // checks its own id, since a stopped playTTS can settle after the next run starts.
-  const [playingAllWordId, setPlayingAllWordId] = useState<string | null>(null)
+  const [nowPlaying, setNowPlaying] = useState<NowPlaying | null>(null)
+  const playingAllWordId = nowPlaying?.word.id ?? null
   const playAllRunRef = useRef(0)
   const cardRefs = useRef<Record<string, HTMLDivElement | null>>({})
 
@@ -87,7 +89,11 @@ export default function WordListPage() {
   function stopPlayAll() {
     playAllRunRef.current += 1
     stopTTS()
-    setPlayingAllWordId(null)
+    setNowPlaying(null)
+  }
+
+  function showPlayingWord() {
+    if (playingAllWordId) cardRefs.current[playingAllWordId]?.scrollIntoView?.({ behavior: 'smooth', block: 'center' })
   }
 
   /** Reads every sentence of the listed words, in list order. The list is taken as it is now. */
@@ -104,7 +110,7 @@ export default function WordListPage() {
       // the search or letter filter) is skipped, mid-sentence if it is being read.
       const wordGone = () => skippedIdsRef.current.has(word.id) || !listedIdsRef.current.has(word.id)
       const stopWord = () => isCancelled() || wordGone()
-      for (const sentence of sentencesInListOrder(word.sentences)) {
+      for (const [i, sentence] of sentencesInListOrder(word.sentences).entries()) {
         if (isCancelled()) return
         if (wordGone()) break
         // Every sentence after the first waits the interval. A pause cut short by a
@@ -115,20 +121,20 @@ export default function WordListPage() {
           if (wordGone()) break
         }
         first = false
-        setPlayingAllWordId(word.id)
+        setNowPlaying({ word, sentence, position: i + 1 })
         try {
           await playSentence(sentence, settings, stopWord)
         } catch (err) {
           if (isCancelled()) return
           if (wordGone()) break
           console.error('[WordListPage] play-all failed:', err)
-          setPlayingAllWordId(null)
+          setNowPlaying(null)
           return
         }
         if (wordGone()) break
       }
     }
-    if (!isCancelled()) setPlayingAllWordId(null)
+    if (!isCancelled()) setNowPlaying(null)
   }
 
   async function play(id: string, text: string, lang: 'en' | 'ja', e: React.MouseEvent) {
@@ -262,7 +268,7 @@ export default function WordListPage() {
 
       {/* Fixed above the tab bar, so undo stays visible after trashing a word far down the list */}
       {toast && (
-        <div className="fixed inset-x-0 bottom-20 z-20 px-4 pointer-events-none">
+        <div className="fixed inset-x-0 bottom-[calc(5rem+var(--now-playing-h,0px))] z-40 px-4 pointer-events-none">
           <div
             role="status"
             className="max-w-2xl mx-auto bg-neutral-800 text-white rounded-2xl pl-4 pr-2 py-1.5 flex items-center justify-between gap-2 shadow-lg pointer-events-auto"
@@ -279,9 +285,11 @@ export default function WordListPage() {
         </div>
       )}
 
+      {nowPlaying && <NowPlayingBar playing={nowPlaying} onStop={stopPlayAll} onSelect={showPlayingWord} />}
+
       {/* Word list */}
       <main
-        className={cn('max-w-2xl mx-auto px-4 space-y-2', toast ? 'pb-20' : 'pb-4')}
+        className={cn('max-w-2xl mx-auto px-4 space-y-2', nowPlaying ? (toast ? 'pb-40' : 'pb-24') : toast ? 'pb-20' : 'pb-4')}
         onPointerDownCapture={(e) => {
           // Touching anywhere but the open row closes it, as on iOS.
           if (openSwipeId && !(e.target as Element).closest('[data-swipe-open="true"]')) setOpenSwipeId(null)
