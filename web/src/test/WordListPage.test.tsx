@@ -508,6 +508,24 @@ describe('WordListPage', () => {
       expect(vi.mocked(AudioService.playTTS).mock.calls.map(([text]) => text)).toEqual(expected)
     })
 
+    it('stops play-all when the category changes during the run', async () => {
+      // The first clip stays pending until stopTTS settles it, as the real one does.
+      let settle: (() => void) | null = null
+      vi.mocked(AudioService.playTTS).mockImplementation(() => new Promise((r) => { settle = () => r('webspeech') }))
+      vi.mocked(AudioService.stopTTS).mockImplementation(() => { settle?.(); settle = null })
+      onTestFinished(() => { vi.mocked(AudioService.stopTTS).mockReset() })
+      await renderPage()
+      await userEvent.selectOptions(categorySelect(), 'アドバイス')
+      await userEvent.click(screen.getByRole('button', { name: '全例文を再生' }))
+      expect(screen.getByRole('button', { name: '再生を停止' })).toBeInTheDocument()
+
+      await userEvent.selectOptions(categorySelect(), '一般的な使い方')
+
+      expect(screen.getByRole('button', { name: '全例文を再生' })).toBeInTheDocument()
+      await new Promise((r) => setTimeout(r, 20))
+      expect(AudioService.playTTS).toHaveBeenCalledOnce() // nothing more of the old category
+    })
+
     it('keeps the chosen category selectable after its last word leaves the list', async () => {
       // A database of its own, so the trashed word does not leak into later tests.
       vi.stubGlobal('indexedDB', new IDBFactory())

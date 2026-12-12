@@ -199,7 +199,12 @@ export default function WordListPage() {
           <select
             aria-label="カテゴリで絞り込む"
             value={activeCategory}
-            onChange={(e) => setActiveCategory(e.target.value)}
+            onChange={(e) => {
+              // Play-all's queue holds the sentences of the category it began in, and
+              // follows the list by word only; a new category ends the run instead.
+              if (player.session) player.stop()
+              setActiveCategory(e.target.value)
+            }}
             className={cn(
               'shrink-0 max-w-[40%] h-9 px-3 rounded-xl bg-white text-sm outline-none cursor-pointer truncate focus-visible:ring-2 focus-visible:ring-[var(--ios-blue)]',
               activeCategory ? 'text-[var(--ios-blue)] font-medium' : 'text-muted-foreground',
