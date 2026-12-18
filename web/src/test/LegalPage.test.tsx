@@ -32,6 +32,17 @@ describe('legal pages', () => {
     expect(screen.getByRole('heading', { name: '1. 概要' })).toBeInTheDocument()
   })
 
+  it('names Claude and Cloudflare among the third parties that receive data', async () => {
+    await renderAt('/settings/privacy')
+
+    expect(screen.getByText(/Claude（Anthropic）/)).toBeInTheDocument()
+    expect(screen.getByText(/Cloudflare（ホスティング）/)).toBeInTheDocument()
+
+    await userEvent.click(screen.getByRole('button', { name: 'English' }))
+    expect(screen.getByText(/Claude \(Anthropic\)/)).toBeInTheDocument()
+    expect(screen.getByText(/Cloudflare \(hosting\)/)).toBeInTheDocument()
+  })
+
   it('opens the terms of service from Settings', async () => {
     await renderAt('/settings')
     await userEvent.click(screen.getByRole('button', { name: '利用規約' }))
