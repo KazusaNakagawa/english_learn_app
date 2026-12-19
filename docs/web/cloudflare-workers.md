@@ -72,6 +72,12 @@ npx wrangler deploy             # needs `npx wrangler login` once
 
 A push to `develop` deploys anyway; this is for checking the settings or deploying while Workers Builds is down.
 
+**Check `web/.env` before building.** Workers Builds has no `.env`, but `npm run build` on a Mac reads `web/.env`, and every `VITE_*` value in it is compiled into the public JS that `wrangler deploy` uploads (#356). A `VITE_VOICEVOX_API_KEY_POC` there becomes readable by anyone with the URL, and `VITE_DEV_TOOLS=true` ships the Developer Tools page. Build with those lines commented out, or move `.env` aside for the build:
+
+```bash
+grep -E '^VITE_(VOICEVOX_API_KEY_POC|DEV_TOOLS)=.' .env   # prints nothing when safe to deploy
+```
+
 ### Moving an existing project to wrangler.jsonc
 
 Projects set up before #324 have the long command `npx wrangler deploy --assets=./dist --name english-learn-app --compatibility-date=2026-12-01` in the dashboard. It keeps working after `wrangler.jsonc` reaches `develop`, since command-line flags override the file. Shorten the dashboard's deploy command to `npx wrangler deploy` **after** the merge, not before: before it, `develop` has no file and the bare command fails.
