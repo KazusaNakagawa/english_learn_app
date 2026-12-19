@@ -17,6 +17,12 @@
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
+# CSP (#356): scripts only from this origin, so an injected script cannot run
+# and read the OpenAI key typed in Settings. The build has no inline scripts
+# and no eval. Requests (connect-src) and media stay open: OpenAI is called
+# from the browser and the VOICEVOX endpoint is whatever the user sets. Styles
+# stay open too: a dependency inserts a <style> element at runtime.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
