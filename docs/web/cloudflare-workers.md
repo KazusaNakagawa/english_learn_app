@@ -75,7 +75,8 @@ A push to `develop` deploys anyway; this is for checking the settings or deployi
 **Check `web/.env` before building.** Workers Builds has no `.env`, but `npm run build` on a Mac reads `web/.env`, and every `VITE_*` value in it is compiled into the public JS that `wrangler deploy` uploads (#356). A `VITE_VOICEVOX_API_KEY_POC` there becomes readable by anyone with the URL, and `VITE_DEV_TOOLS=true` ships the Developer Tools page. Build with those lines commented out, or move `.env` aside for the build:
 
 ```bash
-grep -E '^VITE_(VOICEVOX_API_KEY_POC|DEV_TOOLS)=.' .env   # prints nothing when safe to deploy
+# Prints a count, never the values: 0 means safe to deploy.
+grep -cE '^VITE_VOICEVOX_API_KEY_POC=.|^VITE_DEV_TOOLS=true' .env
 ```
 
 ### Moving an existing project to wrangler.jsonc
