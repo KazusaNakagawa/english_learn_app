@@ -30,7 +30,7 @@ const CONTACT_URL = 'https://github.com/KazusaNakagawa/english_learn_app/issues'
 export const PRIVACY_POLICY: Record<Lang, LegalDocument> = {
   ja: {
     title: 'プライバシーポリシー',
-    updated: '最終更新日：2026年11月',
+    updated: '最終更新日：2026年12月',
     sections: [
       {
         title: '1. 概要',
@@ -70,6 +70,19 @@ export const PRIVACY_POLICY: Record<Lang, LegalDocument> = {
               '開発者はこの通信にアクセスできません。詳細は OpenAI のプライバシーポリシーをご参照ください。',
           },
           {
+            heading: 'Claude（Anthropic）',
+            body:
+              '例文生成に Claude Code を使用すると、入力した単語がお使いのパソコン上の Claude Code から、' +
+              'お客様自身の Claude アカウントで Anthropic に送信されます。開発者のサーバーは経由せず、開発者はこの通信にアクセスできません。' +
+              '詳細は Anthropic のプライバシーポリシーをご参照ください。',
+          },
+          {
+            heading: 'Cloudflare（ホスティング）',
+            body:
+              'インターネット上で公開している本アプリは Cloudflare が配信しています。配信の過程で、Cloudflare は IP アドレスやブラウザの種類などの' +
+              'アクセス情報を受け取ります。開発者はこれを利用データの収集に用いていません。詳細は Cloudflare のプライバシーポリシーをご参照ください。',
+          },
+          {
             heading: 'VOICEVOX',
             body:
               'ずんだもん音声を使用すると、読み上げるテキストがブラウザから設定した VOICEVOX のエンドポイント' +
@@ -98,7 +111,7 @@ export const PRIVACY_POLICY: Record<Lang, LegalDocument> = {
   },
   en: {
     title: 'Privacy Policy',
-    updated: 'Last updated: November 2026',
+    updated: 'Last updated: December 2026',
     sections: [
       {
         title: '1. Overview',
@@ -136,6 +149,19 @@ export const PRIVACY_POLICY: Record<Lang, LegalDocument> = {
             body:
               'When you use the sentence generation feature, the word you enter is sent directly from your browser to OpenAI using your own API key. ' +
               'The developer has no access to this communication. Please refer to OpenAI\'s Privacy Policy for details.',
+          },
+          {
+            heading: 'Claude (Anthropic)',
+            body:
+              'When you generate sentences with Claude Code, the word you enter is sent to Anthropic by Claude Code on your own computer, ' +
+              'signed in with your own Claude account. It does not pass through the developer\'s servers, and the developer has no access to this communication. ' +
+              'Please refer to Anthropic\'s Privacy Policy for details.',
+          },
+          {
+            heading: 'Cloudflare (hosting)',
+            body:
+              'The publicly hosted App is served by Cloudflare. In serving it, Cloudflare receives access information such as your IP address and browser type. ' +
+              'The developer does not use it to collect usage data. Please refer to Cloudflare\'s Privacy Policy for details.',
           },
           {
             heading: 'VOICEVOX',
